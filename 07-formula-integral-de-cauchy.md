@@ -29,7 +29,7 @@ Se necesita primero un resultado técnico: el teorema de Cauchy del cap. 6 sigue
 
 La idea: un triángulo que no toca a $z$ se resuelve con Goursat; uno que lo toca se corta en pedazos, y el pedazo que contiene a $z$ se puede hacer tan chico que su integral se pierde, porque $g$ es acotada.
 
-**Demostración · [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion).** Es la observación sobre el punto excepcional del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html): Goursat da $\oint_{\partial R}g=0$ en todo rectángulo $R\subset D$ aunque contenga a $z$, porque $g$ es continua y el pedazo que lo contiene se achica hasta que su integral se pierde; con eso la primitiva se construye como allí, y de la primitiva sale $\oint_\sigma g=0$. $\blacksquare$
+**Demostración · [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion).** Es la observación sobre el punto excepcional del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html): Goursat da $\oint_{\partial R}g=0$ en todo rectángulo $R\subset D$ aunque contenga a $z$, porque $g$ es continua y el pedazo que lo contiene se achica hasta que su integral se pierde; con eso la primitiva se construye como allí, y de la primitiva sale $\oint_\sigma g=0$.
 
 ∎
 
@@ -47,7 +47,7 @@ $$
 g(w)=\frac{f(w)-f(z)}{w-z}\quad(w\ne z),\qquad g(z)=f'(z).
 $$
 
-Es continua en $D$ (la derivada es el límite del cociente) y holomorfa fuera de $z$. Por el [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion), $\oint_\gamma g\,dw=0$, es decir $\oint_\gamma\frac{f(w)}{w-z}dw=f(z)\oint_\gamma\frac{dw}{w-z}$. El índice $n(\gamma,z)=\frac1{2\pi i}\oint_\gamma\frac{dw}{w-z}$ es entero y continuo en $z$ (cap. 6), luego constante en el disco conexo $D(a,R)$, y en $z=a$ vale $\frac1{2\pi i}\int_0^{2\pi}\frac{iRe^{it}}{Re^{it}}dt=1$. Entonces $\oint_\gamma\frac{f(w)}{w-z}dw=2\pi i\,f(z)$. $\blacksquare$
+Es continua en $D$ (la derivada es el límite del cociente) y holomorfa fuera de $z$. Por el [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion), $\oint_\gamma g\,dw=0$, es decir $\oint_\gamma\frac{f(w)}{w-z}dw=f(z)\oint_\gamma\frac{dw}{w-z}$. El índice $n(\gamma,z)=\frac1{2\pi i}\oint_\gamma\frac{dw}{w-z}$ es entero y continuo en $z$ (cap. 6), luego constante en el disco conexo $D(a,R)$, y en $z=a$ vale $\frac1{2\pi i}\int_0^{2\pi}\frac{iRe^{it}}{Re^{it}}dt=1$. Entonces $\oint_\gamma\frac{f(w)}{w-z}dw=2\pi i\,f(z)$.
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 T_N=\frac1{1-q^N}\sum_{n\ge0}c_nr^n\,q^{\,n\bmod N},\qquad T_N-f(z)=\frac{q^Nf(z)+\sum_{n\ge N}c_nr^n\bigl(q^{\,n\bmod N}-q^n\bigr)}{1-q^N}.\tag{7.4}
 $$
 
-**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-error-trapecio).** Con $w=re^{2\pi ik/N}$, $\frac{w}{w-z}=\sum_{j\ge0}(z/w)^j$ (converge, pues $\lvert z/w\rvert<1$), de modo que $T_N=\sum_nc_n\sum_{j\ge0}z^j\,\frac1N\sum_kw_k^{\,n-j}$. La suma $\frac1N\sum_kw_k^{m}$ vale $r^m$ si $N$ divide a $m$ y $0$ si no (suma de una progresión geométrica de raíces de la unidad). Entonces solo cuentan los $j\equiv n\pmod N$, $j\ge0$, que son $j=(n\bmod N)+sN$, $s\ge0$, y $\sum_s z^{j}r^{n-j}=r^n\,q^{\,n\bmod N}/(1-q^N)$. La segunda igualdad sale de restar $f(z)=\sum c_nr^nq^n$. $\blacksquare$
+**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-error-trapecio).** Con $w=re^{2\pi ik/N}$, $\frac{w}{w-z}=\sum_{j\ge0}(z/w)^j$ (converge, pues $\lvert z/w\rvert<1$), de modo que $T_N=\sum_nc_n\sum_{j\ge0}z^j\,\frac1N\sum_kw_k^{\,n-j}$. La suma $\frac1N\sum_kw_k^{m}$ vale $r^m$ si $N$ divide a $m$ y $0$ si no (suma de una progresión geométrica de raíces de la unidad). Entonces solo cuentan los $j\equiv n\pmod N$, $j\ge0$, que son $j=(n\bmod N)+sN$, $s\ge0$, y $\sum_s z^{j}r^{n-j}=r^n\,q^{\,n\bmod N}/(1-q^N)$. La segunda igualdad sale de restar $f(z)=\sum c_nr^nq^n$.
 
 ∎
 
@@ -214,7 +214,7 @@ $$
 \frac{u^n-v^n}{h}=\sum_{k=0}^{n-1}u^{k+1}v^{\,n-k}.
 $$
 
-Cuando $h\to0$, $u\to v$ uniformemente en $w\in\gamma$ (porque $\lvert u-v\rvert\le\lvert h\rvert/\delta^2$), y cada sumando tiende a $v^{n+1}$, así que el lado derecho tiende a $n\,v^{n+1}$ uniformemente. Se integra $\varphi(w)\cdot$ esa expresión sobre $\gamma$ (con longitud finita y $\varphi$ acotada) y se obtiene $\frac{F_n(z+h)-F_n(z)}h\to n\,F_{n+1}(z)$. $\blacksquare$
+Cuando $h\to0$, $u\to v$ uniformemente en $w\in\gamma$ (porque $\lvert u-v\rvert\le\lvert h\rvert/\delta^2$), y cada sumando tiende a $v^{n+1}$, así que el lado derecho tiende a $n\,v^{n+1}$ uniformemente. Se integra $\varphi(w)\cdot$ esa expresión sobre $\gamma$ (con longitud finita y $\varphi$ acotada) y se obtiene $\frac{F_n(z+h)-F_n(z)}h\to n\,F_{n+1}(z)$.
 
 ∎
 
@@ -224,7 +224,7 @@ $$
 f^{(n)}(z)=\frac{n!}{2\pi i}\oint_{\lvert w-a\rvert=R}\frac{f(w)}{(w-z)^{n+1}}\,dw .\tag{7.5}
 $$
 
-**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-derivadas).** Por la fórmula [(7.1)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy), $f=\frac1{2\pi i}F_1$ con $\varphi=f$. Por el [Lema 7.6](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-integral-n), $f'=\frac1{2\pi i}F_2$ y, por inducción, $f^{(n)}=\frac{n!}{2\pi i}F_{n+1}$, que es [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas). Cada $F_{n+1}$ es holomorfa por el lema, luego cada $f^{(n)}$ también. $\blacksquare$
+**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-derivadas).** Por la fórmula [(7.1)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy), $f=\frac1{2\pi i}F_1$ con $\varphi=f$. Por el [Lema 7.6](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-integral-n), $f'=\frac1{2\pi i}F_2$ y, por inducción, $f^{(n)}=\frac{n!}{2\pi i}F_{n+1}$, que es [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas). Cada $F_{n+1}$ es holomorfa por el lema, luego cada $f^{(n)}$ también.
 
 ∎
 
@@ -232,7 +232,7 @@ Dos consecuencias inmediatas. La primera es que **ser derivable una vez en el se
 
 **Corolario 7.8** (partes real e imaginaria). Si $f=u+iv$ es holomorfa, $u$ y $v$ son de clase $C^\infty$ y son armónicas: $u_{xx}+u_{yy}=0$ y $v_{xx}+v_{yy}=0$.
 
-**Demostración · [Corolario 7.8](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-armonicas).** Como $f'=u_x+iv_x$ y $f''$ existen y son continuas (son holomorfas), todas las parciales de $u$ y $v$ de cualquier orden existen y son continuas, pues $f^{(n)}$ es combinación de ellas. Con Cauchy-Riemann $u_x=v_y$, $u_y=-v_x$ y la igualdad de las parciales cruzadas (por ser $C^2$): $u_{xx}+u_{yy}=\partial_x v_y-\partial_y v_x=0$; igual con $v$. $\blacksquare$
+**Demostración · [Corolario 7.8](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-armonicas).** Como $f'=u_x+iv_x$ y $f''$ existen y son continuas (son holomorfas), todas las parciales de $u$ y $v$ de cualquier orden existen y son continuas, pues $f^{(n)}$ es combinación de ellas. Con Cauchy-Riemann $u_x=v_y$, $u_y=-v_x$ y la igualdad de las parciales cruzadas (por ser $C^2$): $u_{xx}+u_{yy}=\partial_x v_y-\partial_y v_x=0$; igual con $v$.
 
 ∎
 
@@ -256,7 +256,7 @@ $$
 \frac1{w-z}=\frac1{(w-a)-(z-a)}=\sum_{n\ge0}\frac{(z-a)^n}{(w-a)^{n+1}},\qquad\Bigl\lvert\frac{f(w)\,(z-a)^n}{(w-a)^{n+1}}\Bigr\rvert\le\frac{\max_\gamma\lvert f\rvert}{r}\,q^n .
 $$
 
-La serie $\sum q^n$ converge, así que por el criterio $M$ de Weierstrass la serie converge **uniformemente** en $w\in\gamma$ y puede integrarse término a término: $f(z)=\sum_{n}\bigl[\frac1{2\pi i}\oint_\gamma\frac{f(w)}{(w-a)^{n+1}}dw\bigr](z-a)^n$. Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, el corchete es $f^{(n)}(a)/n!$. $\blacksquare$
+La serie $\sum q^n$ converge, así que por el criterio $M$ de Weierstrass la serie converge **uniformemente** en $w\in\gamma$ y puede integrarse término a término: $f(z)=\sum_{n}\bigl[\frac1{2\pi i}\oint_\gamma\frac{f(w)}{(w-a)^{n+1}}dw\bigr](z-a)^n$. Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, el corchete es $f^{(n)}(a)/n!$.
 
 ∎
 
@@ -264,7 +264,7 @@ Es el resultado que faltaba en el cap. 4, donde se vio que una serie de potencia
 
 **Corolario 7.11** (holomorfa es lo mismo que analítica). Una función es holomorfa en un abierto $\Omega$ si y solo si es **analítica** (*analytic*) en $\Omega$: cerca de cada punto es la suma de su serie de Taylor. Además, el radio de convergencia del desarrollo en $a$ es al menos $d(a,\mathbb C\setminus\Omega)$, la distancia de $a$ al borde del dominio; y si $f$ se vuelve infinita en un punto $b$ en el borde de ese disco, el radio es exactamente $\lvert b-a\rvert$.
 
-**Demostración · [Corolario 7.11](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-analitica).** Una dirección es el cap. 4 (la suma de una serie de potencias es holomorfa) y la otra, el teorema [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor): el mayor disco $D(a,\rho)$ contenido en $\Omega$ tiene $\rho=d(a,\mathbb C\setminus\Omega)$ y allí la serie converge a $f$. Si el radio $\rho'$ fuera mayor que $\lvert b-a\rvert$, con $f$ no acotada cerca de $b$ pero igual a la suma de la serie en $D(a,\lvert b-a\rvert)$, la suma de la serie sería continua en $b$, y por tanto acotada cerca de él: contradicción. $\blacksquare$
+**Demostración · [Corolario 7.11](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-analitica).** Una dirección es el cap. 4 (la suma de una serie de potencias es holomorfa) y la otra, el teorema [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor): el mayor disco $D(a,\rho)$ contenido en $\Omega$ tiene $\rho=d(a,\mathbb C\setminus\Omega)$ y allí la serie converge a $f$. Si el radio $\rho'$ fuera mayor que $\lvert b-a\rvert$, con $f$ no acotada cerca de $b$ pero igual a la suma de la serie en $D(a,\lvert b-a\rvert)$, la suma de la serie sería continua en $b$, y por tanto acotada cerca de él: contradicción.
 
 ∎
 
@@ -294,7 +294,7 @@ $$
 \lvert f^{(n)}(a)\rvert\le\frac{n!\,M(r)}{r^n}.\tag{7.7}
 $$
 
-**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-cauchy-ineq).** Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, $f^{(n)}(a)=\frac{n!}{2\pi i}\oint\frac{f(w)}{(w-a)^{n+1}}dw$. En la circunferencia, $\lvert f(w)\rvert\le M(r)$ y $\lvert w-a\rvert^{n+1}=r^{n+1}$, y la longitud es $2\pi r$. La estimación ML (*ML estimate*: la integral no pasa de $M\cdot L$) del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) da $\lvert f^{(n)}(a)\rvert\le\frac{n!}{2\pi}\cdot\frac{M(r)}{r^{n+1}}\cdot2\pi r=\frac{n!\,M(r)}{r^n}$. $\blacksquare$
+**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-cauchy-ineq).** Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, $f^{(n)}(a)=\frac{n!}{2\pi i}\oint\frac{f(w)}{(w-a)^{n+1}}dw$. En la circunferencia, $\lvert f(w)\rvert\le M(r)$ y $\lvert w-a\rvert^{n+1}=r^{n+1}$, y la longitud es $2\pi r$. La estimación ML (*ML estimate*: la integral no pasa de $M\cdot L$) del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) da $\lvert f^{(n)}(a)\rvert\le\frac{n!}{2\pi}\cdot\frac{M(r)}{r^{n+1}}\cdot2\pi r=\frac{n!\,M(r)}{r^n}$.
 
 ∎
 
@@ -304,7 +304,7 @@ Esa libertad para elegir $r$ es la que decide el teorema siguiente (**teorema de
 
 **Teorema 7.14** (Liouville). Toda función entera y acotada es constante.
 
-**Demostración · [Teorema 7.14](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-liouville).** Sea $f$ entera con $\lvert f\rvert\le M$ en todo $\mathbb C$. Para cualquier $a$ y cualquier $r>0$, la desigualdad [(7.7)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy-ineq) con $n=1$ da $\lvert f'(a)\rvert\le M/r$. Haciendo $r\to\infty$, $f'(a)=0$ para todo $a$. Una función con derivada nula en todo $\mathbb C$ (conexo) es constante: $f(z)-f(0)=\int_0^1f'(tz)\,z\,dt=0$. $\blacksquare$
+**Demostración · [Teorema 7.14](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-liouville).** Sea $f$ entera con $\lvert f\rvert\le M$ en todo $\mathbb C$. Para cualquier $a$ y cualquier $r>0$, la desigualdad [(7.7)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy-ineq) con $n=1$ da $\lvert f'(a)\rvert\le M/r$. Haciendo $r\to\infty$, $f'(a)=0$ para todo $a$. Una función con derivada nula en todo $\mathbb C$ (conexo) es constante: $f(z)-f(0)=\int_0^1f'(tz)\,z\,dt=0$.
 
 ∎
 
@@ -318,7 +318,7 @@ Es un teorema de rigidez: **en el plano no hay funciones holomorfas de «campana
 
 **Teorema 7.16** (teorema fundamental del álgebra). Todo polinomio no constante $p(z)=c_nz^n+\dots+c_0$ con coeficientes complejos tiene una raíz en $\mathbb C$. (En inglés, *fundamental theorem of algebra*.)
 
-**Demostración · [Teorema 7.16](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-fta).** Si $p$ no tuviera ninguna raíz, $g=1/p$ sería entera. Como $\lvert p(z)\rvert\ge\lvert z\rvert^n\bigl(\lvert c_n\rvert-\sum_{k<n}\lvert c_k\rvert\lvert z\rvert^{k-n}\bigr)\to\infty$, existe $R$ con $\lvert g\rvert\le1$ fuera de $\overline D(0,R)$, y adentro $g$ es continua en un compacto, luego acotada. Por Liouville $g$ es constante, luego $p$ también: contradicción. $\blacksquare$
+**Demostración · [Teorema 7.16](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-fta).** Si $p$ no tuviera ninguna raíz, $g=1/p$ sería entera. Como $\lvert p(z)\rvert\ge\lvert z\rvert^n\bigl(\lvert c_n\rvert-\sum_{k<n}\lvert c_k\rvert\lvert z\rvert^{k-n}\bigr)\to\infty$, existe $R$ con $\lvert g\rvert\le1$ fuera de $\overline D(0,R)$, y adentro $g$ es continua en un compacto, luego acotada. Por Liouville $g$ es constante, luego $p$ también: contradicción.
 
 ∎
 
@@ -350,7 +350,7 @@ $$
 f(a)=\frac1{2\pi}\int_0^{2\pi}f\bigl(a+re^{it}\bigr)\,dt .\tag{7.8}
 $$
 
-**Demostración · [Teorema 7.18](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-valor-medio).** Es la fórmula [(7.2)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-promedio) con $z=a$: el peso $re^{it}/(a+re^{it}-a)$ vale $1$. $\blacksquare$
+**Demostración · [Teorema 7.18](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-valor-medio).** Es la fórmula [(7.2)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-promedio) con $z=a$: el peso $re^{it}/(a+re^{it}-a)$ vale $1$.
 
 ∎
 
@@ -358,7 +358,7 @@ La **propiedad del valor medio** (*mean value property*) dice que el valor en el
 
 **Lema 7.19** (constante en un disco, constante en la región). Si $f$ es holomorfa en una región $\Omega$ y $f'=0$ en un disco $D\subset\Omega$, entonces $f$ es constante en $\Omega$.
 
-**Demostración · [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region).** Sea $A=\{z\in\Omega:f^{(n)}(z)=0\ \text{para todo }n\ge1\}$. No es vacío, pues contiene a $D$. Es cerrado en $\Omega$, porque cada $f^{(n)}$ es continua. Es abierto: si $z_0\in A$, el desarrollo [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor) en $z_0$ solo tiene el término constante, así que $f$ es constante en un disco alrededor de $z_0$ y todas sus derivadas se anulan allí. Como $\Omega$ es conexa, $A=\Omega$; entonces $f$ es localmente constante y, por conexidad, constante. $\blacksquare$
+**Demostración · [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region).** Sea $A=\{z\in\Omega:f^{(n)}(z)=0\ \text{para todo }n\ge1\}$. No es vacío, pues contiene a $D$. Es cerrado en $\Omega$, porque cada $f^{(n)}$ es continua. Es abierto: si $z_0\in A$, el desarrollo [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor) en $z_0$ solo tiene el término constante, así que $f$ es constante en un disco alrededor de $z_0$ y todas sus derivadas se anulan allí. Como $\Omega$ es conexa, $A=\Omega$; entonces $f$ es localmente constante y, por conexidad, constante.
 
 ∎
 
@@ -370,7 +370,7 @@ $$
 \lvert f(a)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert f(a+re^{it})\rvert\,dt\le\lvert f(a)\rvert ,
 $$
 
-así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt=0$, con integrando continuo y no negativo: es idénticamente cero. Entonces $\lvert f\rvert=\lvert f(a)\rvert=c$ en todos los círculos de radio $r<\rho$, es decir, en $D(a,\rho)$. Si $c=0$, $f=0$ ahí. Si $c>0$, de $u^2+v^2=c^2$ se deriva respecto de $x$ y de $y$: $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con Cauchy-Riemann ($u_y=-v_x$, $v_y=u_x$) la segunda dice $-uv_x+vu_x=0$. El sistema en $(u_x,v_x)$ tiene determinante $-(u^2+v^2)=-c^2\ne0$, así que $u_x=v_x=0$ y $f'=u_x+iv_x=0$ en $D(a,\rho)$: $f$ es constante en el disco. Por el [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region), $f$ es constante en toda la región $\Omega$. $\blacksquare$
+así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt=0$, con integrando continuo y no negativo: es idénticamente cero. Entonces $\lvert f\rvert=\lvert f(a)\rvert=c$ en todos los círculos de radio $r<\rho$, es decir, en $D(a,\rho)$. Si $c=0$, $f=0$ ahí. Si $c>0$, de $u^2+v^2=c^2$ se deriva respecto de $x$ y de $y$: $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con Cauchy-Riemann ($u_y=-v_x$, $v_y=u_x$) la segunda dice $-uv_x+vu_x=0$. El sistema en $(u_x,v_x)$ tiene determinante $-(u^2+v^2)=-c^2\ne0$, así que $u_x=v_x=0$ y $f'=u_x+iv_x=0$ en $D(a,\rho)$: $f$ es constante en el disco. Por el [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region), $f$ es constante en toda la región $\Omega$.
 
 ∎
 
@@ -378,7 +378,7 @@ así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt
 
 **Corolario 7.21** (forma débil, mínimo y parte real). Sea $\Omega$ acotada, $f$ continua en $\overline\Omega$ y holomorfa en $\Omega$. Entonces $\max_{\overline\Omega}\lvert f\rvert$ se alcanza en la frontera. Si además $f$ no se anula en $\Omega$, $\lvert f\rvert$ también alcanza su mínimo en la frontera. Y si $f$ es holomorfa en una región y no constante, $\operatorname{Re}f$ no tiene máximos locales.
 
-**Demostración · [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil).** El máximo existe por compacidad. Si se alcanza en un punto interior, es un máximo local y $f$ es constante en cada componente del interior; por continuidad tiene el mismo valor en un punto de su frontera, que no es vacía por ser acotada. Para el mínimo, se aplica lo anterior a $1/f$. Para $\operatorname{Re}f$: $\lvert e^{f}\rvert=e^{\operatorname{Re}f}$, y $e^f$ es holomorfa; un máximo local de $\operatorname{Re}f$ es uno de $\lvert e^f\rvert$, y entonces $e^f$ es constante y $f'=0$. $\blacksquare$
+**Demostración · [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil).** El máximo existe por compacidad. Si se alcanza en un punto interior, es un máximo local y $f$ es constante en cada componente del interior; por continuidad tiene el mismo valor en un punto de su frontera, que no es vacía por ser acotada. Para el mínimo, se aplica lo anterior a $1/f$. Para $\operatorname{Re}f$: $\lvert e^{f}\rvert=e^{\operatorname{Re}f}$, y $e^f$ es holomorfa; un máximo local de $\operatorname{Re}f$ es uno de $\lvert e^f\rvert$, y entonces $e^f$ es constante y $f'=0$.
 
 ∎
 
@@ -394,7 +394,7 @@ Dos advertencias. La forma débil necesita una región **acotada**: $f(z)=e^{-iz
 
 La idea: dividir por $z$ quita el cero y deja una función con $\lvert g\rvert\le1/r$ sobre cada círculo; el módulo máximo la baja a $1$ adentro.
 
-**Demostración · [Teorema 7.22](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz).** Por Taylor, $f(z)=\sum_{n\ge1}c_nz^n$ en $\mathbb D$, así que $g(z)=f(z)/z=\sum_{n\ge1}c_nz^{n-1}$ (con $g(0)=f'(0)$) es holomorfa en $\mathbb D$. Si $0<r<1$ y $\lvert z\rvert=r$, $\lvert g(z)\rvert=\lvert f(z)\rvert/r<1/r$. Por el [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil) en $\overline D(0,r)$, $\lvert g(z)\rvert\le1/r$ para $\lvert z\rvert\le r$. Fijado $z\in\mathbb D$, haciendo $r\to1$ queda $\lvert g(z)\rvert\le1$: $\lvert f(z)\rvert\le\lvert z\rvert$ y $\lvert f'(0)\rvert=\lvert g(0)\rvert\le1$. Si $\lvert f(z_0)\rvert=\lvert z_0\rvert$ con $z_0\ne0$, o $\lvert f'(0)\rvert=1$, entonces $\lvert g\rvert$ vale $1$ en un punto de $\mathbb D$ y nunca pasa de $1$: tiene un máximo interior, así que $g$ es constante, $g\equiv e^{i\varphi}$, y $f(z)=e^{i\varphi}z$. $\blacksquare$
+**Demostración · [Teorema 7.22](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz).** Por Taylor, $f(z)=\sum_{n\ge1}c_nz^n$ en $\mathbb D$, así que $g(z)=f(z)/z=\sum_{n\ge1}c_nz^{n-1}$ (con $g(0)=f'(0)$) es holomorfa en $\mathbb D$. Si $0<r<1$ y $\lvert z\rvert=r$, $\lvert g(z)\rvert=\lvert f(z)\rvert/r<1/r$. Por el [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil) en $\overline D(0,r)$, $\lvert g(z)\rvert\le1/r$ para $\lvert z\rvert\le r$. Fijado $z\in\mathbb D$, haciendo $r\to1$ queda $\lvert g(z)\rvert\le1$: $\lvert f(z)\rvert\le\lvert z\rvert$ y $\lvert f'(0)\rvert=\lvert g(0)\rvert\le1$. Si $\lvert f(z_0)\rvert=\lvert z_0\rvert$ con $z_0\ne0$, o $\lvert f'(0)\rvert=1$, entonces $\lvert g\rvert$ vale $1$ en un punto de $\mathbb D$ y nunca pasa de $1$: tiene un máximo interior, así que $g$ es constante, $g\equiv e^{i\varphi}$, y $f(z)=e^{i\varphi}z$.
 
 ∎
 
@@ -414,13 +414,13 @@ La consecuencia más famosa es la descripción de todas las transformaciones del
 
 **Proposición 7.24** (automorfismos del disco). Para $a\in\mathbb D$, $\varphi_a(z)=\dfrac{z-a}{1-\bar az}$ es una biyección holomorfa de $\mathbb D$ en $\mathbb D$, con inversa $\varphi_{-a}$ y $\varphi_a(a)=0$. Las biyecciones holomorfas de $\mathbb D$ en $\mathbb D$ (los **automorfismos**, *disc automorphisms*, cuya inversa también es holomorfa, hecho que el cap. 11 prueba) son exactamente las $z\mapsto e^{i\theta}\varphi_a(z)$ con $\theta\in\mathbb R$, $a\in\mathbb D$.
 
-**Demostración · [Proposición 7.24](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-aut).** Que $\varphi_a$ es una biyección de $\mathbb D$ en sí mismo con inversa $\varphi_{-a}$ está demostrado en el [cap. 3](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco). Las rotaciones $e^{i\theta}z$ también son automorfismos. Recíprocamente, sea $f$ un automorfismo y $c=f(0)$. Entonces $g=\varphi_c\circ f$ es un automorfismo con $g(0)=0$, y también $g^{-1}$. Por Schwarz, $\lvert g(z)\rvert\le\lvert z\rvert$ y $\lvert g^{-1}(w)\rvert\le\lvert w\rvert$; con $w=g(z)$ la segunda dice $\lvert z\rvert\le\lvert g(z)\rvert$. Luego $\lvert g(z)\rvert=\lvert z\rvert$ y $g(z)=e^{i\theta}z$. Entonces $f=\varphi_{-c}(e^{i\theta}z)=\dfrac{e^{i\theta}z+c}{1+\bar c\,e^{i\theta}z}=e^{i\theta}\varphi_a(z)$ con $a=-c\,e^{-i\theta}$. $\blacksquare$
+**Demostración · [Proposición 7.24](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-aut).** Que $\varphi_a$ es una biyección de $\mathbb D$ en sí mismo con inversa $\varphi_{-a}$ está demostrado en el [cap. 3](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco). Las rotaciones $e^{i\theta}z$ también son automorfismos. Recíprocamente, sea $f$ un automorfismo y $c=f(0)$. Entonces $g=\varphi_c\circ f$ es un automorfismo con $g(0)=0$, y también $g^{-1}$. Por Schwarz, $\lvert g(z)\rvert\le\lvert z\rvert$ y $\lvert g^{-1}(w)\rvert\le\lvert w\rvert$; con $w=g(z)$ la segunda dice $\lvert z\rvert\le\lvert g(z)\rvert$. Luego $\lvert g(z)\rvert=\lvert z\rvert$ y $g(z)=e^{i\theta}z$. Entonces $f=\varphi_{-c}(e^{i\theta}z)=\dfrac{e^{i\theta}z+c}{1+\bar c\,e^{i\theta}z}=e^{i\theta}\varphi_a(z)$ con $a=-c\,e^{-i\theta}$.
 
 ∎
 
 **Proposición 7.25** (Schwarz en el semiplano). Si $f:\mathbb H\to\mathbb D$ es holomorfa y $f(i)=0$, entonces $\lvert f(z)\rvert\le\lvert C(z)\rvert=\Bigl\lvert\dfrac{z-i}{z+i}\Bigr\rvert$ para todo $z\in\mathbb H$.
 
-**Demostración · [Proposición 7.25](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz-cayley).** $C$ es una biyección holomorfa de $\mathbb H$ en $\mathbb D$ (cap. 3) con $C(i)=0$. La función $g=f\circ C^{-1}:\mathbb D\to\mathbb D$ es holomorfa con $g(0)=f(i)=0$. Por Schwarz, $\lvert g(w)\rvert\le\lvert w\rvert$; con $w=C(z)$ queda $\lvert f(z)\rvert\le\lvert C(z)\rvert$. $\blacksquare$
+**Demostración · [Proposición 7.25](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz-cayley).** $C$ es una biyección holomorfa de $\mathbb H$ en $\mathbb D$ (cap. 3) con $C(i)=0$. La función $g=f\circ C^{-1}:\mathbb D\to\mathbb D$ es holomorfa con $g(0)=f(i)=0$. Por Schwarz, $\lvert g(w)\rvert\le\lvert w\rvert$; con $w=C(z)$ queda $\lvert f(z)\rvert\le\lvert C(z)\rvert$.
 
 ∎
 
@@ -442,7 +442,7 @@ $$
 \lvert f_n^{(k)}(z)-f^{(k)}(z)\rvert=\frac{k!}{2\pi}\Bigl\lvert\oint_{\gamma_z}\frac{f_n(w)-f(w)}{(w-z)^{k+1}}dw\Bigr\rvert\le\frac{k!}{(2\rho)^{k}}\max_{K'}\lvert f_n-f\rvert\to0,
 $$
 
-y la cota no depende de $z\in K$. $\blacksquare$
+y la cota no depende de $z\in K$.
 
 ∎
 

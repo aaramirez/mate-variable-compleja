@@ -57,7 +57,7 @@ Un límite que existe por todos los caminos tiene una consecuencia inmediata, la
 
 **Proposición 2.5** (continuidad y reglas de derivación). Si $f$ es derivable en $z_0$, es continua en $z_0$. Si $f$ y $g$ lo son, también $f+g$, $fg$ y (si $g(z_0)\ne0$) $f/g$, con $(fg)'=f'g+fg'$, y la composición $g\circ f$ si $g$ es derivable en $f(z_0)$, con $(g\circ f)'(z_0)=g'(f(z_0))\,f'(z_0)$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).** Si $f$ es derivable en $z_0$, $f(z_0+h)-f(z_0)=Q(h)\,h\to f'(z_0)\cdot0=0$. Para el producto, escribe $f(z_0+h)=f(z_0)+f'(z_0)h+\varepsilon_1(h)h$ y lo mismo para $g$, con $\varepsilon_i(h)\to0$. Al multiplicar, $f g(z_0+h)=f g(z_0)+\big(f'(z_0)g(z_0)+f(z_0)g'(z_0)\big)h+\rho(h)\,h$, con $\rho(h)\to0$ porque los demás términos contienen un factor $h$ o un $\varepsilon_i$. El cociente se obtiene de $1/g$, que sale de $\tfrac{1}{g(z_0+h)}-\tfrac1{g(z_0)}=-\tfrac{g(z_0+h)-g(z_0)}{g(z_0+h)g(z_0)}$ y la continuidad de $g$. La regla de la cadena se prueba igual con $w=f(z_0+h)-f(z_0)=\big(f'(z_0)+\varepsilon_1\big)h$ y $g(f(z_0)+w)=g(f(z_0))+g'(f(z_0))w+\varepsilon_2(w)w$. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).** Si $f$ es derivable en $z_0$, $f(z_0+h)-f(z_0)=Q(h)\,h\to f'(z_0)\cdot0=0$. Para el producto, escribe $f(z_0+h)=f(z_0)+f'(z_0)h+\varepsilon_1(h)h$ y lo mismo para $g$, con $\varepsilon_i(h)\to0$. Al multiplicar, $f g(z_0+h)=f g(z_0)+\big(f'(z_0)g(z_0)+f(z_0)g'(z_0)\big)h+\rho(h)\,h$, con $\rho(h)\to0$ porque los demás términos contienen un factor $h$ o un $\varepsilon_i$. El cociente se obtiene de $1/g$, que sale de $\tfrac{1}{g(z_0+h)}-\tfrac1{g(z_0)}=-\tfrac{g(z_0+h)-g(z_0)}{g(z_0+h)g(z_0)}$ y la continuidad de $g$. La regla de la cadena se prueba igual con $w=f(z_0+h)-f(z_0)=\big(f'(z_0)+\varepsilon_1\big)h$ y $g(f(z_0)+w)=g(f(z_0))+g'(f(z_0))w+\varepsilon_2(w)w$.
 
 ∎
 
@@ -71,7 +71,7 @@ $$
 
 Además, $f$ es derivable en $z_0$ con $f'(z_0)=a$ si y solo si $f$ es diferenciable en $z_0$ en el sentido real y su diferencial es la multiplicación por $a$.
 
-**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-lineal).** Si $L$ es $\mathbb R$-lineal y $L(i)=iL(1)=ia$, entonces $L(h_1+ih_2)=h_1L(1)+h_2L(i)=a(h_1+ih_2)$; el recíproco es claro. Las columnas de la matriz son $L(1)=a=(\alpha,\beta)$ y $L(i)=ia=(-\beta,\alpha)$. Para la segunda afirmación, la derivabilidad con $f'(z_0)=a$ es exactamente $f(z_0+h)=f(z_0)+ah+o(\lvert h\rvert)$, que es la diferenciabilidad real con diferencial $h\mapsto ah$ (la diferenciabilidad real se estudia en [Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/temario.html)). $\blacksquare$
+**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-lineal).** Si $L$ es $\mathbb R$-lineal y $L(i)=iL(1)=ia$, entonces $L(h_1+ih_2)=h_1L(1)+h_2L(i)=a(h_1+ih_2)$; el recíproco es claro. Las columnas de la matriz son $L(1)=a=(\alpha,\beta)$ y $L(i)=ia=(-\beta,\alpha)$. Para la segunda afirmación, la derivabilidad con $f'(z_0)=a$ es exactamente $f(z_0+h)=f(z_0)+ah+o(\lvert h\rvert)$, que es la diferenciabilidad real con diferencial $h\mapsto ah$ (la diferenciabilidad real se estudia en [Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/temario.html)).
 
 ∎
 
@@ -105,7 +105,7 @@ $$
 
 La idea: el límite existe, así que da lo mismo acercarse por el eje real que por el imaginario; comparar los dos da las ecuaciones.
 
-**Demostración · [Teorema 2.8](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-nec).** Con $h=t$ real, $\dfrac{f(z_0+t)-f(z_0)}{t}=\dfrac{u(x_0+t,y_0)-u(x_0,y_0)}{t}+i\,\dfrac{v(x_0+t,y_0)-v(x_0,y_0)}{t}$. Como el límite complejo existe y vale $f'(z_0)$, también existen los límites de la parte real y de la parte imaginaria (que son $u_x$ y $v_x$) y $f'(z_0)=u_x+iv_x$. Con $h=it$ imaginario puro, $\dfrac{f(z_0+it)-f(z_0)}{it}=\dfrac1i\Big(\dfrac{u(x_0,y_0+t)-u(x_0,y_0)}t+i\dfrac{v(x_0,y_0+t)-v(x_0,y_0)}t\Big)\to\dfrac{u_y+iv_y}{i}=v_y-iu_y$. Los dos valores son $f'(z_0)$: $u_x+iv_x=v_y-iu_y$, y al igualar partes real e imaginaria, $u_x=v_y$ y $v_x=-u_y$. $\blacksquare$
+**Demostración · [Teorema 2.8](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-nec).** Con $h=t$ real, $\dfrac{f(z_0+t)-f(z_0)}{t}=\dfrac{u(x_0+t,y_0)-u(x_0,y_0)}{t}+i\,\dfrac{v(x_0+t,y_0)-v(x_0,y_0)}{t}$. Como el límite complejo existe y vale $f'(z_0)$, también existen los límites de la parte real y de la parte imaginaria (que son $u_x$ y $v_x$) y $f'(z_0)=u_x+iv_x$. Con $h=it$ imaginario puro, $\dfrac{f(z_0+it)-f(z_0)}{it}=\dfrac1i\Big(\dfrac{u(x_0,y_0+t)-u(x_0,y_0)}t+i\dfrac{v(x_0,y_0+t)-v(x_0,y_0)}t\Big)\to\dfrac{u_y+iv_y}{i}=v_y-iu_y$. Los dos valores son $f'(z_0)$: $u_x+iv_x=v_y-iu_y$, y al igualar partes real e imaginaria, $u_x=v_y$ y $v_x=-u_y$.
 
 ∎
 
@@ -121,7 +121,7 @@ $$
 f(z_0+h)-f(z_0)=(u_x+iv_x)h_1+(u_y+iv_y)h_2+o(\lvert h\rvert).
 $$
 
-Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_y+iv_y=-v_x+iu_x=i(u_x+iv_x)$. Con $a=u_x+iv_x$ queda $f(z_0+h)-f(z_0)=a\,h_1+ia\,h_2+o(\lvert h\rvert)=a\,h+o(\lvert h\rvert)$, que es la derivabilidad con $f'(z_0)=a$. $\blacksquare$
+Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_y+iv_y=-v_x+iu_x=i(u_x+iv_x)$. Con $a=u_x+iv_x$ queda $f(z_0+h)-f(z_0)=a\,h_1+ia\,h_2+o(\lvert h\rvert)=a\,h+o(\lvert h\rvert)$, que es la derivabilidad con $f'(z_0)=a$.
 
 ∎
 
@@ -133,7 +133,7 @@ De las ecuaciones salen resultados de rigidez sin esfuerzo, el primer aviso de l
 
 **Proposición 2.13** (primera rigidez). Sea $f=u+iv$ holomorfa en una región $G$ (abierto conexo). Si $f'=0$, o si $\operatorname{Re}f$ es constante, o si $\lvert f\rvert$ es constante, entonces $f$ es constante.
 
-**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-rigidez).** Si $f'=u_x+iv_x=0$, por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr) las cuatro parciales son $0$, así que $u$ y $v$ son constantes sobre cada segmento contenido en $G$ y, como dos puntos de una región se unen por una poligonal ([cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html)), en todo $G$. Si $u$ es constante, $u_x=u_y=0$, y por Cauchy-Riemann $v_y=v_x=0$: de nuevo $f'=0$. Si $u^2+v^2=c$, al derivar, $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con $v_x=-u_y$ y $v_y=u_x$ queda el sistema $uu_x-vu_y=0$, $vu_x+uu_y=0$ en las incógnitas $(u_x,u_y)$, de determinante $u^2+v^2=c$. Si $c=0$, $f=0$. Si $c\ne0$, $u_x=u_y=0$ y $u$ es constante, caso anterior. $\blacksquare$
+**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-rigidez).** Si $f'=u_x+iv_x=0$, por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr) las cuatro parciales son $0$, así que $u$ y $v$ son constantes sobre cada segmento contenido en $G$ y, como dos puntos de una región se unen por una poligonal ([cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html)), en todo $G$. Si $u$ es constante, $u_x=u_y=0$, y por Cauchy-Riemann $v_y=v_x=0$: de nuevo $f'=0$. Si $u^2+v^2=c$, al derivar, $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con $v_x=-u_y$ y $v_y=u_x$ queda el sistema $uu_x-vu_y=0$, $vu_x+uu_y=0$ en las incógnitas $(u_x,u_y)$, de determinante $u^2+v^2=c$. Si $c=0$, $f=0$. Si $c\ne0$, $u_x=u_y=0$ y $u$ es constante, caso anterior.
 
 ∎
 
@@ -141,7 +141,7 @@ Otra consecuencia de las ecuaciones es geométrica. Si $f'(z_0)\ne0$, los vector
 
 **Proposición 2.14** (las curvas de nivel de u y de v son ortogonales). Si $f=u+iv$ es holomorfa y $f'(z_0)\ne0$, entonces $\nabla u\cdot\nabla v=0$ y $\lvert\nabla u\rvert=\lvert\nabla v\rvert=\lvert f'(z_0)\rvert$ en $z_0$. Como un gradiente no nulo es perpendicular a su curva de nivel, las curvas $u=\text{constante}$ y $v=\text{constante}$ que pasan por $z_0$ se cortan en ángulo recto.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-ortogonal).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $\nabla u\cdot\nabla v=u_xv_x+u_yv_y=u_x(-u_y)+u_yu_x=0$. Y $\lvert\nabla u\rvert^2=u_x^2+u_y^2=u_x^2+v_x^2=\lvert f'\rvert^2$, y $\lvert\nabla v\rvert^2=v_x^2+v_y^2=v_x^2+u_x^2=\lvert f'\rvert^2$. Si $f'(z_0)\ne0$, los gradientes no se anulan y apuntan en direcciones ortogonales, y las curvas de nivel son perpendiculares a ellos. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-ortogonal).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $\nabla u\cdot\nabla v=u_xv_x+u_yv_y=u_x(-u_y)+u_yu_x=0$. Y $\lvert\nabla u\rvert^2=u_x^2+u_y^2=u_x^2+v_x^2=\lvert f'\rvert^2$, y $\lvert\nabla v\rvert^2=v_x^2+v_y^2=v_x^2+u_x^2=\lvert f'\rvert^2$. Si $f'(z_0)\ne0$, los gradientes no se anulan y apuntan en direcciones ortogonales, y las curvas de nivel son perpendiculares a ellos.
 
 ∎
 
@@ -190,7 +190,7 @@ Salen de un cambio de variables: como $x=\tfrac{z+\bar z}2$ e $y=\tfrac{z-\bar z
 2. $2\,\dfrac{\partial f}{\partial\bar z}=(u_x-v_y)+i(v_x+u_y)$; por tanto, $f$ cumple las ecuaciones de Cauchy-Riemann en un punto si y solo si $\dfrac{\partial f}{\partial\bar z}=0$ ahí, y entonces $f'=\dfrac{\partial f}{\partial z}$.
 3. El **jacobiano** (*Jacobian*) real de $f$ es $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2$; si $f$ es holomorfa vale $\lvert f'\rvert^2$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-wirt-prop).** (1) $df=f_x\,dx+f_y\,dy$ con $dx=\tfrac12(dz+d\bar z)$ y $dy=\tfrac1{2i}(dz-d\bar z)$; al agrupar, el coeficiente de $dz$ es $\tfrac12(f_x-if_y)=\partial_zf$ y el de $d\bar z$ es $\tfrac12(f_x+if_y)=\partial_{\bar z}f$. (2) Con $f_x=u_x+iv_x$ y $f_y=u_y+iv_y$, $f_x+if_y=(u_x-v_y)+i(v_x+u_y)$, que se anula si y solo si $u_x=v_y$ y $v_x=-u_y$. Entonces, con [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $f_y=u_y+iv_y=-v_x+iu_x=i f_x$, y $\partial_zf=\tfrac12(f_x-if_y)=\tfrac12(f_x+f_x)=f_x=u_x+iv_x=f'$. (3) $\partial_zf=\tfrac12\big((u_x+v_y)+i(v_x-u_y)\big)$ y $\partial_{\bar z}f=\tfrac12\big((u_x-v_y)+i(v_x+u_y)\big)$, de modo que $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2=\tfrac14\big[(u_x+v_y)^2-(u_x-v_y)^2+(v_x-u_y)^2-(v_x+u_y)^2\big]=u_xv_y-u_yv_x$, el determinante de la matriz de parciales. Si $\partial_{\bar z}f=0$, es $\lvert f'\rvert^2$. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-wirt-prop).** (1) $df=f_x\,dx+f_y\,dy$ con $dx=\tfrac12(dz+d\bar z)$ y $dy=\tfrac1{2i}(dz-d\bar z)$; al agrupar, el coeficiente de $dz$ es $\tfrac12(f_x-if_y)=\partial_zf$ y el de $d\bar z$ es $\tfrac12(f_x+if_y)=\partial_{\bar z}f$. (2) Con $f_x=u_x+iv_x$ y $f_y=u_y+iv_y$, $f_x+if_y=(u_x-v_y)+i(v_x+u_y)$, que se anula si y solo si $u_x=v_y$ y $v_x=-u_y$. Entonces, con [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $f_y=u_y+iv_y=-v_x+iu_x=i f_x$, y $\partial_zf=\tfrac12(f_x-if_y)=\tfrac12(f_x+f_x)=f_x=u_x+iv_x=f'$. (3) $\partial_zf=\tfrac12\big((u_x+v_y)+i(v_x-u_y)\big)$ y $\partial_{\bar z}f=\tfrac12\big((u_x-v_y)+i(v_x+u_y)\big)$, de modo que $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2=\tfrac14\big[(u_x+v_y)^2-(u_x-v_y)^2+(v_x-u_y)^2-(v_x+u_y)^2\big]=u_xv_y-u_yv_x$, el determinante de la matriz de parciales. Si $\partial_{\bar z}f=0$, es $\lvert f'\rvert^2$.
 
 ∎
 
@@ -200,13 +200,13 @@ Con esto, la **holomorfía se lee de un vistazo**: una fórmula en $z$ y $\bar z
 
 ## Partes real e imaginaria armónicas y la conjugada armónica (las propiedades de las armónicas están en Ecuaciones en derivadas parciales)
 
-Las ecuaciones de Cauchy-Riemann ligan $u$ con $v$ tan fuerte que cada una resuelve una ecuación en derivadas parciales por sí sola. Las propiedades de esas funciones (media, máximo, problema de Dirichlet) se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html); aquí solo importa de dónde salen.
+Las ecuaciones de Cauchy-Riemann ligan $u$ con $v$ tan fuerte que cada una resuelve una ecuación en derivadas parciales por sí sola. Las propiedades de esas funciones (media, máximo, problema de Dirichlet) se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/08-funciones-armonicas.html); aquí solo importa de dónde salen.
 
 **Definición 2.18** (función armónica). Una función real $u$ de clase $C^2$ en un abierto $\Omega\subseteq\mathbb R^2$ es **armónica** (*harmonic*) si $\Delta u=u_{xx}+u_{yy}=0$. Dos armónicas $u,v$ son **conjugadas armónicas** (*harmonic conjugates*) si $u+iv$ es holomorfa.
 
 **Teorema 2.19** (las partes real e imaginaria son armónicas). Si $f=u+iv$ es holomorfa en $\Omega$ y $u,v\in C^2$, entonces $u$ y $v$ son armónicas.
 
-**Demostración · [Teorema 2.19](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-armonicas).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_{xx}=(v_y)_x=v_{yx}$ y $u_{yy}=(-v_x)_y=-v_{xy}$. Con $v\in C^2$ las parciales mixtas coinciden (Schwarz), así que $u_{xx}+u_{yy}=v_{yx}-v_{xy}=0$. Para $v$: $v_{xx}=(-u_y)_x=-u_{yx}$ y $v_{yy}=(u_x)_y=u_{xy}$, con suma $0$. $\blacksquare$
+**Demostración · [Teorema 2.19](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-armonicas).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_{xx}=(v_y)_x=v_{yx}$ y $u_{yy}=(-v_x)_y=-v_{xy}$. Con $v\in C^2$ las parciales mixtas coinciden (Schwarz), así que $u_{xx}+u_{yy}=v_{yx}-v_{xy}=0$. Para $v$: $v_{xx}=(-u_y)_x=-u_{yx}$ y $v_{yy}=(u_x)_y=u_{xy}$, con suma $0$.
 
 ∎
 
@@ -224,7 +224,7 @@ $$
 v(x,y)=\int_{y_0}^{y}u_x(x,t)\,dt-\int_{x_0}^{x}u_y(s,y_0)\,ds .\tag{2.6}
 $$
 
-Derivando en $y$: $v_y=u_x(x,y)$. Derivando en $x$ (bajo la integral, lo que se permite porque $u_x\in C^1$): $v_x=\int_{y_0}^yu_{xx}(x,t)\,dt-u_y(x,y_0)$. Como $u$ es armónica, $u_{xx}=-u_{yy}$ y $\int_{y_0}^yu_{xx}\,dt=-\big(u_y(x,y)-u_y(x,y_0)\big)$, de donde $v_x=-u_y(x,y)$. Las parciales de $v$ son continuas ($u_x,u_y$ lo son), $v$ cumple Cauchy-Riemann con $u$, y por [Teorema 2.10](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-suf) $u+iv$ es holomorfa. Además $v\in C^2$, porque sus parciales $-u_y$ y $u_x$ son $C^1$, y $\Delta v=-u_{yx}+u_{xy}=0$. Unicidad: si $v_1$ y $v_2$ son conjugadas, $w=v_1-v_2$ cumple $w_x=-u_y+u_y=0$ y $w_y=u_x-u_x=0$ en el disco, que es conexo, así que $w$ es constante. $\blacksquare$
+Derivando en $y$: $v_y=u_x(x,y)$. Derivando en $x$ (bajo la integral, lo que se permite porque $u_x\in C^1$): $v_x=\int_{y_0}^yu_{xx}(x,t)\,dt-u_y(x,y_0)$. Como $u$ es armónica, $u_{xx}=-u_{yy}$ y $\int_{y_0}^yu_{xx}\,dt=-\big(u_y(x,y)-u_y(x,y_0)\big)$, de donde $v_x=-u_y(x,y)$. Las parciales de $v$ son continuas ($u_x,u_y$ lo son), $v$ cumple Cauchy-Riemann con $u$, y por [Teorema 2.10](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-suf) $u+iv$ es holomorfa. Además $v\in C^2$, porque sus parciales $-u_y$ y $u_x$ son $C^1$, y $\Delta v=-u_{yx}+u_{xy}=0$. Unicidad: si $v_1$ y $v_2$ son conjugadas, $w=v_1-v_2$ cumple $w_x=-u_y+u_y=0$ y $w_y=u_x-u_x=0$ en el disco, que es conexo, así que $w$ es constante.
 
 ∎
 
@@ -343,7 +343,7 @@ Los ejemplos más usados de holomorfas son los polinomios y sus cocientes.
 
 **Proposición 2.25** (factorización). Si $p(a)=0$, entonces $p(z)=(z-a)q(z)$ con $q$ polinomio de grado $n-1$. Por tanto, un polinomio de grado $n$ tiene, contando orden, como máximo $n$ ceros, y todo polinomio es entero.
 
-**Demostración · [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor).** $p(z)=p(z)-p(a)=\sum_k c_k(z^k-a^k)$ y $z^k-a^k=(z-a)(z^{k-1}+az^{k-2}+\dots+a^{k-1})$, así que $z-a$ divide a $p(z)$. Al repetir con $q$, cada cero quita un grado, así que no puede haber más de $n$. Un polinomio es suma y producto de $z$ y constantes, y entero por [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas). $\blacksquare$
+**Demostración · [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor).** $p(z)=p(z)-p(a)=\sum_k c_k(z^k-a^k)$ y $z^k-a^k=(z-a)(z^{k-1}+az^{k-2}+\dots+a^{k-1})$, así que $z-a$ divide a $p(z)$. Al repetir con $q$, cada cero quita un grado, así que no puede haber más de $n$. Un polinomio es suma y producto de $z$ y constantes, y entero por [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).
 
 ∎
 
@@ -359,7 +359,7 @@ Es el caso particular de la [proposición de lectura del cap. 1](https://aaramir
 
 **Teorema 2.28** (ceros y polos de una racional). Sea $R=P/Q$ racional de **grado** $d=\max(\deg P,\deg Q)$, con $P,Q$ sin ceros comunes. Entonces, contando orden y contando también el punto del infinito de la esfera de Riemann, $R$ tiene exactamente $d$ ceros y $d$ polos.
 
-**Demostración · [Teorema 2.28](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-grado).** Sean $p=\deg P$ y $q=\deg Q$. En ℂ, $R$ tiene $p$ ceros y $q$ polos, por el teorema fundamental del álgebra. En el infinito, $R(1/w)=\dfrac{c_pw^{-p}(1+O(w))}{d_qw^{-q}(1+O(w))}=\dfrac{c_p}{d_q}w^{q-p}(1+O(w))$: si $p>q$, un polo de orden $p-q$; si $p<q$, un cero de orden $q-p$; si $p=q$, ni cero ni polo (el valor es $c_p/d_q\ne0$). Total de ceros: $p+\max(0,q-p)=\max(p,q)$, y de polos: $q+\max(0,p-q)=\max(p,q)$. $\blacksquare$
+**Demostración · [Teorema 2.28](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-grado).** Sean $p=\deg P$ y $q=\deg Q$. En ℂ, $R$ tiene $p$ ceros y $q$ polos, por el teorema fundamental del álgebra. En el infinito, $R(1/w)=\dfrac{c_pw^{-p}(1+O(w))}{d_qw^{-q}(1+O(w))}=\dfrac{c_p}{d_q}w^{q-p}(1+O(w))$: si $p>q$, un polo de orden $p-q$; si $p<q$, un cero de orden $q-p$; si $p=q$, ni cero ni polo (el valor es $c_p/d_q\ne0$). Total de ceros: $p+\max(0,q-p)=\max(p,q)$, y de polos: $q+\max(0,p-q)=\max(p,q)$.
 
 ∎
 
@@ -395,7 +395,7 @@ $$
 \frac{P}{Q}-\frac{A}{(z-a)^m}=\frac{P-AQ_1}{(z-a)^mQ_1}
 $$
 
-y el numerador se anula en $a$ (por la elección de $A$), así que es $(z-a)P_2$ por la [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor); se simplifica un factor $z-a$ y queda una racional propia con denominador de grado menor. Por hipótesis de inducción se descompone, y [(2.7)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-fracc) se completa. *Unicidad.* Si hubiera dos descomposiciones, la diferencia sería $T(z)+\sum B_{k,j}/(z-a_k)^j=0$ con $T$ polinomio. Si algún $B_{k,j}\ne0$, sea $m$ el mayor $j$ con $B_{k,j}\ne0$ en un cierto $a_k$; al multiplicar por $(z-a_k)^m$ y hacer $z\to a_k$ todos los términos tienden a $0$ salvo $B_{k,m}$, y queda $B_{k,m}=0$, absurdo. Entonces todos los $B$ son cero y $T=0$. *Fórmulas.* Para un polo simple, $g_k(z)=(z-a_k)R(z)=P(z)/\tilde Q(z)$ con $\tilde Q(z)=Q(z)/(z-a_k)$ y $\tilde Q(a_k)=Q'(a_k)$. En general, $g_k(z)=A_{k,m_k}+A_{k,m_k-1}(z-a_k)+\cdots$ más un resto $(z-a_k)^{m_k}h(z)$ con $h$ racional sin polo en $a_k$ (aquí caben $S$ y las piezas de los otros polos). Al derivar $i<m_k$ veces y evaluar en $a_k$, el resto aporta $0$ por la regla del producto, y queda $g_k^{(i)}(a_k)=i!\,A_{k,m_k-i}$. $\blacksquare$
+y el numerador se anula en $a$ (por la elección de $A$), así que es $(z-a)P_2$ por la [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor); se simplifica un factor $z-a$ y queda una racional propia con denominador de grado menor. Por hipótesis de inducción se descompone, y [(2.7)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-fracc) se completa. *Unicidad.* Si hubiera dos descomposiciones, la diferencia sería $T(z)+\sum B_{k,j}/(z-a_k)^j=0$ con $T$ polinomio. Si algún $B_{k,j}\ne0$, sea $m$ el mayor $j$ con $B_{k,j}\ne0$ en un cierto $a_k$; al multiplicar por $(z-a_k)^m$ y hacer $z\to a_k$ todos los términos tienden a $0$ salvo $B_{k,m}$, y queda $B_{k,m}=0$, absurdo. Entonces todos los $B$ son cero y $T=0$. *Fórmulas.* Para un polo simple, $g_k(z)=(z-a_k)R(z)=P(z)/\tilde Q(z)$ con $\tilde Q(z)=Q(z)/(z-a_k)$ y $\tilde Q(a_k)=Q'(a_k)$. En general, $g_k(z)=A_{k,m_k}+A_{k,m_k-1}(z-a_k)+\cdots$ más un resto $(z-a_k)^{m_k}h(z)$ con $h$ racional sin polo en $a_k$ (aquí caben $S$ y las piezas de los otros polos). Al derivar $i<m_k$ veces y evaluar en $a_k$, el resto aporta $0$ por la regla del producto, y queda $g_k^{(i)}(a_k)=i!\,A_{k,m_k-i}$.
 
 ∎
 

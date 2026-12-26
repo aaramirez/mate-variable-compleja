@@ -27,7 +27,7 @@ En la recta real extender no es rígido: $g(x)=e^{-1/x}$ si $x>0$ y $g(x)=0$ si 
 
 **Teorema 12.2** (unicidad de la continuación). Sean $D\subset\Omega$ regiones y $f$ holomorfa en $D$. Si $F$ y $G$ son holomorfas en $\Omega$ y coinciden con $f$ en $D$ (basta con que coincidan en un abierto no vacío de $D$, o en un conjunto con un punto de acumulación en $\Omega$), entonces $F=G$ en $\Omega$.
 
-**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad).** Se pasa del disco (cap. 4) a la región con el argumento de abierto y cerrado. Sea $A=\{w\in\Omega:\ F^{(k)}(w)=G^{(k)}(w)\ \forall k\ge0\}$. Es **cerrado** (intersección de conjuntos cerrados, porque las derivadas son continuas). Es **abierto**: si $w\in A$ y $D(w,r)\subset\Omega$, por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) $F$ y $G$ son iguales en $D(w,r)$ a series con los mismos coeficientes, luego $F=G$ ahí y todo el disco está en $A$. Es **no vacío**: en el abierto (o en el punto de acumulación, por la identidad en el disco) donde $F=G$ coinciden todas las derivadas. Como $\Omega$ es conexa, $A=\Omega$. $\blacksquare$
+**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad).** Se pasa del disco (cap. 4) a la región con el argumento de abierto y cerrado. Sea $A=\{w\in\Omega:\ F^{(k)}(w)=G^{(k)}(w)\ \forall k\ge0\}$. Es **cerrado** (intersección de conjuntos cerrados, porque las derivadas son continuas). Es **abierto**: si $w\in A$ y $D(w,r)\subset\Omega$, por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) $F$ y $G$ son iguales en $D(w,r)$ a series con los mismos coeficientes, luego $F=G$ ahí y todo el disco está en $A$. Es **no vacío**: en el abierto (o en el punto de acumulación, por la identidad en el disco) donde $F=G$ coinciden todas las derivadas. Como $\Omega$ es conexa, $A=\Omega$.
 
 ∎
 
@@ -57,7 +57,7 @@ La intersección de dos discos es convexa: basta que $f_0=f_1$ en un abierto no 
 
 **Proposición 12.5** (un paso de la cadena). Sea $f$ holomorfa en $D(a,R)$ y $b\in D(a,R)$. La serie de Taylor de $f$ en $b$ tiene radio $R_b\ge R-\lvert b-a\rvert$ y suma $f$ en $D(b,R_b)\cap D(a,R)$. Si $R_b>R-\lvert b-a\rvert$, el disco $D(b,R_b)$ sale de $D(a,R)$ y la serie en $b$ **extiende** a $f$ a la unión de los dos discos.
 
-**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-paso).** El disco $D(b,R-\lvert b-a\rvert)$ está en $D(a,R)$, donde $f$ es holomorfa, y por el teorema de Taylor ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)) la serie en $b$ converge a $f$ en él: $R_b\ge R-\lvert b-a\rvert$. En $D(b,R_b)\cap D(a,R)$, convexo, la suma de la serie y $f$ coinciden cerca de $b$ y por tanto en toda la intersección; así quedan pegadas en la unión. $\blacksquare$
+**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-paso).** El disco $D(b,R-\lvert b-a\rvert)$ está en $D(a,R)$, donde $f$ es holomorfa, y por el teorema de Taylor ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)) la serie en $b$ converge a $f$ en él: $R_b\ge R-\lvert b-a\rvert$. En $D(b,R_b)\cap D(a,R)$, convexo, la suma de la serie y $f$ coinciden cerca de $b$ y por tanto en toda la intersección; así quedan pegadas en la unión.
 
 ∎
 
@@ -99,7 +99,7 @@ El cap. 4 dijo que sobre el círculo de convergencia «no hay regla general». L
 
 *Las $g_j$ se pegan.* Sean $D_i\cap D_j\ne\emptyset$ y $p$ un punto de la intersección. La proyección sobre el disco cerrado $\overline D(0,R)$ no aumenta las distancias y deja fijos $b_i$ y $b_j$ (están en el círculo), así que la proyección $p'$ de $p$ sobre $\lvert z\rvert=R$ (o $p$ mismo, si ya está dentro) cumple $\lvert p'-b_i\rvert\le\lvert p-b_i\rvert$ y lo mismo con $b_j$: está en $D_i\cap D_j$. Esta intersección es abierta, luego contiene puntos con $\lvert z\rvert<R$ cerca de $p'$. En el abierto no vacío $D_i\cap D_j\cap D(0,R)$, $g_i=f=g_j$, y como $D_i\cap D_j$ es convexo, la identidad da $g_i=g_j$ en todo $D_i\cap D_j$.
 
-Se define entonces $F=f$ en $D(0,R)$ y $F=g_j$ en $D_j$: queda bien definida y holomorfa en el abierto $U=D(0,R)\cup D_1\cup\dots\cup D_m$. Como $U$ contiene el compacto $\overline D(0,R)$, contiene un disco $D(0,R+\varepsilon)$. Por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html), la serie de Taylor de $F$ en $0$, que es $\sum a_nz^n$, converge en $D(0,R+\varepsilon)$: el radio sería $\ge R+\varepsilon$, y contradice que sea $R$. $\blacksquare$
+Se define entonces $F=f$ en $D(0,R)$ y $F=g_j$ en $D_j$: queda bien definida y holomorfa en el abierto $U=D(0,R)\cup D_1\cup\dots\cup D_m$. Como $U$ contiene el compacto $\overline D(0,R)$, contiene un disco $D(0,R+\varepsilon)$. Por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html), la serie de Taylor de $F$ en $0$, que es $\sum a_nz^n$, converge en $D(0,R+\varepsilon)$: el radio sería $\ge R+\varepsilon$, y contradice que sea $R$.
 
 ∎
 
@@ -115,7 +115,7 @@ $$
 
 y el primer término tiende a $0$ mientras la serie converge absolutamente (la dominan $\frac2{\lvert1-z\rvert}\sum(\frac1n-\frac1{n+1})$). La tercera tiene términos de módulo $1/n^2$.
 
-*Singularidad en $1$.* En $D(0,1)$ las sumas son $f_1=\frac1{1-z}$ y $f_2=-\operatorname{Log}(1-z)$ (ambas tienen derivada $\frac1{1-z}$, como las series, y se anulan en $0$). Si $g$ extendiera $f_1$ o $f_2$ a $D(1,r)$, sería continua y acotada cerca de $1$; pero $f_1(x)=\frac1{1-x}$ y $f_2(x)=-\ln(1-x)$ no lo están cuando $x\to1^-$. Para la tercera, $f_3'(z)=\sum z^{n-1}/n=-\operatorname{Log}(1-z)/z$ no es acotada cuando $x\to1^-$, y una extensión $g$ tendría $g'=f_3'$ continua, luego acotada, cerca de $1$. $\blacksquare$
+*Singularidad en $1$.* En $D(0,1)$ las sumas son $f_1=\frac1{1-z}$ y $f_2=-\operatorname{Log}(1-z)$ (ambas tienen derivada $\frac1{1-z}$, como las series, y se anulan en $0$). Si $g$ extendiera $f_1$ o $f_2$ a $D(1,r)$, sería continua y acotada cerca de $1$; pero $f_1(x)=\frac1{1-x}$ y $f_2(x)=-\ln(1-x)$ no lo están cuando $x\to1^-$. Para la tercera, $f_3'(z)=\sum z^{n-1}/n=-\operatorname{Log}(1-z)/z$ no es acotada cuando $x\to1^-$, y una extensión $g$ tendría $g'=f_3'$ continua, luego acotada, cerca de $1$.
 
 ∎
 
@@ -153,7 +153,7 @@ $$
 f(\rho\zeta)=\sum_{n<m}(\rho\zeta)^{2^n}+\sum_{n\ge m}\rho^{2^n}=S_m(\rho\zeta)+f\bigl(\rho^{2^m}\bigr),\tag{12.3}
 $$
 
-con $S_m$ una suma finita, acotada. Como $\rho^{2^m}\to1^-$, $\lvert f(\rho\zeta)\rvert\to\infty$. Si $\zeta$ fuera regular, con $g$ holomorfa en $D(\zeta,r)$, $g$ sería acotada cerca de $\zeta$ y también $f(\rho\zeta)=g(\rho\zeta)$: contradicción. El conjunto de los puntos regulares es abierto, así que el de los singulares es cerrado; contiene las raíces de orden $2^m$ (los ángulos $2\pi j/2^m$), que son densas, y es todo el círculo. $\blacksquare$
+con $S_m$ una suma finita, acotada. Como $\rho^{2^m}\to1^-$, $\lvert f(\rho\zeta)\rvert\to\infty$. Si $\zeta$ fuera regular, con $g$ holomorfa en $D(\zeta,r)$, $g$ sería acotada cerca de $\zeta$ y también $f(\rho\zeta)=g(\rho\zeta)$: contradicción. El conjunto de los puntos regulares es abierto, así que el de los singulares es cerrado; contiene las raíces de orden $2^m$ (los ángulos $2\pi j/2^m$), que son densas, y es todo el círculo.
 
 ∎
 
@@ -183,7 +183,7 @@ La condición (ii) dice que cada elemento es continuación directa de sus vecino
 
 *Cerrado.* Sea $t_n\in T$, $t_n\to t_0$. Para $n$ grande, $\gamma(t_n)\in D_{t_0}\cap E_{t_0}$, $f_{t_n}=f_{t_0}$ y $g_{t_n}=g_{t_0}$ en las intersecciones, y $f_{t_n}=g_{t_n}$ cerca de $\gamma(t_n)$: luego $f_{t_0}=g_{t_0}$ en un abierto no vacío del convexo $D_{t_0}\cap E_{t_0}$, y por la identidad en todo él, entorno de $\gamma(t_0)$.
 
-Como $[0,1]$ es conexo, $T=[0,1]$. $\blacksquare$
+Como $[0,1]$ es conexo, $T=[0,1]$.
 
 ∎
 
@@ -207,7 +207,7 @@ La idea: si se deforma un poquito el camino, los mismos discos siguen sirviendo 
 
 *La misma cadena continúa $f$ a lo largo de $\gamma_s$.* Los elementos $(g_j,\,D'_t)$, con $D'_t\subset E_j$ un disco centrado en $\gamma_s(t)$ para $t\in[t_{j-1},t_j]$, cumplen la definición (porque $g_j=g_{j+1}$ en $E_j\cap E_{j+1}$) y parten de $f$. Por unicidad son *la* continuación, y terminan en $g_n$, que no depende de $s$. Luego $e(s)=g_n$ si $\lvert s-s_0\rvert<\varepsilon$.
 
-Una función localmente constante en $[0,1]$ es constante: $e(0)=e(1)$. $\blacksquare$
+Una función localmente constante en $[0,1]$ es constante: $e(0)=e(1)$.
 
 ∎
 
@@ -239,7 +239,7 @@ $$
 f_t(z)=L(t)+\operatorname{Log}\frac{z-c}{\lambda(t)-c},\qquad z\in D\bigl(\lambda(t),\lvert\lambda(t)-c\rvert\bigr),
 $$
 
-son una continuación a lo largo de $\lambda$ (el cociente cae en $D(1,1)$) que empieza en una determinación de $\log(z-c)$ y termina en esa más $L(1)-L(0)=2\pi i\,n$. Para el producto se exponencia. $\blacksquare$
+son una continuación a lo largo de $\lambda$ (el cociente cae en $D(1,1)$) que empieza en una determinación de $\log(z-c)$ y termina en esa más $L(1)-L(0)=2\pi i\,n$. Para el producto se exponencia.
 
 ∎
 
@@ -267,7 +267,7 @@ Converge absolutamente ($\lvert t^{z-1}e^{-t}\rvert=t^{x-1}e^{-t}$, integrable e
 
 **Proposición 12.23** (ecuación funcional). Para $\operatorname{Re}z>0$, $\Gamma(z+1)=z\,\Gamma(z)$. Como $\Gamma(1)=\int_0^\infty e^{-t}dt=1$, queda $\Gamma(n+1)=n!$ para $n\in\mathbb N$.
 
-**Demostración · [Proposición 12.23](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-ec-funcional).** Por partes en $[\epsilon,T]$: $\int_\epsilon^Tt^ze^{-t}dt=\bigl[-t^ze^{-t}\bigr]_\epsilon^T+z\int_\epsilon^Tt^{z-1}e^{-t}dt$. Los términos de borde tienden a $0$ cuando $\epsilon\to0$, $T\to\infty$ ($\lvert t^ze^{-t}\rvert=t^xe^{-t}$, $x>0$) y queda $\Gamma(z+1)=z\Gamma(z)$. Para $n$ entero, $\Gamma(n+1)=n\Gamma(n)=\dots=n!\,\Gamma(1)$. $\blacksquare$
+**Demostración · [Proposición 12.23](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-ec-funcional).** Por partes en $[\epsilon,T]$: $\int_\epsilon^Tt^ze^{-t}dt=\bigl[-t^ze^{-t}\bigr]_\epsilon^T+z\int_\epsilon^Tt^{z-1}e^{-t}dt$. Los términos de borde tienden a $0$ cuando $\epsilon\to0$, $T\to\infty$ ($\lvert t^ze^{-t}\rvert=t^xe^{-t}$, $x>0$) y queda $\Gamma(z+1)=z\Gamma(z)$. Para $n$ entero, $\Gamma(n+1)=n\Gamma(n)=\dots=n!\,\Gamma(1)$.
 
 ∎
 
@@ -283,7 +283,7 @@ $$
 
 Como $\operatorname{Re}(z+k)>0$, el numerador es holomorfo, y el denominador solo se anula en los puntos quitados: $\Gamma_k$ es holomorfa en $U_k$. En $\operatorname{Re}z>0$, aplicar $k$ veces la ecuación funcional da $\Gamma(z+k)=z(z+1)\cdots(z+k-1)\Gamma(z)$, es decir $\Gamma_k=\Gamma$: cada $\Gamma_k$ es una continuación de la integral. Dos de ellas, $\Gamma_k$ y $\Gamma_{k+1}$, son holomorfas en la región $U_k\subset U_{k+1}$ y coinciden en $\operatorname{Re}z>0$; por el [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad) coinciden en todo $U_k$. Así las $\Gamma_k$ se pegan en una sola función holomorfa en $\mathbb C\setminus\{0,-1,-2,\dots\}$, que es una región (el plano sin un conjunto discreto y cerrado), y la unicidad de la extensión es otra vez el [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad). La ecuación funcional vale en todo punto: $\Gamma(z+1)$ y $z\Gamma(z)$ son holomorfas en esa región y coinciden en $\operatorname{Re}z>0$.
 
-*Polos.* Cerca de $z=-n$, $\Gamma(z)=\Gamma(z+n+1)/[z(z+1)\cdots(z+n)]$: el numerador vale $\Gamma(1)=1$ en $-n$ y el denominador tiene un cero simple con el factor restante $(-n)(-n+1)\cdots(-1)=(-1)^nn!$. Luego $(z+n)\Gamma(z)\to(-1)^n/n!$. $\blacksquare$
+*Polos.* Cerca de $z=-n$, $\Gamma(z)=\Gamma(z+n+1)/[z(z+1)\cdots(z+n)]$: el numerador vale $\Gamma(1)=1$ en $-n$ y el denominador tiene un cero simple con el factor restante $(-n)(-n+1)\cdots(-1)=(-1)^nn!$. Luego $(z+n)\Gamma(z)\to(-1)^n/n!$.
 
 ∎
 

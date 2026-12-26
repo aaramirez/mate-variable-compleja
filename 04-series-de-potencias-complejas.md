@@ -29,7 +29,7 @@ El primer paso es una comparación con la **serie geométrica** (*geometric seri
 
 **Lema 4.2** (lema de Abel). Si $\lvert c_n\rvert\rho^n\le M$ para todo $n$, entonces $\sum c_n(z-a)^n$ converge absolutamente para $\lvert z-a\rvert<\rho$.
 
-**Demostración · [Lema 4.2](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-abel).** Con $q=\lvert z-a\rvert/\rho<1$, $\lvert c_n(z-a)^n\rvert=\lvert c_n\rvert\rho^nq^n\le Mq^n$, y $\sum Mq^n$ converge. $\blacksquare$
+**Demostración · [Lema 4.2](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-abel).** Con $q=\lvert z-a\rvert/\rho<1$, $\lvert c_n(z-a)^n\rvert=\lvert c_n\rvert\rho^nq^n\le Mq^n$, y $\sum Mq^n$ converge.
 
 ∎
 
@@ -45,7 +45,7 @@ La idea: el límite superior dice cuántos términos son «grandes», y basta co
 
 *Fuera.* Si $\lvert z-a\rvert>R$, entonces $\lvert z-a\rvert L>1$, y por la misma definición $\lvert c_n\rvert^{1/n}>1/\lvert z-a\rvert$ para infinitos $n$: allí $\lvert c_n(z-a)^n\rvert>1$. El término general no tiende a $0$ y la serie diverge.
 
-*Uniformidad.* Si $r<R$, la serie $\sum\lvert c_n\rvert r^n$ converge (es el caso «dentro» en un punto con $\lvert z-a\rvert=r$). Como $\lvert c_n(z-a)^n\rvert\le\lvert c_n\rvert r^n$ en $\overline D(a,r)$, el criterio M de Weierstrass da convergencia uniforme ([Sucesiones y series, cap. 7](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)), y un límite uniforme de polinomios continuos es continuo. $\blacksquare$
+*Uniformidad.* Si $r<R$, la serie $\sum\lvert c_n\rvert r^n$ converge (es el caso «dentro» en un punto con $\lvert z-a\rvert=r$). Como $\lvert c_n(z-a)^n\rvert\le\lvert c_n\rvert r^n$ en $\overline D(a,r)$, el criterio M de Weierstrass da convergencia uniforme ([Sucesiones y series, cap. 7](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)), y un límite uniforme de polinomios continuos es continuo.
 
 ∎
 
@@ -79,7 +79,7 @@ Lo que ahora importa es que la suma de una serie de potencias es *derivable en $
 
 **Lema 4.6** (la derivada y la primitiva no cambian el radio). Las series $\sum c_n(z-a)^n$, $\ \sum n\,c_n(z-a)^{n-1}$ y $\ \sum\frac{c_n}{n+1}(z-a)^{n+1}$ tienen el mismo radio de convergencia (la última es una **primitiva**, *antiderivative*, de la serie).
 
-**Demostración · [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada).** Para $z\ne a$, $\sum n c_n(z-a)^{n-1}$ converge si y solo si $\sum nc_n(z-a)^n$ converge (se multiplica por la constante $(z-a)$), y esta última tiene coeficientes $nc_n$. Como $n^{1/n}\to1$, $\limsup\lvert nc_n\rvert^{1/n}=\limsup n^{1/n}\lvert c_n\rvert^{1/n}=\limsup\lvert c_n\rvert^{1/n}$: un factor que tiende a $1$ no cambia el límite superior, finito o infinito. El mismo argumento vale con $1/(n+1)$, pues $(n+1)^{-1/n}\to1$. $\blacksquare$
+**Demostración · [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada).** Para $z\ne a$, $\sum n c_n(z-a)^{n-1}$ converge si y solo si $\sum nc_n(z-a)^n$ converge (se multiplica por la constante $(z-a)$), y esta última tiene coeficientes $nc_n$. Como $n^{1/n}\to1$, $\limsup\lvert nc_n\rvert^{1/n}=\limsup n^{1/n}\lvert c_n\rvert^{1/n}=\limsup\lvert c_n\rvert^{1/n}$: un factor que tiende a $1$ no cambia el límite superior, finito o infinito. El mismo argumento vale con $1/(n+1)$, pues $(n+1)^{-1/n}\to1$.
 
 ∎
 
@@ -93,7 +93,7 @@ $$
 \frac{f(z)-f(z_0)}{z-z_0}-\sum_{n\ge1}n\,c_nz_0^{n-1}=\sum_{n\ge1}c_n\big(q_n(z)-nz_0^{n-1}\big),\tag{4.2}
 $$
 
-y cada sumando está acotado por $2n\lvert c_n\rvert r^{n-1}$. Por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), $\sum n\lvert c_n\rvert r^{n-1}$ converge ($r<R$): dado $\varepsilon>0$ hay $N$ con $\sum_{n>N}2n\lvert c_n\rvert r^{n-1}<\varepsilon/2$. La parte $n\le N$ de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es una suma finita de funciones continuas de $z$ que se anula en $z=z_0$ (porque $q_n(z_0)=nz_0^{n-1}$): hay $\delta>0$ con valor absoluto menor que $\varepsilon/2$ si $\lvert z-z_0\rvert<\delta$. Así el lado izquierdo de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es menor que $\varepsilon$, y $f'(z_0)=\sum nc_nz_0^{n-1}$. $\blacksquare$
+y cada sumando está acotado por $2n\lvert c_n\rvert r^{n-1}$. Por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), $\sum n\lvert c_n\rvert r^{n-1}$ converge ($r<R$): dado $\varepsilon>0$ hay $N$ con $\sum_{n>N}2n\lvert c_n\rvert r^{n-1}<\varepsilon/2$. La parte $n\le N$ de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es una suma finita de funciones continuas de $z$ que se anula en $z=z_0$ (porque $q_n(z_0)=nz_0^{n-1}$): hay $\delta>0$ con valor absoluto menor que $\varepsilon/2$ si $\lvert z-z_0\rvert<\delta$. Así el lado izquierdo de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es menor que $\varepsilon$, y $f'(z_0)=\sum nc_nz_0^{n-1}$.
 
 ∎
 
@@ -117,7 +117,7 @@ $$
 
 En particular, dos series con el mismo centro que dan la misma función en un entorno de $a$ tienen los mismos coeficientes.
 
-**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor).** Por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa), $f'$ es la serie $\sum nc_n(z-a)^{n-1}$, que tiene radio $R$ y a la que se aplica de nuevo el teorema; por inducción, $f^{(k)}(z)=\sum_{n\ge k}n(n-1)\cdots(n-k+1)\,c_n(z-a)^{n-k}$. En $z=a$ solo sobrevive $n=k$: $f^{(k)}(a)=k!\,c_k$. Si dos series coinciden cerca de $a$, tienen las mismas derivadas en $a$ y por [(4.3)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-coef) los mismos coeficientes. $\blacksquare$
+**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor).** Por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa), $f'$ es la serie $\sum nc_n(z-a)^{n-1}$, que tiene radio $R$ y a la que se aplica de nuevo el teorema; por inducción, $f^{(k)}(z)=\sum_{n\ge k}n(n-1)\cdots(n-k+1)\,c_n(z-a)^{n-k}$. En $z=a$ solo sobrevive $n=k$: $f^{(k)}(a)=k!\,c_k$. Si dos series coinciden cerca de $a$, tienen las mismas derivadas en $a$ y por [(4.3)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-coef) los mismos coeficientes.
 
 ∎
 
@@ -125,7 +125,7 @@ Por eso a $\sum\frac{f^{(n)}(a)}{n!}(z-a)^n$ se la llama **serie de Taylor** (*T
 
 **Proposición 4.10** (la primitiva de una serie). Si $f=\sum c_n(z-a)^n$ en $D(a,R)$, la serie $F(z)=\sum\frac{c_n}{n+1}(z-a)^{n+1}$ tiene radio $R$ y $F'=f$ en $D(a,R)$.
 
-**Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-primitiva).** El radio es $R$ por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), y $F'=\sum c_n(z-a)^n=f$ por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa). $\blacksquare$
+**Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-primitiva).** El radio es $R$ por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), y $F'=\sum c_n(z-a)^n=f$ por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa).
 
 ∎
 
@@ -161,13 +161,13 @@ En la recta real, una función derivable puede anularse en infinitos puntos que 
 
 **Lema 4.12** (ceros aislados). Sea $f=\sum c_n(z-a)^n$ con radio $R>0$ y no todos los $c_n$ nulos, y sea $m$ el menor índice con $c_m\ne0$. Entonces $f(z)=(z-a)^mg(z)$ con $g$ una serie de radio $R$ y $g(a)=c_m\ne0$, y existe $\rho>0$ tal que $f(z)\ne0$ para $0<\lvert z-a\rvert<\rho$: el cero $a$ es **aislado** (*isolated zero*).
 
-**Demostración · [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros).** $g(z)=\sum_{n\ge m}c_n(z-a)^{n-m}$ tiene el mismo radio (se divide por una potencia de $z-a$) y es continua por el [Teorema 4.3](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-hadamard). Como $g(a)=c_m\ne0$, $g\ne0$ en un disco $D(a,\rho)$, y en él $f(z)=(z-a)^mg(z)\ne0$ si $z\ne a$. $\blacksquare$
+**Demostración · [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros).** $g(z)=\sum_{n\ge m}c_n(z-a)^{n-m}$ tiene el mismo radio (se divide por una potencia de $z-a$) y es continua por el [Teorema 4.3](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-hadamard). Como $g(a)=c_m\ne0$, $g\ne0$ en un disco $D(a,\rho)$, y en él $f(z)=(z-a)^mg(z)\ne0$ si $z\ne a$.
 
 ∎
 
 **Teorema 4.13** (identidad para series). Si $f=\sum c_n(z-a)^n$ tiene radio $R>0$ y existe una sucesión $z_k\to a$, con $z_k\ne a$ y $f(z_k)=0$ para todo $k$, entonces todos los $c_n$ son $0$ y $f\equiv0$ en $D(a,R)$.
 
-**Demostración · [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local).** Si algún $c_n\ne0$, el [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros) da un disco perforado alrededor de $a$ sin ceros, y los $z_k$ terminarían dentro de él. Contradicción: todos los $c_n$ son nulos. $\blacksquare$
+**Demostración · [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local).** Si algún $c_n\ne0$, el [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros) da un disco perforado alrededor de $a$ sin ceros, y los $z_k$ terminarían dentro de él. Contradicción: todos los $c_n$ son nulos.
 
 ∎
 
@@ -177,7 +177,7 @@ El teorema local es sobre un disco pequeño. Para llevarlo a todo el disco de co
 
 **Proposición 4.14** (recentrar una serie). Sea $f=\sum c_n(z-a)^n$ con radio $R$ y $b\in D(a,R)$. Entonces $f(z)=\sum_{k\ge0}d_k(z-b)^k$ para $\lvert z-b\rvert<R-\lvert b-a\rvert$, con $d_k=\sum_{n\ge k}\binom nk c_n(b-a)^{n-k}$.
 
-**Demostración · [Proposición 4.14](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-recentrado).** Escribe $(z-a)^n=\big((z-b)+(b-a)\big)^n=\sum_{k\le n}\binom nk(z-b)^k(b-a)^{n-k}$. La serie doble $\sum_n\sum_{k\le n}\lvert c_n\rvert\binom nk\lvert z-b\rvert^k\lvert b-a\rvert^{n-k}=\sum_n\lvert c_n\rvert(\lvert z-b\rvert+\lvert b-a\rvert)^n$ converge porque $\lvert z-b\rvert+\lvert b-a\rvert<R$. Una serie doble absolutamente convergente se suma en cualquier orden: agrupar por potencias de $z-b$ da los $d_k$ y su suma es $f(z)$. $\blacksquare$
+**Demostración · [Proposición 4.14](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-recentrado).** Escribe $(z-a)^n=\big((z-b)+(b-a)\big)^n=\sum_{k\le n}\binom nk(z-b)^k(b-a)^{n-k}$. La serie doble $\sum_n\sum_{k\le n}\lvert c_n\rvert\binom nk\lvert z-b\rvert^k\lvert b-a\rvert^{n-k}=\sum_n\lvert c_n\rvert(\lvert z-b\rvert+\lvert b-a\rvert)^n$ converge porque $\lvert z-b\rvert+\lvert b-a\rvert<R$. Una serie doble absolutamente convergente se suma en cualquier orden: agrupar por potencias de $z-b$ da los $d_k$ y su suma es $f(z)$.
 
 ∎
 
@@ -193,7 +193,7 @@ La idea: el conjunto de puntos donde $f$ es «nula hasta el infinito» es abiert
 
 *$A\ne\emptyset$:* por continuidad $f(w^*)=0$; recentrada en $w^*$, $f$ es una serie con ceros $w_k\to w^*$, $w_k\ne w^*$ (se descartan los $w_k$ iguales a $w^*$), y por el [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local) todos sus coeficientes son $0$, es decir $w^*\in A$.
 
-Como $D$ es convexo y por tanto conexo, un subconjunto abierto, cerrado y no vacío es todo $D$. Así $f^{(k)}(b)=0$ en todo punto, y $f\equiv0$. $\blacksquare$
+Como $D$ es convexo y por tanto conexo, un subconjunto abierto, cerrado y no vacío es todo $D$. Así $f^{(k)}(b)=0$ en todo punto, y $f\equiv0$.
 
 ∎
 
@@ -209,13 +209,13 @@ Las series se suman término a término. Multiplicarlas es otro asunto, y todo d
 
 **Teorema 4.18** (producto de Cauchy). Si $f=\sum a_nz^n$ y $g=\sum b_nz^n$ tienen radios $R_f$ y $R_g$, entonces $fg=\sum c_nz^n$ con $c_n=\sum_{k=0}^na_kb_{n-k}$ para $\lvert z\rvert<\min(R_f,R_g)$, y ese $\min$ es una cota inferior del radio de $fg$.
 
-**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto).** Sea $\lvert z\rvert<\min(R_f,R_g)$. Ambas series convergen absolutamente, así que $\sum_n\sum_{k\le n}\lvert a_k\rvert\lvert b_{n-k}\rvert\lvert z\rvert^n=\big(\sum\lvert a_k\rvert\lvert z\rvert^k\big)\big(\sum\lvert b_j\rvert\lvert z\rvert^j\big)<\infty$. La serie doble $\sum_{k,j}a_kb_jz^{k+j}$ converge absolutamente y se puede sumar por filas o agrupar según $n=k+j$: lo primero da $f(z)g(z)$ y lo segundo $\sum c_nz^n$. $\blacksquare$
+**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto).** Sea $\lvert z\rvert<\min(R_f,R_g)$. Ambas series convergen absolutamente, así que $\sum_n\sum_{k\le n}\lvert a_k\rvert\lvert b_{n-k}\rvert\lvert z\rvert^n=\big(\sum\lvert a_k\rvert\lvert z\rvert^k\big)\big(\sum\lvert b_j\rvert\lvert z\rvert^j\big)<\infty$. La serie doble $\sum_{k,j}a_kb_jz^{k+j}$ converge absolutamente y se puede sumar por filas o agrupar según $n=k+j$: lo primero da $f(z)g(z)$ y lo segundo $\sum c_nz^n$.
 
 ∎
 
 **Proposición 4.19** (la exponencial convierte sumas en productos). Con $e^z=\sum_{n\ge0}z^n/n!$, para todos $z,w\in\mathbb C$ vale $e^{z+w}=e^ze^w$.
 
-**Demostración · [Proposición 4.19](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-exp-suma).** Las series de $e^z$ y $e^w$ tienen radio $\infty$ (por Cauchy-Hadamard, $(n!)^{-1/n}\to0$), así que convergen absolutamente y el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto) da $e^ze^w=\sum_n\sum_{k\le n}\dfrac{z^k}{k!}\dfrac{w^{n-k}}{(n-k)!}=\sum_n\dfrac1{n!}\sum_{k\le n}\binom nkz^kw^{n-k}=\sum_n\dfrac{(z+w)^n}{n!}=e^{z+w}$, por el binomio de Newton. $\blacksquare$
+**Demostración · [Proposición 4.19](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-exp-suma).** Las series de $e^z$ y $e^w$ tienen radio $\infty$ (por Cauchy-Hadamard, $(n!)^{-1/n}\to0$), así que convergen absolutamente y el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto) da $e^ze^w=\sum_n\sum_{k\le n}\dfrac{z^k}{k!}\dfrac{w^{n-k}}{(n-k)!}=\sum_n\dfrac1{n!}\sum_{k\le n}\binom nkz^kw^{n-k}=\sum_n\dfrac{(z+w)^n}{n!}=e^{z+w}$, por el binomio de Newton.
 
 ∎
 
@@ -225,13 +225,13 @@ Invertir una serie también es posible, con tal de que no se anule en el centro.
 
 **Teorema 4.20** (el inverso de una serie). Si $f=\sum c_nz^n$ tiene radio positivo y $c_0\ne0$, entonces $1/f=\sum b_nz^n$ en un disco $D(0,r_0)$, con $b_0=1/c_0$ y $b_n=-\dfrac1{c_0}\sum_{k=1}^nc_kb_{n-k}$.
 
-**Demostración · [Teorema 4.20](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-inversa).** Dividiendo por $c_0$ se puede suponer $c_0=1$. Define los $b_n$ con la recurrencia, que dice justamente que los coeficientes de $f\cdot\sum b_nz^n$ son $1,0,0,\dots$. Falta ver que $\sum b_nz^n$ converge. Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$, continua y creciente en $[0,R)$, con $h(0)=0$: elige $r_0$ con $h(r_0)<1$. Sea $\beta_0=1$, $\beta_n=\sum_{k=1}^n\lvert c_k\rvert\beta_{n-k}$; por inducción $\lvert b_n\rvert\le\beta_n$. Para $r\le r_0$ y $S_N=\sum_{n\le N}\beta_nr^n$ se tiene $S_N=1+\sum_{n=1}^N\sum_{k=1}^n\lvert c_k\rvert r^k\beta_{n-k}r^{n-k}\le1+h(r)S_N$, es decir $S_N\le1/(1-h(r))$: las sumas parciales están acotadas, $\sum\beta_nr_0^n$ converge, y por comparación $\sum b_nz^n$ converge en $D(0,r_0)$. Por el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto), $f\cdot\sum b_nz^n=1$ allí. $\blacksquare$
+**Demostración · [Teorema 4.20](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-inversa).** Dividiendo por $c_0$ se puede suponer $c_0=1$. Define los $b_n$ con la recurrencia, que dice justamente que los coeficientes de $f\cdot\sum b_nz^n$ son $1,0,0,\dots$. Falta ver que $\sum b_nz^n$ converge. Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$, continua y creciente en $[0,R)$, con $h(0)=0$: elige $r_0$ con $h(r_0)<1$. Sea $\beta_0=1$, $\beta_n=\sum_{k=1}^n\lvert c_k\rvert\beta_{n-k}$; por inducción $\lvert b_n\rvert\le\beta_n$. Para $r\le r_0$ y $S_N=\sum_{n\le N}\beta_nr^n$ se tiene $S_N=1+\sum_{n=1}^N\sum_{k=1}^n\lvert c_k\rvert r^k\beta_{n-k}r^{n-k}\le1+h(r)S_N$, es decir $S_N\le1/(1-h(r))$: las sumas parciales están acotadas, $\sum\beta_nr_0^n$ converge, y por comparación $\sum b_nz^n$ converge en $D(0,r_0)$. Por el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto), $f\cdot\sum b_nz^n=1$ allí.
 
 ∎
 
 **Teorema 4.21** (composición de series). Sean $g(w)=\sum b_kw^k$ de radio $\rho>0$ y $f(z)=\sum_{n\ge1}c_nz^n$ de radio positivo, con $f(0)=0$. Entonces $g(f(z))$ es una serie de potencias en $z$ en un disco pequeño: se obtiene desarrollando cada $f(z)^k$ y juntando las potencias iguales de $z$.
 
-**Demostración · [Teorema 4.21](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-composicion).** Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$: continua con $h(0)=0$, existe $r$ con $h(r)<\rho$. Para $\lvert z\rvert\le r$, cada $f(z)^k$ es, por el producto, una serie cuyos coeficientes están acotados en módulo por los de $\big(\sum\lvert c_n\rvert z^n\big)^k$, y $\sum_k\lvert b_k\rvert h(r)^k<\infty$. La serie doble en $(k,n)$ converge absolutamente y se puede reagrupar por potencias de $z$. $\blacksquare$
+**Demostración · [Teorema 4.21](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-composicion).** Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$: continua con $h(0)=0$, existe $r$ con $h(r)<\rho$. Para $\lvert z\rvert\le r$, cada $f(z)^k$ es, por el producto, una serie cuyos coeficientes están acotados en módulo por los de $\big(\sum\lvert c_n\rvert z^n\big)^k$, y $\sum_k\lvert b_k\rvert h(r)^k<\infty$. La serie doble en $(k,n)$ converge absolutamente y se puede reagrupar por potencias de $z$.
 
 ∎
 
@@ -260,7 +260,7 @@ La función $\dfrac1{1+x^2}$ es lisa y positiva en toda la recta real. Su serie 
 
 **Proposición 4.23** (un cero del denominador limita el radio). Sea $f=\sum c_n(z-a)^n$ con radio $R$ y sea $q$ una función continua en $D(a,R)$ con $q(z)f(z)=1$ para todo $z\in D(a,R)$. Entonces $q$ no se anula en $D(a,R)$: si $p$ es un cero de $q$, $R\le\lvert p-a\rvert$.
 
-**Demostración · [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador).** Si $q(p)=0$ con $p\in D(a,R)$, entonces $q(p)f(p)=0\ne1$. $\blacksquare$
+**Demostración · [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador).** Si $q(p)=0$ con $p\in D(a,R)$, entonces $q(p)f(p)=0\ne1$.
 
 ∎
 
@@ -268,7 +268,7 @@ La condición $q\,f=1$ en todo el disco se cumple si $q$ es un polinomio y $f$ e
 
 **Proposición 4.24** (el radio de 1/(1+z²) en cada centro). La serie de Taylor de $\dfrac1{1+z^2}$ en un centro $a\in\mathbb C\setminus\{\pm i\}$ tiene radio $\min(\lvert a-i\rvert,\lvert a+i\rvert)$. En particular, en $a=x_0$ real el radio es $\sqrt{1+x_0^2}$.
 
-**Demostración · [Proposición 4.24](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-1).** Por fracciones simples ([cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html)), $\dfrac1{1+z^2}=\dfrac1{2i}\Big(\dfrac1{z-i}-\dfrac1{z+i}\Big)$. Para $p=\pm i$, $\dfrac1{z-p}=-\dfrac1{p-a}\cdot\dfrac1{1-\frac{z-a}{p-a}}=-\sum_n\dfrac{(z-a)^n}{(p-a)^{n+1}}$, una geométrica de radio $\lvert p-a\rvert$ (por la unicidad de coeficientes del [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor), la suma de estas series es la serie de Taylor de $1/(1+z^2)$ en $a$). Si $\lvert a-i\rvert\ne\lvert a+i\rvert$, la suma de las dos series tiene el menor de los dos radios (una converge y la otra diverge fuera del menor). Si son iguales, el radio es al menos ese valor común, y por la [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador) con $q=1+z^2$, que se anula en $\pm i$, no puede ser mayor. Con $a=x_0$ real, $\lvert x_0\mp i\rvert=\sqrt{1+x_0^2}$. $\blacksquare$
+**Demostración · [Proposición 4.24](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-1).** Por fracciones simples ([cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html)), $\dfrac1{1+z^2}=\dfrac1{2i}\Big(\dfrac1{z-i}-\dfrac1{z+i}\Big)$. Para $p=\pm i$, $\dfrac1{z-p}=-\dfrac1{p-a}\cdot\dfrac1{1-\frac{z-a}{p-a}}=-\sum_n\dfrac{(z-a)^n}{(p-a)^{n+1}}$, una geométrica de radio $\lvert p-a\rvert$ (por la unicidad de coeficientes del [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor), la suma de estas series es la serie de Taylor de $1/(1+z^2)$ en $a$). Si $\lvert a-i\rvert\ne\lvert a+i\rvert$, la suma de las dos series tiene el menor de los dos radios (una converge y la otra diverge fuera del menor). Si son iguales, el radio es al menos ese valor común, y por la [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador) con $q=1+z^2$, que se anula en $\pm i$, no puede ser mayor. Con $a=x_0$ real, $\lvert x_0\mp i\rvert=\sqrt{1+x_0^2}$.
 
 ∎
 

@@ -45,7 +45,7 @@ $$
 \int_{\tilde\gamma}f\,dz=\int_c^d f(\gamma(\varphi(s)))\,\gamma'(\varphi(s))\,\varphi'(s)\,ds=\int_a^b f(\gamma(t))\,\gamma'(t)\,dt .
 $$
 
-(iv) Aquí $\gamma^-(t)=\gamma(\psi(t))$ con $\psi(t)=a+b-t$ decreciente, $\psi'=-1$: el mismo cambio de variable da un signo menos al invertir los límites de integración. $\blacksquare$
+(iv) Aquí $\gamma^-(t)=\gamma(\psi(t))$ con $\psi(t)=a+b-t$ decreciente, $\psi'=-1$: el mismo cambio de variable da un signo menos al invertir los límites de integración.
 
 ∎
 
@@ -55,7 +55,7 @@ El teorema fundamental del cálculo sigue valiendo, con una condición.
 
 **Proposición 6.4** (teorema fundamental para integrales de contorno). Si $F$ es holomorfa en un abierto $\Omega$, $F'=f$ es continua en $\Omega$ y $\gamma$ es un camino en $\Omega$, entonces $\int_\gamma f\,dz=F(\gamma(b))-F(\gamma(a))$. En particular, si $\gamma$ es cerrado, $\oint_\gamma f\,dz=0$.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental).** En cada trozo $C^1$ de $\gamma$, la regla de la cadena da $\frac{d}{dt}F(\gamma(t))=F'(\gamma(t))\gamma'(t)=f(\gamma(t))\gamma'(t)$. Se aplica el teorema fundamental del cálculo a la parte real y a la parte imaginaria de $t\mapsto F(\gamma(t))$ en cada trozo, y se suman los trozos: los valores en los extremos intermedios se cancelan. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental).** En cada trozo $C^1$ de $\gamma$, la regla de la cadena da $\frac{d}{dt}F(\gamma(t))=F'(\gamma(t))\gamma'(t)=f(\gamma(t))\gamma'(t)$. Se aplica el teorema fundamental del cálculo a la parte real y a la parte imaginaria de $t\mapsto F(\gamma(t))$ en cada trozo, y se suman los trozos: los valores en los extremos intermedios se cancelan.
 
 ∎
 
@@ -73,7 +73,7 @@ Para medir *cuánto* puede valer una integral sin calcularla (la **estimación M
 
 **Lema 6.7** (el módulo de una integral). Si $g:[a,b]\to\mathbb C$ es continua a trozos, $\bigl|\int_a^b g\,dt\bigr|\le\int_a^b|g|\,dt$.
 
-**Demostración · [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo).** Sea $I=\int g\,dt$. Si $I=0$ no hay nada. Si no, $I=|I|e^{i\alpha}$ y $|I|=e^{-i\alpha}I=\int e^{-i\alpha}g\,dt$, que es real, así que es igual a su parte real $\int\operatorname{Re}(e^{-i\alpha}g)\,dt\le\int|g|\,dt$, porque $\operatorname{Re}w\le|w|$. $\blacksquare$
+**Demostración · [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo).** Sea $I=\int g\,dt$. Si $I=0$ no hay nada. Si no, $I=|I|e^{i\alpha}$ y $|I|=e^{-i\alpha}I=\int e^{-i\alpha}g\,dt$, que es real, así que es igual a su parte real $\int\operatorname{Re}(e^{-i\alpha}g)\,dt\le\int|g|\,dt$, porque $\operatorname{Re}w\le|w|$.
 
 ∎
 
@@ -83,7 +83,7 @@ $$
 \Bigl|\int_\gamma f\,dz\Bigr|\le\int_\gamma|f|\,|dz|\le M\,L(\gamma) .\tag{6.2}
 $$
 
-**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-ml).** Por el [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo), $\bigl|\int_a^bf(\gamma(t))\gamma'(t)\,dt\bigr|\le\int_a^b|f(\gamma(t))|\,|\gamma'(t)|\,dt$, que es $\int_\gamma|f|\,|dz|$, y como $|f(\gamma(t))|\le M$, esa integral es a lo más $M\int_a^b|\gamma'|=ML$. $\blacksquare$
+**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-ml).** Por el [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo), $\bigl|\int_a^bf(\gamma(t))\gamma'(t)\,dt\bigr|\le\int_a^b|f(\gamma(t))|\,|\gamma'(t)|\,dt$, que es $\int_\gamma|f|\,|dz|$, y como $|f(\gamma(t))|\le M$, esa integral es a lo más $M\int_a^b|\gamma'|=ML$.
 
 ∎
 
@@ -119,7 +119,7 @@ $$
 
 para todo $r>0$.
 
-**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo).** Con $z=a+re^{i\theta}$, $0\le\theta\le2\pi$, se tiene $dz=ire^{i\theta}d\theta$ y $(z-a)^n\,dz=ir^{n+1}e^{i(n+1)\theta}d\theta$. Si $n=-1$ queda $i\,d\theta$ y la integral es $2\pi i$. Si $n\ne-1$, $\int_0^{2\pi}e^{i(n+1)\theta}d\theta=\bigl[e^{i(n+1)\theta}/(i(n+1))\bigr]_0^{2\pi}=0$. $\blacksquare$
+**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo).** Con $z=a+re^{i\theta}$, $0\le\theta\le2\pi$, se tiene $dz=ire^{i\theta}d\theta$ y $(z-a)^n\,dz=ir^{n+1}e^{i(n+1)\theta}d\theta$. Si $n=-1$ queda $i\,d\theta$ y la integral es $2\pi i$. Si $n\ne-1$, $\int_0^{2\pi}e^{i(n+1)\theta}d\theta=\bigl[e^{i(n+1)\theta}/(i(n+1))\bigr]_0^{2\pi}=0$.
 
 ∎
 
@@ -129,7 +129,7 @@ Con $n\ge0$ el resultado ya lo daba la [Proposición 6.4](https://aaramirez.gith
 
 **Corolario 6.12** (1/z no tiene primitiva). No existe una función holomorfa $F$ en un abierto que contenga una circunferencia centrada en $0$ con $F'(z)=1/z$. En particular, no la hay en $\mathbb C\setminus\{0\}$.
 
-**Demostración · [Corolario 6.12](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-sin-primitiva).** Con una primitiva, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) daría $\oint_{C_r}dz/z=0$, y la [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo) dice que vale $2\pi i$. $\blacksquare$
+**Demostración · [Corolario 6.12](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-sin-primitiva).** Con una primitiva, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) daría $\oint_{C_r}dz/z=0$, y la [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo) dice que vale $2\pi i$.
 
 ∎
 
@@ -284,7 +284,7 @@ $$
 \lvert I(R_n)\rvert\le\varepsilon\,d_n\cdot p_n=\varepsilon\,4^{-n}\,d\,p .
 $$
 
-*Paso 6: combinar.* Con [(6.5)](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#eq:vc06-goursat-cadena), $\lvert I(R_0)\rvert\le4^n\lvert I(R_n)\rvert\le\varepsilon\,d\,p$. Como $\varepsilon>0$ es arbitrario, $I(R_0)=0$. $\blacksquare$
+*Paso 6: combinar.* Con [(6.5)](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#eq:vc06-goursat-cadena), $\lvert I(R_0)\rvert\le4^n\lvert I(R_n)\rvert\le\varepsilon\,d\,p$. Como $\varepsilon>0$ es arbitrario, $I(R_0)=0$.
 
 ∎
 
@@ -304,13 +304,13 @@ El capítulo 7 necesita dos variantes. Una cambia el rectángulo por un triángu
 
 **Teorema 6.16** (Goursat para triángulos). Sea $f$ holomorfa en un abierto $\Omega$ y $T\subset\Omega$ un triángulo cerrado (con su interior). Entonces $\oint_{\partial T}f\,dz=0$.
 
-**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-triangulo).** Es la misma prueba con otra subdivisión. Los segmentos entre los puntos medios de los lados parten $T$ en cuatro triángulos semejantes a $T$ con razón $\tfrac12$; los lados interiores se recorren dos veces en sentidos opuestos, así que $I(T)=\sum_jI(T^{(j)})$ y alguno cumple $\lvert I\rvert\ge\lvert I(T)\rvert/4$. Repetido, da triángulos compactos anidados $T_n$ con $\lvert I(T_n)\rvert\ge4^{-n}\lvert I(T)\rvert$, diámetro $2^{-n}d$, perímetro $2^{-n}p$ y un punto común $z_0$. Los pasos 4 a 6 solo usan que $\lvert z-z_0\rvert\le d_n$ en $T_n$ y que su borde mide $p_n$: la parte lineal tiene primitiva y ML da $\lvert I(T_n)\rvert\le\varepsilon d_np_n$. Así $I(T)=0$. $\blacksquare$
+**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-triangulo).** Es la misma prueba con otra subdivisión. Los segmentos entre los puntos medios de los lados parten $T$ en cuatro triángulos semejantes a $T$ con razón $\tfrac12$; los lados interiores se recorren dos veces en sentidos opuestos, así que $I(T)=\sum_jI(T^{(j)})$ y alguno cumple $\lvert I\rvert\ge\lvert I(T)\rvert/4$. Repetido, da triángulos compactos anidados $T_n$ con $\lvert I(T_n)\rvert\ge4^{-n}\lvert I(T)\rvert$, diámetro $2^{-n}d$, perímetro $2^{-n}p$ y un punto común $z_0$. Los pasos 4 a 6 solo usan que $\lvert z-z_0\rvert\le d_n$ en $T_n$ y que su borde mide $p_n$: la parte lineal tiene primitiva y ML da $\lvert I(T_n)\rvert\le\varepsilon d_np_n$. Así $I(T)=0$.
 
 ∎
 
 **Teorema 6.17** (Goursat con un punto excepcional). Sea $f$ continua en un abierto $\Omega$ y holomorfa en $\Omega\setminus\{w\}$. Entonces $\oint_{\partial R}f\,dz=0$ para todo rectángulo cerrado $R\subset\Omega$ y $\oint_{\partial T}f\,dz=0$ para todo triángulo cerrado $T\subset\Omega$.
 
-**Demostración · [Teorema 6.17](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-excepcion).** Si $w$ no está en la figura, es Goursat. Si está, basta el caso en que es un vértice: rectas por $w$ paralelas a los ejes parten un rectángulo en a lo más cuatro con un vértice en $w$, y los segmentos de $w$ a los vértices parten un triángulo en a lo más tres; los lados comunes se cancelan. Sea $Q_\varepsilon$ el cuadrado de lado $\varepsilon$ (o el triángulo semejante de razón $\varepsilon$) con vértice en $w$. El resto de la figura se parte en dos rectángulos (o dos triángulos) que no contienen a $w$, con integral $0$ por Goursat, y los lados comunes con $Q_\varepsilon$ se cancelan: la integral sobre el borde es la de $\partial Q_\varepsilon$. Como $f$ es continua en un compacto, $\lvert f\rvert\le M$, y por ML $\lvert\oint_{\partial Q_\varepsilon}f\,dz\rvert\le M\,L(\partial Q_\varepsilon)\to0$ cuando $\varepsilon\to0$. $\blacksquare$
+**Demostración · [Teorema 6.17](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-excepcion).** Si $w$ no está en la figura, es Goursat. Si está, basta el caso en que es un vértice: rectas por $w$ paralelas a los ejes parten un rectángulo en a lo más cuatro con un vértice en $w$, y los segmentos de $w$ a los vértices parten un triángulo en a lo más tres; los lados comunes se cancelan. Sea $Q_\varepsilon$ el cuadrado de lado $\varepsilon$ (o el triángulo semejante de razón $\varepsilon$) con vértice en $w$. El resto de la figura se parte en dos rectángulos (o dos triángulos) que no contienen a $w$, con integral $0$ por Goursat, y los lados comunes con $Q_\varepsilon$ se cancelan: la integral sobre el borde es la de $\partial Q_\varepsilon$. Como $f$ es continua en un compacto, $\lvert f\rvert\le M$, y por ML $\lvert\oint_{\partial Q_\varepsilon}f\,dz\rvert\le M\,L(\partial Q_\varepsilon)\to0$ cuando $\varepsilon\to0$.
 
 ∎
 
@@ -338,7 +338,7 @@ $$
 
 Ahora la primera integral no depende de $x$ y la segunda es $\int_{x_0}^{x}f(s+iy)\,ds$, de modo que $\partial F/\partial x=f(z)$.
 
-Las dos parciales son continuas y cumplen $F_y=iF_x$, que son las ecuaciones de Cauchy-Riemann; por el criterio de suficiencia del [cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html), $F$ es holomorfa y $F'=F_x=f$. Para el camino cerrado, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) da $0$. $\blacksquare$
+Las dos parciales son continuas y cumplen $F_y=iF_x$, que son las ecuaciones de Cauchy-Riemann; por el criterio de suficiencia del [cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html), $F$ es holomorfa y $F'=F_x=f$. Para el camino cerrado, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) da $0$.
 
 ∎
 
@@ -374,7 +374,7 @@ $$
 \frac{F(z+h)-F(z)}h-f(z)=\frac1h\int_{[z,z+h]}\bigl(f(w)-f(z)\bigr)\,dw ,\tag{6.8}
 $$
 
-y por la estimación ML el módulo del lado derecho es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert$, que tiende a $0$ con $h$ por la continuidad de $f$. Entonces $F'=f$ en $D$. Así $F$ es holomorfa, y su derivada $f=F'$ también lo es, por el resultado del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) según el cual toda derivada de una holomorfa es holomorfa. Ese resultado se prueba a partir de la fórmula integral de Cauchy, que solo usa el teorema de Cauchy en un disco: no hay círculo vicioso. $\blacksquare$
+y por la estimación ML el módulo del lado derecho es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert$, que tiende a $0$ con $h$ por la continuidad de $f$. Entonces $F'=f$ en $D$. Así $F$ es holomorfa, y su derivada $f=F'$ también lo es, por el resultado del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) según el cual toda derivada de una holomorfa es holomorfa. Ese resultado se prueba a partir de la fórmula integral de Cauchy, que solo usa el teorema de Cauchy en un disco: no hay círculo vicioso.
 
 ∎
 
@@ -410,7 +410,7 @@ $$
 
 Por la estimación ML, $\lvert n(\gamma,a)-n(\gamma,a_0)\rvert\le\frac{L(\gamma)}{2\pi}\cdot\frac{2\lvert a-a_0\rvert}{\delta^2}\to0$: el índice es continuo. Una función continua con valores enteros es constante en cada conjunto conexo por caminos (por el teorema del valor intermedio a lo largo de un camino), y las componentes de un abierto lo son.
 
-(c) Sea $\gamma^*\subset D(0,\rho)$. Si $\lvert a\rvert>\rho+L(\gamma)/2\pi$, entonces $\lvert z-a\rvert\ge\lvert a\rvert-\rho$ en $\gamma^*$ y, por ML, $\lvert n(\gamma,a)\rvert\le L(\gamma)/\bigl(2\pi(\lvert a\rvert-\rho)\bigr)<1$; siendo un entero, es $0$. Esos $a$ forman parte de la componente no acotada, porque $\{\lvert a\rvert>\rho\}$ es conexo y no toca a $\gamma^*$. $\blacksquare$
+(c) Sea $\gamma^*\subset D(0,\rho)$. Si $\lvert a\rvert>\rho+L(\gamma)/2\pi$, entonces $\lvert z-a\rvert\ge\lvert a\rvert-\rho$ en $\gamma^*$ y, por ML, $\lvert n(\gamma,a)\rvert\le L(\gamma)/\bigl(2\pi(\lvert a\rvert-\rho)\bigr)<1$; siendo un entero, es $0$. Esos $a$ forman parte de la componente no acotada, porque $\{\lvert a\rvert>\rho\}$ es conexo y no toca a $\gamma^*$.
 
 ∎
 

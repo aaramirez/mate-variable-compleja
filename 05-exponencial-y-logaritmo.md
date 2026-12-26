@@ -29,7 +29,7 @@ El resultado que decide todo lo demás es que la exponencial convierte sumas en 
 
 La igualdad $e^{z+w}=e^ze^w$ ya está probada en el [cap. 4](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html) (producto de dos series absolutamente convergentes y binomio de Newton); no se repite aquí. Lo que se necesita son sus consecuencias.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).** Con $w=-z$ queda $e^ze^{-z}=e^0=1$, así que $e^z\ne0$ y $e^{-z}=1/e^z$. Como los coeficientes de la serie son reales, la conjugada de cada suma parcial es la suma parcial en $\bar z$, y por continuidad $\overline{e^z}=e^{\bar z}$. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).** Con $w=-z$ queda $e^ze^{-z}=e^0=1$, así que $e^z\ne0$ y $e^{-z}=1/e^z$. Como los coeficientes de la serie son reales, la conjugada de cada suma parcial es la suma parcial en $\bar z$, y por continuidad $\overline{e^z}=e^{\bar z}$.
 
 ∎
 
@@ -47,7 +47,7 @@ $$
 e^{iy}=\sum_{m\ge0}\frac{(-1)^my^{2m}}{(2m)!}+i\sum_{m\ge0}\frac{(-1)^my^{2m+1}}{(2m+1)!}=\cos y+i\operatorname{sen}y,
 $$
 
-porque esas son las series de Taylor de $\cos$ y $\operatorname{sen}$ reales ([Sucesiones y series, cap. 10](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)). Como $\cos^2y+\operatorname{sen}^2y=1$, $\lvert e^{iy}\rvert=1$, y la última fórmula sale de [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma). $\blacksquare$
+porque esas son las series de Taylor de $\cos$ y $\operatorname{sen}$ reales ([Sucesiones y series, cap. 10](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)). Como $\cos^2y+\operatorname{sen}^2y=1$, $\lvert e^{iy}\rvert=1$, y la última fórmula sale de [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).
 
 ∎
 
@@ -73,7 +73,7 @@ En la escuela, un ángulo es una abertura medida con un transportador. Para que 
 
 **Proposición 5.5** (π y la forma polar). (a) $\cos$ tiene un menor cero positivo; se llama $\pi/2$. Entonces $e^{i\pi/2}=i$, $e^{i\pi}=-1$ y $e^{2\pi i}=1$. (b) La aplicación $t\mapsto e^{it}$ de $\mathbb R$ en la circunferencia unidad $\{\lvert w\rvert=1\}$ es sobreyectiva y $e^{it}=1$ si y solo si $t\in2\pi\mathbb Z$. (c) Todo $z\ne0$ se escribe $z=\lvert z\rvert e^{i\theta}$, y $\theta$ queda determinado salvo múltiplos enteros de $2\pi$.
 
-**Demostración · [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo).** (a) Los términos $2^{2n}/(2n)!$ de la serie de $\cos2$ son $1,\,2,\,\tfrac23,\,\tfrac4{45},\dots$ y, a partir del segundo, decrecen, así que la serie alternada cumple $\cos2\le1-2+\tfrac23=-\tfrac13<0$. Como $\cos0=1$ y $\cos$ es continua, hay un menor cero $p\in(0,2)$; se define $\pi=2p$. En $[0,p)$, $\cos>0$, luego $\operatorname{sen}'=\cos>0$ y $\operatorname{sen}>0$ en $(0,p]$; de $\operatorname{sen}^2=1-\cos^2$ sale $\operatorname{sen}p=1$, es decir, $e^{ip}=i$. Elevando, $e^{i\pi}=i^2=-1$ y $e^{2\pi i}=1$. (b) Sea $\lvert w\rvert=1$, $w=a+bi$. Multiplicando por una potencia de $i=e^{ip}$ (un giro de un cuarto de vuelta, que es $e^{ikp}$) se llega a $a,b\ge0$. En $[0,p]$, $\cos'=-\operatorname{sen}<0$ salvo en $0$, así que $\cos$ baja de forma estricta de $1$ a $0$ y toma el valor $a$ en un $t$; entonces $\operatorname{sen}t\ge0$ y $\operatorname{sen}^2t=1-a^2=b^2$ dan $\operatorname{sen}t=b$. Para la segunda afirmación, $e^{i(t+2\pi)}=e^{it}$ por la ley de exponentes y se puede suponer $t\in[0,2\pi)$; escribe $t=kp+u$ con $k\in\{0,1,2,3\}$ y $u\in[0,p)$. Si $e^{it}=1$, entonces $e^{iu}=i^{-k}$; pero $\operatorname{Re}e^{iu}=\cos u>0$ y $\operatorname{Im}e^{iu}\ge0$ obligan a $i^{-k}=1$, es decir $k=0$, y $\cos u=1$ obliga a $u=0$ por la monotonía de $\cos$. (c) Es (b) aplicado a $z/\lvert z\rvert$. Dos ángulos $\theta,\theta'$ de $z$ cumplen $e^{i(\theta-\theta')}=1$, luego difieren en $2\pi\mathbb Z$. $\blacksquare$
+**Demostración · [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo).** (a) Los términos $2^{2n}/(2n)!$ de la serie de $\cos2$ son $1,\,2,\,\tfrac23,\,\tfrac4{45},\dots$ y, a partir del segundo, decrecen, así que la serie alternada cumple $\cos2\le1-2+\tfrac23=-\tfrac13<0$. Como $\cos0=1$ y $\cos$ es continua, hay un menor cero $p\in(0,2)$; se define $\pi=2p$. En $[0,p)$, $\cos>0$, luego $\operatorname{sen}'=\cos>0$ y $\operatorname{sen}>0$ en $(0,p]$; de $\operatorname{sen}^2=1-\cos^2$ sale $\operatorname{sen}p=1$, es decir, $e^{ip}=i$. Elevando, $e^{i\pi}=i^2=-1$ y $e^{2\pi i}=1$. (b) Sea $\lvert w\rvert=1$, $w=a+bi$. Multiplicando por una potencia de $i=e^{ip}$ (un giro de un cuarto de vuelta, que es $e^{ikp}$) se llega a $a,b\ge0$. En $[0,p]$, $\cos'=-\operatorname{sen}<0$ salvo en $0$, así que $\cos$ baja de forma estricta de $1$ a $0$ y toma el valor $a$ en un $t$; entonces $\operatorname{sen}t\ge0$ y $\operatorname{sen}^2t=1-a^2=b^2$ dan $\operatorname{sen}t=b$. Para la segunda afirmación, $e^{i(t+2\pi)}=e^{it}$ por la ley de exponentes y se puede suponer $t\in[0,2\pi)$; escribe $t=kp+u$ con $k\in\{0,1,2,3\}$ y $u\in[0,p)$. Si $e^{it}=1$, entonces $e^{iu}=i^{-k}$; pero $\operatorname{Re}e^{iu}=\cos u>0$ y $\operatorname{Im}e^{iu}\ge0$ obligan a $i^{-k}=1$, es decir $k=0$, y $\cos u=1$ obliga a $u=0$ por la monotonía de $\cos$. (c) Es (b) aplicado a $z/\lvert z\rvert$. Dos ángulos $\theta,\theta'$ de $z$ cumplen $e^{i(\theta-\theta')}=1$, luego difieren en $2\pi\mathbb Z$.
 
 ∎
 
@@ -125,7 +125,7 @@ $$
 
 Por tanto $\operatorname{senh}\lvert y\rvert\le\lvert\operatorname{sen}z\rvert\le\cosh y$, $\operatorname{sen}z=0$ si y solo si $z\in\pi\mathbb Z$, y $\operatorname{sen}$ no está acotada en $\mathbb C$.
 
-**Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-modulo-sen).** La fórmula de la suma con $\cos(iy)=\cosh y$ y $\operatorname{sen}(iy)=i\operatorname{senh}y$ da la parte real e imaginaria. Entonces $\lvert\operatorname{sen}z\rvert^2=\operatorname{sen}^2x\cosh^2y+\cos^2x\operatorname{senh}^2y$ y, con $\cosh^2y=1+\operatorname{senh}^2y$, queda $\operatorname{sen}^2x+(\operatorname{sen}^2x+\cos^2x)\operatorname{senh}^2y$. Las cotas salen de $0\le\operatorname{sen}^2x\le1$ y $1+\operatorname{senh}^2y=\cosh^2y$. Si $\operatorname{sen}z=0$, la suma de dos cuadrados reales es cero y $\operatorname{sen}x=0$, $\operatorname{senh}y=0$, o sea $y=0$ y $x\in\pi\mathbb Z$. Para $z=iy$, $\lvert\operatorname{sen}(iy)\rvert=\operatorname{senh}y\to\infty$. $\blacksquare$
+**Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-modulo-sen).** La fórmula de la suma con $\cos(iy)=\cosh y$ y $\operatorname{sen}(iy)=i\operatorname{senh}y$ da la parte real e imaginaria. Entonces $\lvert\operatorname{sen}z\rvert^2=\operatorname{sen}^2x\cosh^2y+\cos^2x\operatorname{senh}^2y$ y, con $\cosh^2y=1+\operatorname{senh}^2y$, queda $\operatorname{sen}^2x+(\operatorname{sen}^2x+\cos^2x)\operatorname{senh}^2y$. Las cotas salen de $0\le\operatorname{sen}^2x\le1$ y $1+\operatorname{senh}^2y=\cosh^2y$. Si $\operatorname{sen}z=0$, la suma de dos cuadrados reales es cero y $\operatorname{sen}x=0$, $\operatorname{senh}y=0$, o sea $y=0$ y $x\in\pi\mathbb Z$. Para $z=iy$, $\lvert\operatorname{sen}(iy)\rvert=\operatorname{senh}y\to\infty$.
 
 ∎
 
@@ -141,7 +141,7 @@ La exponencial real es inyectiva y su inversa es el logaritmo natural. La comple
 
 **Proposición 5.11** (los valores del logaritmo). Para $z\ne0$, $\log z=\{\ln\lvert z\rvert+i\theta:\theta\in\arg z\}=\operatorname{Log}z+2\pi i\mathbb Z$. En particular $e^z$ toma todos los valores no nulos, y $e^z=e^{z'}$ si y solo si $z-z'\in2\pi i\mathbb Z$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores).** Sea $w=u+iv$. Por [Teorema 5.3](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-euler), $e^w=e^ue^{iv}$ tiene módulo $e^u$ y argumento $v$. Así, $e^w=z$ equivale a $e^u=\lvert z\rvert$, es decir $u=\ln\lvert z\rvert$, y a $e^{iv}=z/\lvert z\rvert$, es decir $v\in\arg z$ por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo). Como $\arg z=\operatorname{Arg}z+2\pi\mathbb Z$, queda la segunda descripción. La última afirmación aplica esto a $z=e^{z'}$. $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores).** Sea $w=u+iv$. Por [Teorema 5.3](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-euler), $e^w=e^ue^{iv}$ tiene módulo $e^u$ y argumento $v$. Así, $e^w=z$ equivale a $e^u=\lvert z\rvert$, es decir $u=\ln\lvert z\rvert$, y a $e^{iv}=z/\lvert z\rvert$, es decir $v\in\arg z$ por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo). Como $\arg z=\operatorname{Arg}z+2\pi\mathbb Z$, queda la segunda descripción. La última afirmación aplica esto a $z=e^{z'}$.
 
 ∎
 
@@ -169,7 +169,7 @@ $$
 \frac{\operatorname{Log}(z+h)-\operatorname{Log}z}{h}=\frac{w'-w}{e^{w'}-e^{w}}\longrightarrow\frac1{(e^z)'\big|_{z=w}}=\frac1{e^w}=\frac1z,
 $$
 
-porque $e^z$ es derivable con derivada $e^z\ne0$. En $x<0$, $\operatorname{Arg}(x+iy)\to\pi$ si $y\to0^+$ y $\to-\pi$ si $y\to0^-$. $\blacksquare$
+porque $e^z$ es derivable con derivada $e^z\ne0$. En $x<0$, $\operatorname{Arg}(x+iy)\to\pi$ si $y\to0^+$ y $\to-\pi$ si $y\to0^-$.
 
 ∎
 
@@ -179,7 +179,7 @@ El corte no es un defecto de la definición: ninguna otra elección lo evita.
 
 La idea: si hubiera una, al dar una vuelta a la circunferencia volverías al mismo punto con un logaritmo que subió $2\pi i$, pero $L$ es una función, así que daría dos valores en un punto.
 
-**Demostración · [Teorema 5.14](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-sin-rama).** Si $L$ existiera, sea $g(t)=L(e^{it})-it$ para $t\in[0,2\pi]$. Es continua y $e^{g(t)}=e^{L(e^{it})}e^{-it}=1$, así que $g(t)\in2\pi i\mathbb Z$ por [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores). Una función continua de un intervalo con valores en un conjunto discreto es constante: $g(2\pi)=g(0)$. Pero $g(2\pi)=L(1)-2\pi i$ y $g(0)=L(1)$. Contradicción. $\blacksquare$
+**Demostración · [Teorema 5.14](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-sin-rama).** Si $L$ existiera, sea $g(t)=L(e^{it})-it$ para $t\in[0,2\pi]$. Es continua y $e^{g(t)}=e^{L(e^{it})}e^{-it}=1$, así que $g(t)\in2\pi i\mathbb Z$ por [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores). Una función continua de un intervalo con valores en un conjunto discreto es constante: $g(2\pi)=g(0)$. Pero $g(2\pi)=L(1)-2\pi i$ y $g(0)=L(1)$. Contradicción.
 
 ∎
 
@@ -207,7 +207,7 @@ Ahora se puede contar con exactitud.
 
 **Teorema 5.16** (cuántos valores tiene zᵃ). Sea $z\ne0$. (a) Si $a\in\mathbb Z$, $z^a$ tiene un solo valor, $z\cdots z$ ($a$ veces) o su inverso. (b) Si $a=p/q$ con $p,q$ enteros primos entre sí y $q\ge2$, tiene exactamente $q$ valores, $e^{a\operatorname{Log}z}e^{2\pi ikp/q}$, $k=0,\dots,q-1$. (c) Si $a\in\mathbb R\setminus\mathbb Q$ o si $a\notin\mathbb R$, tiene infinitos valores, todos distintos entre sí.
 
-**Demostración · [Teorema 5.16](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-n-valores).** Los valores son $e^{a\operatorname{Log}z}\,e^{2\pi iak}$, y el primer factor no depende de $k$ ni se anula. Así, $k$ y $k'$ dan el mismo valor si y solo si $e^{2\pi ia(k-k')}=1$. Si $a$ es real, por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo) esto pasa si y solo si $a(k-k')\in\mathbb Z$. Con $a\in\mathbb Z$ siempre; con $a=p/q$ irreducible, si y solo si $q$ divide a $k-k'$ (porque $q$ divide a $p(k-k')$ y es primo con $p$), lo que da exactamente $q$ clases; con $a$ irracional, $a(k-k')\in\mathbb Z$ exige $k=k'$. Si $a=\alpha+i\beta$ con $\beta\ne0$, $\lvert e^{2\pi iak}\rvert=e^{-2\pi\beta k}$, que es distinto para cada $k$. $\blacksquare$
+**Demostración · [Teorema 5.16](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-n-valores).** Los valores son $e^{a\operatorname{Log}z}\,e^{2\pi iak}$, y el primer factor no depende de $k$ ni se anula. Así, $k$ y $k'$ dan el mismo valor si y solo si $e^{2\pi ia(k-k')}=1$. Si $a$ es real, por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo) esto pasa si y solo si $a(k-k')\in\mathbb Z$. Con $a\in\mathbb Z$ siempre; con $a=p/q$ irreducible, si y solo si $q$ divide a $k-k'$ (porque $q$ divide a $p(k-k')$ y es primo con $p$), lo que da exactamente $q$ clases; con $a$ irracional, $a(k-k')\in\mathbb Z$ exige $k=k'$. Si $a=\alpha+i\beta$ con $\beta\ne0$, $\lvert e^{2\pi iak}\rvert=e^{-2\pi\beta k}$, que es distinto para cada $k$.
 
 ∎
 

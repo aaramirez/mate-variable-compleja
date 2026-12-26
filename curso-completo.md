@@ -419,7 +419,7 @@ $$
 zw=rs\,\big[(\cos a\cos b-\operatorname{sen}a\operatorname{sen}b)+i(\operatorname{sen}a\cos b+\cos a\operatorname{sen}b)\big]=rs\,\big[\cos(a+b)+i\operatorname{sen}(a+b)\big]\tag{1.1}
 $$
 
-por las fórmulas del seno y el coseno de una suma. Las potencias salen por inducción. $\blacksquare$
+por las fórmulas del seno y el coseno de una suma. Las potencias salen por inducción.
 
 ∎
 
@@ -457,7 +457,7 @@ $$
 \lvert z+w\rvert^2\le\lvert z\rvert^2+2\lvert z\rvert\lvert w\rvert+\lvert w\rvert^2=(\lvert z\rvert+\lvert w\rvert)^2 ,
 $$
 
-y se saca raíz (ambos lados son $\ge0$). La igualdad ocurre exactamente cuando la de $\operatorname{Re}u\le\lvert u\rvert$ es igualdad. Para la inversa: $\lvert z\rvert=\lvert(z-w)+w\rvert\le\lvert z-w\rvert+\lvert w\rvert$ da $\lvert z\rvert-\lvert w\rvert\le\lvert z-w\rvert$, y intercambiando $z$ y $w$ queda la otra cota. $\blacksquare$
+y se saca raíz (ambos lados son $\ge0$). La igualdad ocurre exactamente cuando la de $\operatorname{Re}u\le\lvert u\rvert$ es igualdad. Para la inversa: $\lvert z\rvert=\lvert(z-w)+w\rvert\le\lvert z-w\rvert+\lvert w\rvert$ da $\lvert z\rvert-\lvert w\rvert\le\lvert z-w\rvert$, y intercambiando $z$ y $w$ queda la otra cota.
 
 ∎
 
@@ -489,7 +489,7 @@ $$
 0\le\sum_k\lvert a_k-\lambda b_k\rvert^2=A-2\operatorname{Re}\big(\bar\lambda S\big)+\lvert\lambda\rvert^2B=A-\frac{2\lvert S\rvert^2}{B}+\frac{\lvert S\rvert^2}{B}=A-\frac{\lvert S\rvert^2}{B},
 $$
 
-que es $\lvert S\rvert^2\le AB$. La igualdad vale si y solo si todos los $a_k-\lambda b_k$ son cero, es decir, $a=\lambda b$. Si $B=0$ y hay igualdad, $b=0$ es múltiplo de $a$. $\blacksquare$
+que es $\lvert S\rvert^2\le AB$. La igualdad vale si y solo si todos los $a_k-\lambda b_k$ son cero, es decir, $a=\lambda b$. Si $B=0$ y hay igualdad, $b=0$ es múltiplo de $a$.
 
 ∎
 
@@ -505,7 +505,7 @@ Las ideas de espacio métrico de [Topología](https://aaramirez.github.io/mate-t
 
 **Proposición 1.7** (el disco abierto es abierto). $D(a,r)$ es abierto, $\overline D(a,r)$ es cerrado, y la frontera de ambos es la circunferencia $\lvert z-a\rvert=r$.
 
-**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-disco-abierto).** Si $\lvert z_0-a\rvert<r$, sea $\rho=r-\lvert z_0-a\rvert>0$. Si $\lvert z-z_0\rvert<\rho$, la desigualdad triangular da $\lvert z-a\rvert\le\lvert z-z_0\rvert+\lvert z_0-a\rvert<\rho+\lvert z_0-a\rvert=r$: $D(z_0,\rho)\subset D(a,r)$. Para el cerrado, si $\lvert z_0-a\rvert>r$ el mismo argumento con $\rho=\lvert z_0-a\rvert-r$ y la triangular inversa da $D(z_0,\rho)\cap\overline D(a,r)=\emptyset$. En un punto con $\lvert z_0-a\rvert=r$, todo disco $D(z_0,\epsilon)$ contiene puntos dentro (acercándose hacia $a$) y fuera (alejándose). $\blacksquare$
+**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-disco-abierto).** Si $\lvert z_0-a\rvert<r$, sea $\rho=r-\lvert z_0-a\rvert>0$. Si $\lvert z-z_0\rvert<\rho$, la desigualdad triangular da $\lvert z-a\rvert\le\lvert z-z_0\rvert+\lvert z_0-a\rvert<\rho+\lvert z_0-a\rvert=r$: $D(z_0,\rho)\subset D(a,r)$. Para el cerrado, si $\lvert z_0-a\rvert>r$ el mismo argumento con $\rho=\lvert z_0-a\rvert-r$ y la triangular inversa da $D(z_0,\rho)\cap\overline D(a,r)=\emptyset$. En un punto con $\lvert z_0-a\rvert=r$, todo disco $D(z_0,\epsilon)$ contiene puntos dentro (acercándose hacia $a$) y fuera (alejándose).
 
 ∎
 
@@ -521,7 +521,7 @@ La definición es abstracta, pero en un abierto equivale a algo que se ve: poder
 
 **Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-conexo-poligonal).** (⇐) Supongamos $U=A\cup B$ con $A,B$ abiertos disjuntos no vacíos, y sean $p\in A$, $q\in B$ unidos por una poligonal en $U$, parametrizada por una $\gamma:[0,1]\to U$ continua con $\gamma(0)=p$ y $\gamma(1)=q$. Sea $t^*=\sup\{t:\gamma([0,t])\subset A\}$. Si $\gamma(t^*)\in A$, por ser $A$ abierto y $\gamma$ continua, $\gamma$ sigue en $A$ un poco más allá de $t^*$, lo que contradice el supremo, salvo que $t^*=1$, y entonces $q\in A$, absurdo. Si $\gamma(t^*)\in B$, por ser $B$ abierto, $\gamma(t)\in B$ para $t$ cerca de $t^*$; pero hay $t<t^*$ arbitrariamente cerca con $\gamma(t)\in A$ (si $t^*=0$, $\gamma(0)=p\in A$), y $A\cap B=\emptyset$: absurdo. Como $U=A\cup B$, no hay otra posibilidad.
 
-(⇒) Fijamos $a\in U$ y sea $A$ el conjunto de puntos de $U$ que se unen con $a$ por una poligonal en $U$. $A$ es abierto: si $p\in A$, un disco $D(p,r)\subset U$ se une a $p$ por segmentos, luego está en $A$. $U\setminus A$ también es abierto: si $p\in U\setminus A$ y $D(p,r)\subset U$ contuviera un punto de $A$, uniendo ese punto con $p$ por un segmento del disco $p$ estaría en $A$. Como $a\in A$, $A\ne\emptyset$, y por la conexidad $U\setminus A=\emptyset$: $A=U$. $\blacksquare$
+(⇒) Fijamos $a\in U$ y sea $A$ el conjunto de puntos de $U$ que se unen con $a$ por una poligonal en $U$. $A$ es abierto: si $p\in A$, un disco $D(p,r)\subset U$ se une a $p$ por segmentos, luego está en $A$. $U\setminus A$ también es abierto: si $p\in U\setminus A$ y $D(p,r)\subset U$ contuviera un punto de $A$, uniendo ese punto con $p$ por un segmento del disco $p$ estaría en $A$. Como $a\in A$, $A\ne\emptyset$, y por la conexidad $U\setminus A=\emptyset$: $A=U$.
 
 ∎
 
@@ -547,7 +547,7 @@ $$
 
 Si se define $\sigma(N)=\infty$, $\sigma$ es una biyección $S^2\to\hat{\mathbb C}$.
 
-**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica).** La recta por $N$ y $(x,y,0)$ es $t\mapsto(tx,ty,1-t)$. Está sobre la esfera si $t^2\lvert z\rvert^2+(1-t)^2=1$, es decir $t\big(t(\lvert z\rvert^2+1)-2\big)=0$. La solución $t=0$ es $N$ y la otra, $t=2/(\lvert z\rvert^2+1)$, da el punto $\pi(z)=(tx,ty,1-t)$ de [(1.4)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-inversa), cuya tercera coordenada es $1-\frac{2}{\lvert z\rvert^2+1}=\frac{\lvert z\rvert^2-1}{\lvert z\rvert^2+1}$. Así a cada $z$ le toca exactamente un punto $\ne N$. Recíprocamente, de $P=(X,Y,Z)=(tx,ty,1-t)$ se despeja $t=1-Z$ y $x+iy=(X+iY)/(1-Z)$, que es $\sigma$; como $Z<1$ en $S^2\setminus\{N\}$ la fórmula está bien definida. Ambas composiciones son la identidad por construcción. $\blacksquare$
+**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica).** La recta por $N$ y $(x,y,0)$ es $t\mapsto(tx,ty,1-t)$. Está sobre la esfera si $t^2\lvert z\rvert^2+(1-t)^2=1$, es decir $t\big(t(\lvert z\rvert^2+1)-2\big)=0$. La solución $t=0$ es $N$ y la otra, $t=2/(\lvert z\rvert^2+1)$, da el punto $\pi(z)=(tx,ty,1-t)$ de [(1.4)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-inversa), cuya tercera coordenada es $1-\frac{2}{\lvert z\rvert^2+1}=\frac{\lvert z\rvert^2-1}{\lvert z\rvert^2+1}$. Así a cada $z$ le toca exactamente un punto $\ne N$. Recíprocamente, de $P=(X,Y,Z)=(tx,ty,1-t)$ se despeja $t=1-Z$ y $x+iy=(X+iY)/(1-Z)$, que es $\sigma$; como $Z<1$ en $S^2\setminus\{N\}$ la fórmula está bien definida. Ambas composiciones son la identidad por construcción.
 
 ∎
 
@@ -573,7 +573,7 @@ $$
 2ax+2by+c(\lvert z\rvert^2-1)=d(\lvert z\rvert^2+1)\iff(c-d)(x^2+y^2)+2ax+2by-(c+d)=0 .\tag{1.5}
 $$
 
-Si $c\ne d$, dividiendo por $c-d$ se completan cuadrados: es la circunferencia de centro $\big(-\tfrac a{c-d},-\tfrac b{c-d}\big)$ y radio al cuadrado $\dfrac{a^2+b^2+c^2-d^2}{(c-d)^2}>0$. Si $c=d$ (el plano pasa por $N=(0,0,1)$, porque $aX+bY+cZ=c$ se cumple en $N$) la ecuación es $ax+by=c$, con $(a,b)\ne0$ (si $a=b=0$ sería $c=d$ y $\lvert d\rvert<\lvert c\rvert$, absurdo): una recta. Al revés, una circunferencia o recta es $A(x^2+y^2)+Bx+Cy+D=0$ con $B^2+C^2>4AD$; tomando $a=B/2$, $b=C/2$, $c=(A-D)/2$, $d=-(A+D)/2$ se obtiene [(1.5)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-plano-circulo) y $a^2+b^2+c^2-d^2=(B^2+C^2-4AD)/4>0$, así que ese plano corta la esfera. $\blacksquare$
+Si $c\ne d$, dividiendo por $c-d$ se completan cuadrados: es la circunferencia de centro $\big(-\tfrac a{c-d},-\tfrac b{c-d}\big)$ y radio al cuadrado $\dfrac{a^2+b^2+c^2-d^2}{(c-d)^2}>0$. Si $c=d$ (el plano pasa por $N=(0,0,1)$, porque $aX+bY+cZ=c$ se cumple en $N$) la ecuación es $ax+by=c$, con $(a,b)\ne0$ (si $a=b=0$ sería $c=d$ y $\lvert d\rvert<\lvert c\rvert$, absurdo): una recta. Al revés, una circunferencia o recta es $A(x^2+y^2)+Bx+Cy+D=0$ con $B^2+C^2>4AD$; tomando $a=B/2$, $b=C/2$, $c=(A-D)/2$, $d=-(A+D)/2$ se obtiene [(1.5)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-plano-circulo) y $a^2+b^2+c^2-d^2=(B^2+C^2-4AD)/4>0$, así que ese plano corta la esfera.
 
 ∎
 
@@ -607,7 +607,7 @@ $$
 2-2\,\pi(z)\cdot\pi(w)=\frac{2(2\rho+2\tau)-8\operatorname{Re}(z\bar w)}{(\rho+1)(\tau+1)}=\frac{4\big(\lvert z\rvert^2+\lvert w\rvert^2-2\operatorname{Re}(z\bar w)\big)}{(\rho+1)(\tau+1)}=\frac{4\lvert z-w\rvert^2}{(\rho+1)(\tau+1)} .
 $$
 
-Sacando raíz sale la primera fórmula; $d(z,\infty)$ es el límite $w\to\infty$ (con $\lvert w\rvert\to\infty$ el cociente $2\lvert z-w\rvert/\sqrt{1+\lvert w\rvert^2}\to2$, y queda $2/\sqrt{1+\lvert z\rvert^2}$), o la cuenta directa $\lVert\pi(z)-N\rVert^2=2-2Z=4/(\lvert z\rvert^2+1)$. Es una métrica porque es la distancia de $\mathbb R^3$ restringida al subconjunto $S^2$ y $\pi$ es inyectiva; vale $\le2$ por ser el diámetro de la esfera. La equivalencia de convergencias es que $\pi$ es un homeomorfismo y la distancia euclidiana de $S^2$ define su topología. $\blacksquare$
+Sacando raíz sale la primera fórmula; $d(z,\infty)$ es el límite $w\to\infty$ (con $\lvert w\rvert\to\infty$ el cociente $2\lvert z-w\rvert/\sqrt{1+\lvert w\rvert^2}\to2$, y queda $2/\sqrt{1+\lvert z\rvert^2}$), o la cuenta directa $\lVert\pi(z)-N\rVert^2=2-2Z=4/(\lvert z\rvert^2+1)$. Es una métrica porque es la distancia de $\mathbb R^3$ restringida al subconjunto $S^2$ y $\pi$ es inyectiva; vale $\le2$ por ser el diámetro de la esfera. La equivalencia de convergencias es que $\pi$ es un homeomorfismo y la distancia euclidiana de $S^2$ define su topología.
 
 ∎
 
@@ -634,7 +634,7 @@ La inversión $z\mapsto1/z$, que aparece una y otra vez en el curso, es una **is
 
 **Proposición 1.15** (1/z es un giro de la esfera). Para $z\ne0,\infty$, $\pi(1/z)=(X,-Y,-Z)$ si $\pi(z)=(X,Y,Z)$: $z\mapsto1/z$ es el giro de media vuelta alrededor del eje que pasa por $\pm1$, y conserva la distancia cordal.
 
-**Demostración · [Proposición 1.15](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-inversion).** $1/z=\bar z/\lvert z\rvert^2$ tiene módulo al cuadrado $1/\lvert z\rvert^2$ y partes $x/\lvert z\rvert^2$, $-y/\lvert z\rvert^2$. Con $\rho=\lvert z\rvert^2$, $\pi(1/z)=\dfrac{(2x/\rho,\,-2y/\rho,\,1/\rho-1)}{1/\rho+1}=\dfrac{(2x,\,-2y,\,1-\rho)}{1+\rho}=(X,-Y,-Z)$. Un giro conserva distancias. Además lleva $0=\pi^{-1}(S)$ a $\infty=\pi^{-1}(N)$, de modo que $1/0=\infty$ y $1/\infty=0$ son consistentes con la convención de $\hat{\mathbb C}$. $\blacksquare$
+**Demostración · [Proposición 1.15](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-inversion).** $1/z=\bar z/\lvert z\rvert^2$ tiene módulo al cuadrado $1/\lvert z\rvert^2$ y partes $x/\lvert z\rvert^2$, $-y/\lvert z\rvert^2$. Con $\rho=\lvert z\rvert^2$, $\pi(1/z)=\dfrac{(2x/\rho,\,-2y/\rho,\,1/\rho-1)}{1/\rho+1}=\dfrac{(2x,\,-2y,\,1-\rho)}{1+\rho}=(X,-Y,-Z)$. Un giro conserva distancias. Además lleva $0=\pi^{-1}(S)$ a $\infty=\pi^{-1}(N)$, de modo que $1/0=\infty$ y $1/\infty=0$ son consistentes con la convención de $\hat{\mathbb C}$.
 
 ∎
 
@@ -662,7 +662,7 @@ La cuenta del laboratorio es un teorema, que además dice cómo leer cualquier c
 
 **Proposición 1.17** (cómo se lee un cero y un polo). Sea $f(z)=(z-a)^n g(z)$ con $n\in\mathbb Z\setminus\{0\}$, $g$ continua en un entorno de $a$ y $g(a)\ne0$. Al recorrer una vez en sentido antihorario una circunferencia $\lvert z-a\rvert=\epsilon$ suficientemente pequeña, el argumento de $f$ da exactamente $n$ vueltas completas: $n$ antihorarias si $n>0$ (un **cero de orden $n$**, *zero*) y $\lvert n\rvert$ horarias si $n<0$ (un **polo de orden $\lvert n\rvert$**, *pole*). Los colores recorren la rueda $\lvert n\rvert$ veces en ese sentido.
 
-**Demostración · [Proposición 1.17](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-lectura).** Sea $\delta=\lvert g(a)\rvert/2$. Por la continuidad de $g$ existe $\epsilon_0$ tal que $\lvert g(z)-g(a)\rvert<\delta$ si $\lvert z-a\rvert<\epsilon_0$. Para esos $z$, $g(z)$ está en el disco $D(g(a),\delta)$, que no contiene al $0$ y sobre el cual hay una determinación continua del argumento, que no varía al volver al punto de partida. Parametrizando $z=a+\epsilon e^{it}$, $t\in[0,2\pi]$, el argumento de $f$ es $nt+\arg g(z(t))$ módulo $2\pi$ (con $\arg g$ continuo, porque $g(z)/g(a)$ queda en $D(1,\tfrac12)$, donde el argumento principal es continuo): el primer sumando crece $2\pi n$ y el segundo vuelve al valor inicial, así que la variación total es $2\pi n$. Un argumento que crece da el sentido antihorario sobre la rueda (rojo, amarillo, verde); si decrece, el horario (rojo, magenta, azul). $\blacksquare$
+**Demostración · [Proposición 1.17](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-lectura).** Sea $\delta=\lvert g(a)\rvert/2$. Por la continuidad de $g$ existe $\epsilon_0$ tal que $\lvert g(z)-g(a)\rvert<\delta$ si $\lvert z-a\rvert<\epsilon_0$. Para esos $z$, $g(z)$ está en el disco $D(g(a),\delta)$, que no contiene al $0$ y sobre el cual hay una determinación continua del argumento, que no varía al volver al punto de partida. Parametrizando $z=a+\epsilon e^{it}$, $t\in[0,2\pi]$, el argumento de $f$ es $nt+\arg g(z(t))$ módulo $2\pi$ (con $\arg g$ continuo, porque $g(z)/g(a)$ queda en $D(1,\tfrac12)$, donde el argumento principal es continuo): el primer sumando crece $2\pi n$ y el segundo vuelve al valor inicial, así que la variación total es $2\pi n$. Un argumento que crece da el sentido antihorario sobre la rueda (rojo, amarillo, verde); si decrece, el horario (rojo, magenta, azul).
 
 ∎
 
@@ -973,7 +973,7 @@ Un límite que existe por todos los caminos tiene una consecuencia inmediata, la
 
 **Proposición 2.5** (continuidad y reglas de derivación). Si $f$ es derivable en $z_0$, es continua en $z_0$. Si $f$ y $g$ lo son, también $f+g$, $fg$ y (si $g(z_0)\ne0$) $f/g$, con $(fg)'=f'g+fg'$, y la composición $g\circ f$ si $g$ es derivable en $f(z_0)$, con $(g\circ f)'(z_0)=g'(f(z_0))\,f'(z_0)$.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).** Si $f$ es derivable en $z_0$, $f(z_0+h)-f(z_0)=Q(h)\,h\to f'(z_0)\cdot0=0$. Para el producto, escribe $f(z_0+h)=f(z_0)+f'(z_0)h+\varepsilon_1(h)h$ y lo mismo para $g$, con $\varepsilon_i(h)\to0$. Al multiplicar, $f g(z_0+h)=f g(z_0)+\big(f'(z_0)g(z_0)+f(z_0)g'(z_0)\big)h+\rho(h)\,h$, con $\rho(h)\to0$ porque los demás términos contienen un factor $h$ o un $\varepsilon_i$. El cociente se obtiene de $1/g$, que sale de $\tfrac{1}{g(z_0+h)}-\tfrac1{g(z_0)}=-\tfrac{g(z_0+h)-g(z_0)}{g(z_0+h)g(z_0)}$ y la continuidad de $g$. La regla de la cadena se prueba igual con $w=f(z_0+h)-f(z_0)=\big(f'(z_0)+\varepsilon_1\big)h$ y $g(f(z_0)+w)=g(f(z_0))+g'(f(z_0))w+\varepsilon_2(w)w$. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).** Si $f$ es derivable en $z_0$, $f(z_0+h)-f(z_0)=Q(h)\,h\to f'(z_0)\cdot0=0$. Para el producto, escribe $f(z_0+h)=f(z_0)+f'(z_0)h+\varepsilon_1(h)h$ y lo mismo para $g$, con $\varepsilon_i(h)\to0$. Al multiplicar, $f g(z_0+h)=f g(z_0)+\big(f'(z_0)g(z_0)+f(z_0)g'(z_0)\big)h+\rho(h)\,h$, con $\rho(h)\to0$ porque los demás términos contienen un factor $h$ o un $\varepsilon_i$. El cociente se obtiene de $1/g$, que sale de $\tfrac{1}{g(z_0+h)}-\tfrac1{g(z_0)}=-\tfrac{g(z_0+h)-g(z_0)}{g(z_0+h)g(z_0)}$ y la continuidad de $g$. La regla de la cadena se prueba igual con $w=f(z_0+h)-f(z_0)=\big(f'(z_0)+\varepsilon_1\big)h$ y $g(f(z_0)+w)=g(f(z_0))+g'(f(z_0))w+\varepsilon_2(w)w$.
 
 ∎
 
@@ -987,7 +987,7 @@ $$
 
 Además, $f$ es derivable en $z_0$ con $f'(z_0)=a$ si y solo si $f$ es diferenciable en $z_0$ en el sentido real y su diferencial es la multiplicación por $a$.
 
-**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-lineal).** Si $L$ es $\mathbb R$-lineal y $L(i)=iL(1)=ia$, entonces $L(h_1+ih_2)=h_1L(1)+h_2L(i)=a(h_1+ih_2)$; el recíproco es claro. Las columnas de la matriz son $L(1)=a=(\alpha,\beta)$ y $L(i)=ia=(-\beta,\alpha)$. Para la segunda afirmación, la derivabilidad con $f'(z_0)=a$ es exactamente $f(z_0+h)=f(z_0)+ah+o(\lvert h\rvert)$, que es la diferenciabilidad real con diferencial $h\mapsto ah$ (la diferenciabilidad real se estudia en [Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/temario.html)). $\blacksquare$
+**Demostración · [Proposición 2.6](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-lineal).** Si $L$ es $\mathbb R$-lineal y $L(i)=iL(1)=ia$, entonces $L(h_1+ih_2)=h_1L(1)+h_2L(i)=a(h_1+ih_2)$; el recíproco es claro. Las columnas de la matriz son $L(1)=a=(\alpha,\beta)$ y $L(i)=ia=(-\beta,\alpha)$. Para la segunda afirmación, la derivabilidad con $f'(z_0)=a$ es exactamente $f(z_0+h)=f(z_0)+ah+o(\lvert h\rvert)$, que es la diferenciabilidad real con diferencial $h\mapsto ah$ (la diferenciabilidad real se estudia en [Cálculo en varias variables](https://aaramirez.github.io/mate-calculo-varias-variables/temario.html)).
 
 ∎
 
@@ -1021,7 +1021,7 @@ $$
 
 La idea: el límite existe, así que da lo mismo acercarse por el eje real que por el imaginario; comparar los dos da las ecuaciones.
 
-**Demostración · [Teorema 2.8](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-nec).** Con $h=t$ real, $\dfrac{f(z_0+t)-f(z_0)}{t}=\dfrac{u(x_0+t,y_0)-u(x_0,y_0)}{t}+i\,\dfrac{v(x_0+t,y_0)-v(x_0,y_0)}{t}$. Como el límite complejo existe y vale $f'(z_0)$, también existen los límites de la parte real y de la parte imaginaria (que son $u_x$ y $v_x$) y $f'(z_0)=u_x+iv_x$. Con $h=it$ imaginario puro, $\dfrac{f(z_0+it)-f(z_0)}{it}=\dfrac1i\Big(\dfrac{u(x_0,y_0+t)-u(x_0,y_0)}t+i\dfrac{v(x_0,y_0+t)-v(x_0,y_0)}t\Big)\to\dfrac{u_y+iv_y}{i}=v_y-iu_y$. Los dos valores son $f'(z_0)$: $u_x+iv_x=v_y-iu_y$, y al igualar partes real e imaginaria, $u_x=v_y$ y $v_x=-u_y$. $\blacksquare$
+**Demostración · [Teorema 2.8](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-nec).** Con $h=t$ real, $\dfrac{f(z_0+t)-f(z_0)}{t}=\dfrac{u(x_0+t,y_0)-u(x_0,y_0)}{t}+i\,\dfrac{v(x_0+t,y_0)-v(x_0,y_0)}{t}$. Como el límite complejo existe y vale $f'(z_0)$, también existen los límites de la parte real y de la parte imaginaria (que son $u_x$ y $v_x$) y $f'(z_0)=u_x+iv_x$. Con $h=it$ imaginario puro, $\dfrac{f(z_0+it)-f(z_0)}{it}=\dfrac1i\Big(\dfrac{u(x_0,y_0+t)-u(x_0,y_0)}t+i\dfrac{v(x_0,y_0+t)-v(x_0,y_0)}t\Big)\to\dfrac{u_y+iv_y}{i}=v_y-iu_y$. Los dos valores son $f'(z_0)$: $u_x+iv_x=v_y-iu_y$, y al igualar partes real e imaginaria, $u_x=v_y$ y $v_x=-u_y$.
 
 ∎
 
@@ -1037,7 +1037,7 @@ $$
 f(z_0+h)-f(z_0)=(u_x+iv_x)h_1+(u_y+iv_y)h_2+o(\lvert h\rvert).
 $$
 
-Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_y+iv_y=-v_x+iu_x=i(u_x+iv_x)$. Con $a=u_x+iv_x$ queda $f(z_0+h)-f(z_0)=a\,h_1+ia\,h_2+o(\lvert h\rvert)=a\,h+o(\lvert h\rvert)$, que es la derivabilidad con $f'(z_0)=a$. $\blacksquare$
+Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_y+iv_y=-v_x+iu_x=i(u_x+iv_x)$. Con $a=u_x+iv_x$ queda $f(z_0+h)-f(z_0)=a\,h_1+ia\,h_2+o(\lvert h\rvert)=a\,h+o(\lvert h\rvert)$, que es la derivabilidad con $f'(z_0)=a$.
 
 ∎
 
@@ -1049,7 +1049,7 @@ De las ecuaciones salen resultados de rigidez sin esfuerzo, el primer aviso de l
 
 **Proposición 2.13** (primera rigidez). Sea $f=u+iv$ holomorfa en una región $G$ (abierto conexo). Si $f'=0$, o si $\operatorname{Re}f$ es constante, o si $\lvert f\rvert$ es constante, entonces $f$ es constante.
 
-**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-rigidez).** Si $f'=u_x+iv_x=0$, por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr) las cuatro parciales son $0$, así que $u$ y $v$ son constantes sobre cada segmento contenido en $G$ y, como dos puntos de una región se unen por una poligonal ([cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html)), en todo $G$. Si $u$ es constante, $u_x=u_y=0$, y por Cauchy-Riemann $v_y=v_x=0$: de nuevo $f'=0$. Si $u^2+v^2=c$, al derivar, $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con $v_x=-u_y$ y $v_y=u_x$ queda el sistema $uu_x-vu_y=0$, $vu_x+uu_y=0$ en las incógnitas $(u_x,u_y)$, de determinante $u^2+v^2=c$. Si $c=0$, $f=0$. Si $c\ne0$, $u_x=u_y=0$ y $u$ es constante, caso anterior. $\blacksquare$
+**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-rigidez).** Si $f'=u_x+iv_x=0$, por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr) las cuatro parciales son $0$, así que $u$ y $v$ son constantes sobre cada segmento contenido en $G$ y, como dos puntos de una región se unen por una poligonal ([cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html)), en todo $G$. Si $u$ es constante, $u_x=u_y=0$, y por Cauchy-Riemann $v_y=v_x=0$: de nuevo $f'=0$. Si $u^2+v^2=c$, al derivar, $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con $v_x=-u_y$ y $v_y=u_x$ queda el sistema $uu_x-vu_y=0$, $vu_x+uu_y=0$ en las incógnitas $(u_x,u_y)$, de determinante $u^2+v^2=c$. Si $c=0$, $f=0$. Si $c\ne0$, $u_x=u_y=0$ y $u$ es constante, caso anterior.
 
 ∎
 
@@ -1057,7 +1057,7 @@ Otra consecuencia de las ecuaciones es geométrica. Si $f'(z_0)\ne0$, los vector
 
 **Proposición 2.14** (las curvas de nivel de u y de v son ortogonales). Si $f=u+iv$ es holomorfa y $f'(z_0)\ne0$, entonces $\nabla u\cdot\nabla v=0$ y $\lvert\nabla u\rvert=\lvert\nabla v\rvert=\lvert f'(z_0)\rvert$ en $z_0$. Como un gradiente no nulo es perpendicular a su curva de nivel, las curvas $u=\text{constante}$ y $v=\text{constante}$ que pasan por $z_0$ se cortan en ángulo recto.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-ortogonal).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $\nabla u\cdot\nabla v=u_xv_x+u_yv_y=u_x(-u_y)+u_yu_x=0$. Y $\lvert\nabla u\rvert^2=u_x^2+u_y^2=u_x^2+v_x^2=\lvert f'\rvert^2$, y $\lvert\nabla v\rvert^2=v_x^2+v_y^2=v_x^2+u_x^2=\lvert f'\rvert^2$. Si $f'(z_0)\ne0$, los gradientes no se anulan y apuntan en direcciones ortogonales, y las curvas de nivel son perpendiculares a ellos. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-ortogonal).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $\nabla u\cdot\nabla v=u_xv_x+u_yv_y=u_x(-u_y)+u_yu_x=0$. Y $\lvert\nabla u\rvert^2=u_x^2+u_y^2=u_x^2+v_x^2=\lvert f'\rvert^2$, y $\lvert\nabla v\rvert^2=v_x^2+v_y^2=v_x^2+u_x^2=\lvert f'\rvert^2$. Si $f'(z_0)\ne0$, los gradientes no se anulan y apuntan en direcciones ortogonales, y las curvas de nivel son perpendiculares a ellos.
 
 ∎
 
@@ -1106,7 +1106,7 @@ Salen de un cambio de variables: como $x=\tfrac{z+\bar z}2$ e $y=\tfrac{z-\bar z
 2. $2\,\dfrac{\partial f}{\partial\bar z}=(u_x-v_y)+i(v_x+u_y)$; por tanto, $f$ cumple las ecuaciones de Cauchy-Riemann en un punto si y solo si $\dfrac{\partial f}{\partial\bar z}=0$ ahí, y entonces $f'=\dfrac{\partial f}{\partial z}$.
 3. El **jacobiano** (*Jacobian*) real de $f$ es $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2$; si $f$ es holomorfa vale $\lvert f'\rvert^2$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-wirt-prop).** (1) $df=f_x\,dx+f_y\,dy$ con $dx=\tfrac12(dz+d\bar z)$ y $dy=\tfrac1{2i}(dz-d\bar z)$; al agrupar, el coeficiente de $dz$ es $\tfrac12(f_x-if_y)=\partial_zf$ y el de $d\bar z$ es $\tfrac12(f_x+if_y)=\partial_{\bar z}f$. (2) Con $f_x=u_x+iv_x$ y $f_y=u_y+iv_y$, $f_x+if_y=(u_x-v_y)+i(v_x+u_y)$, que se anula si y solo si $u_x=v_y$ y $v_x=-u_y$. Entonces, con [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $f_y=u_y+iv_y=-v_x+iu_x=i f_x$, y $\partial_zf=\tfrac12(f_x-if_y)=\tfrac12(f_x+f_x)=f_x=u_x+iv_x=f'$. (3) $\partial_zf=\tfrac12\big((u_x+v_y)+i(v_x-u_y)\big)$ y $\partial_{\bar z}f=\tfrac12\big((u_x-v_y)+i(v_x+u_y)\big)$, de modo que $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2=\tfrac14\big[(u_x+v_y)^2-(u_x-v_y)^2+(v_x-u_y)^2-(v_x+u_y)^2\big]=u_xv_y-u_yv_x$, el determinante de la matriz de parciales. Si $\partial_{\bar z}f=0$, es $\lvert f'\rvert^2$. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-wirt-prop).** (1) $df=f_x\,dx+f_y\,dy$ con $dx=\tfrac12(dz+d\bar z)$ y $dy=\tfrac1{2i}(dz-d\bar z)$; al agrupar, el coeficiente de $dz$ es $\tfrac12(f_x-if_y)=\partial_zf$ y el de $d\bar z$ es $\tfrac12(f_x+if_y)=\partial_{\bar z}f$. (2) Con $f_x=u_x+iv_x$ y $f_y=u_y+iv_y$, $f_x+if_y=(u_x-v_y)+i(v_x+u_y)$, que se anula si y solo si $u_x=v_y$ y $v_x=-u_y$. Entonces, con [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $f_y=u_y+iv_y=-v_x+iu_x=i f_x$, y $\partial_zf=\tfrac12(f_x-if_y)=\tfrac12(f_x+f_x)=f_x=u_x+iv_x=f'$. (3) $\partial_zf=\tfrac12\big((u_x+v_y)+i(v_x-u_y)\big)$ y $\partial_{\bar z}f=\tfrac12\big((u_x-v_y)+i(v_x+u_y)\big)$, de modo que $\lvert\partial_zf\rvert^2-\lvert\partial_{\bar z}f\rvert^2=\tfrac14\big[(u_x+v_y)^2-(u_x-v_y)^2+(v_x-u_y)^2-(v_x+u_y)^2\big]=u_xv_y-u_yv_x$, el determinante de la matriz de parciales. Si $\partial_{\bar z}f=0$, es $\lvert f'\rvert^2$.
 
 ∎
 
@@ -1116,13 +1116,13 @@ Con esto, la **holomorfía se lee de un vistazo**: una fórmula en $z$ y $\bar z
 
 ## Partes real e imaginaria armónicas y la conjugada armónica (las propiedades de las armónicas están en Ecuaciones en derivadas parciales)
 
-Las ecuaciones de Cauchy-Riemann ligan $u$ con $v$ tan fuerte que cada una resuelve una ecuación en derivadas parciales por sí sola. Las propiedades de esas funciones (media, máximo, problema de Dirichlet) se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html); aquí solo importa de dónde salen.
+Las ecuaciones de Cauchy-Riemann ligan $u$ con $v$ tan fuerte que cada una resuelve una ecuación en derivadas parciales por sí sola. Las propiedades de esas funciones (media, máximo, problema de Dirichlet) se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/08-funciones-armonicas.html); aquí solo importa de dónde salen.
 
 **Definición 2.18** (función armónica). Una función real $u$ de clase $C^2$ en un abierto $\Omega\subseteq\mathbb R^2$ es **armónica** (*harmonic*) si $\Delta u=u_{xx}+u_{yy}=0$. Dos armónicas $u,v$ son **conjugadas armónicas** (*harmonic conjugates*) si $u+iv$ es holomorfa.
 
 **Teorema 2.19** (las partes real e imaginaria son armónicas). Si $f=u+iv$ es holomorfa en $\Omega$ y $u,v\in C^2$, entonces $u$ y $v$ son armónicas.
 
-**Demostración · [Teorema 2.19](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-armonicas).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_{xx}=(v_y)_x=v_{yx}$ y $u_{yy}=(-v_x)_y=-v_{xy}$. Con $v\in C^2$ las parciales mixtas coinciden (Schwarz), así que $u_{xx}+u_{yy}=v_{yx}-v_{xy}=0$. Para $v$: $v_{xx}=(-u_y)_x=-u_{yx}$ y $v_{yy}=(u_x)_y=u_{xy}$, con suma $0$. $\blacksquare$
+**Demostración · [Teorema 2.19](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-armonicas).** Por [(2.4)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-cr), $u_{xx}=(v_y)_x=v_{yx}$ y $u_{yy}=(-v_x)_y=-v_{xy}$. Con $v\in C^2$ las parciales mixtas coinciden (Schwarz), así que $u_{xx}+u_{yy}=v_{yx}-v_{xy}=0$. Para $v$: $v_{xx}=(-u_y)_x=-u_{yx}$ y $v_{yy}=(u_x)_y=u_{xy}$, con suma $0$.
 
 ∎
 
@@ -1140,7 +1140,7 @@ $$
 v(x,y)=\int_{y_0}^{y}u_x(x,t)\,dt-\int_{x_0}^{x}u_y(s,y_0)\,ds .\tag{2.6}
 $$
 
-Derivando en $y$: $v_y=u_x(x,y)$. Derivando en $x$ (bajo la integral, lo que se permite porque $u_x\in C^1$): $v_x=\int_{y_0}^yu_{xx}(x,t)\,dt-u_y(x,y_0)$. Como $u$ es armónica, $u_{xx}=-u_{yy}$ y $\int_{y_0}^yu_{xx}\,dt=-\big(u_y(x,y)-u_y(x,y_0)\big)$, de donde $v_x=-u_y(x,y)$. Las parciales de $v$ son continuas ($u_x,u_y$ lo son), $v$ cumple Cauchy-Riemann con $u$, y por [Teorema 2.10](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-suf) $u+iv$ es holomorfa. Además $v\in C^2$, porque sus parciales $-u_y$ y $u_x$ son $C^1$, y $\Delta v=-u_{yx}+u_{xy}=0$. Unicidad: si $v_1$ y $v_2$ son conjugadas, $w=v_1-v_2$ cumple $w_x=-u_y+u_y=0$ y $w_y=u_x-u_x=0$ en el disco, que es conexo, así que $w$ es constante. $\blacksquare$
+Derivando en $y$: $v_y=u_x(x,y)$. Derivando en $x$ (bajo la integral, lo que se permite porque $u_x\in C^1$): $v_x=\int_{y_0}^yu_{xx}(x,t)\,dt-u_y(x,y_0)$. Como $u$ es armónica, $u_{xx}=-u_{yy}$ y $\int_{y_0}^yu_{xx}\,dt=-\big(u_y(x,y)-u_y(x,y_0)\big)$, de donde $v_x=-u_y(x,y)$. Las parciales de $v$ son continuas ($u_x,u_y$ lo son), $v$ cumple Cauchy-Riemann con $u$, y por [Teorema 2.10](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-cr-suf) $u+iv$ es holomorfa. Además $v\in C^2$, porque sus parciales $-u_y$ y $u_x$ son $C^1$, y $\Delta v=-u_{yx}+u_{xy}=0$. Unicidad: si $v_1$ y $v_2$ son conjugadas, $w=v_1-v_2$ cumple $w_x=-u_y+u_y=0$ y $w_y=u_x-u_x=0$ en el disco, que es conexo, así que $w$ es constante.
 
 ∎
 
@@ -1259,7 +1259,7 @@ Los ejemplos más usados de holomorfas son los polinomios y sus cocientes.
 
 **Proposición 2.25** (factorización). Si $p(a)=0$, entonces $p(z)=(z-a)q(z)$ con $q$ polinomio de grado $n-1$. Por tanto, un polinomio de grado $n$ tiene, contando orden, como máximo $n$ ceros, y todo polinomio es entero.
 
-**Demostración · [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor).** $p(z)=p(z)-p(a)=\sum_k c_k(z^k-a^k)$ y $z^k-a^k=(z-a)(z^{k-1}+az^{k-2}+\dots+a^{k-1})$, así que $z-a$ divide a $p(z)$. Al repetir con $q$, cada cero quita un grado, así que no puede haber más de $n$. Un polinomio es suma y producto de $z$ y constantes, y entero por [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas). $\blacksquare$
+**Demostración · [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor).** $p(z)=p(z)-p(a)=\sum_k c_k(z^k-a^k)$ y $z^k-a^k=(z-a)(z^{k-1}+az^{k-2}+\dots+a^{k-1})$, así que $z-a$ divide a $p(z)$. Al repetir con $q$, cada cero quita un grado, así que no puede haber más de $n$. Un polinomio es suma y producto de $z$ y constantes, y entero por [Proposición 2.5](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-reglas).
 
 ∎
 
@@ -1275,7 +1275,7 @@ Es el caso particular de la [proposición de lectura del cap. 1](https://aaramir
 
 **Teorema 2.28** (ceros y polos de una racional). Sea $R=P/Q$ racional de **grado** $d=\max(\deg P,\deg Q)$, con $P,Q$ sin ceros comunes. Entonces, contando orden y contando también el punto del infinito de la esfera de Riemann, $R$ tiene exactamente $d$ ceros y $d$ polos.
 
-**Demostración · [Teorema 2.28](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-grado).** Sean $p=\deg P$ y $q=\deg Q$. En ℂ, $R$ tiene $p$ ceros y $q$ polos, por el teorema fundamental del álgebra. En el infinito, $R(1/w)=\dfrac{c_pw^{-p}(1+O(w))}{d_qw^{-q}(1+O(w))}=\dfrac{c_p}{d_q}w^{q-p}(1+O(w))$: si $p>q$, un polo de orden $p-q$; si $p<q$, un cero de orden $q-p$; si $p=q$, ni cero ni polo (el valor es $c_p/d_q\ne0$). Total de ceros: $p+\max(0,q-p)=\max(p,q)$, y de polos: $q+\max(0,p-q)=\max(p,q)$. $\blacksquare$
+**Demostración · [Teorema 2.28](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-grado).** Sean $p=\deg P$ y $q=\deg Q$. En ℂ, $R$ tiene $p$ ceros y $q$ polos, por el teorema fundamental del álgebra. En el infinito, $R(1/w)=\dfrac{c_pw^{-p}(1+O(w))}{d_qw^{-q}(1+O(w))}=\dfrac{c_p}{d_q}w^{q-p}(1+O(w))$: si $p>q$, un polo de orden $p-q$; si $p<q$, un cero de orden $q-p$; si $p=q$, ni cero ni polo (el valor es $c_p/d_q\ne0$). Total de ceros: $p+\max(0,q-p)=\max(p,q)$, y de polos: $q+\max(0,p-q)=\max(p,q)$.
 
 ∎
 
@@ -1311,7 +1311,7 @@ $$
 \frac{P}{Q}-\frac{A}{(z-a)^m}=\frac{P-AQ_1}{(z-a)^mQ_1}
 $$
 
-y el numerador se anula en $a$ (por la elección de $A$), así que es $(z-a)P_2$ por la [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor); se simplifica un factor $z-a$ y queda una racional propia con denominador de grado menor. Por hipótesis de inducción se descompone, y [(2.7)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-fracc) se completa. *Unicidad.* Si hubiera dos descomposiciones, la diferencia sería $T(z)+\sum B_{k,j}/(z-a_k)^j=0$ con $T$ polinomio. Si algún $B_{k,j}\ne0$, sea $m$ el mayor $j$ con $B_{k,j}\ne0$ en un cierto $a_k$; al multiplicar por $(z-a_k)^m$ y hacer $z\to a_k$ todos los términos tienden a $0$ salvo $B_{k,m}$, y queda $B_{k,m}=0$, absurdo. Entonces todos los $B$ son cero y $T=0$. *Fórmulas.* Para un polo simple, $g_k(z)=(z-a_k)R(z)=P(z)/\tilde Q(z)$ con $\tilde Q(z)=Q(z)/(z-a_k)$ y $\tilde Q(a_k)=Q'(a_k)$. En general, $g_k(z)=A_{k,m_k}+A_{k,m_k-1}(z-a_k)+\cdots$ más un resto $(z-a_k)^{m_k}h(z)$ con $h$ racional sin polo en $a_k$ (aquí caben $S$ y las piezas de los otros polos). Al derivar $i<m_k$ veces y evaluar en $a_k$, el resto aporta $0$ por la regla del producto, y queda $g_k^{(i)}(a_k)=i!\,A_{k,m_k-i}$. $\blacksquare$
+y el numerador se anula en $a$ (por la elección de $A$), así que es $(z-a)P_2$ por la [Proposición 2.25](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#vc02-factor); se simplifica un factor $z-a$ y queda una racional propia con denominador de grado menor. Por hipótesis de inducción se descompone, y [(2.7)](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html#eq:vc02-fracc) se completa. *Unicidad.* Si hubiera dos descomposiciones, la diferencia sería $T(z)+\sum B_{k,j}/(z-a_k)^j=0$ con $T$ polinomio. Si algún $B_{k,j}\ne0$, sea $m$ el mayor $j$ con $B_{k,j}\ne0$ en un cierto $a_k$; al multiplicar por $(z-a_k)^m$ y hacer $z\to a_k$ todos los términos tienden a $0$ salvo $B_{k,m}$, y queda $B_{k,m}=0$, absurdo. Entonces todos los $B$ son cero y $T=0$. *Fórmulas.* Para un polo simple, $g_k(z)=(z-a_k)R(z)=P(z)/\tilde Q(z)$ con $\tilde Q(z)=Q(z)/(z-a_k)$ y $\tilde Q(a_k)=Q'(a_k)$. En general, $g_k(z)=A_{k,m_k}+A_{k,m_k-1}(z-a_k)+\cdots$ más un resto $(z-a_k)^{m_k}h(z)$ con $h$ racional sin polo en $a_k$ (aquí caben $S$ y las piezas de los otros polos). Al derivar $i<m_k$ veces y evaluar en $a_k$, el resto aporta $0$ por la regla del producto, y queda $g_k^{(i)}(a_k)=i!\,A_{k,m_k-i}$.
 
 ∎
 
@@ -1483,7 +1483,7 @@ $$
 \frac{f'(z_0)\,\gamma_2'(0)}{f'(z_0)\,\gamma_1'(0)}=\frac{\gamma_2'(0)}{\gamma_1'(0)},\tag{3.1}
 $$
 
-y el factor $f'(z_0)$ se cancela: el argumento del cociente, que es el ángulo orientado, no cambia. $\blacksquare$
+y el factor $f'(z_0)$ se cancela: el argumento del cociente, que es el ángulo orientado, no cambia.
 
 ∎
 
@@ -1499,7 +1499,7 @@ $$
 \frac{\alpha v-\beta\bar v}{\alpha v+\beta\bar v}=\frac{1-q}{1+q}>0,\qquad q=\frac{\beta\bar v}{\alpha v}=\frac\beta\alpha\,e^{-2i\theta}\quad(v=\lvert v\rvert e^{i\theta}),\tag{3.2}
 $$
 
-para todo $\theta$ (nótese que $\alpha\ne0$: si no, $L(v)=\beta\bar v$ invertiría la orientación y el ángulo se invertiría). Ahora $(1-q)/(1+q)$ real exige que $q$ sea real, y $q=(\beta/\alpha)e^{-2i\theta}$ recorre un círculo de radio $\lvert\beta/\alpha\rvert$ al variar $\theta$: solo es siempre real si $\beta=0$. Entonces $L(v)=\alpha v$ es la multiplicación por un complejo, $\partial_{\bar z}f(z_0)=0$ (Cauchy-Riemann en forma de Wirtinger) y $f'(z_0)=\alpha\ne0$. $\blacksquare$
+para todo $\theta$ (nótese que $\alpha\ne0$: si no, $L(v)=\beta\bar v$ invertiría la orientación y el ángulo se invertiría). Ahora $(1-q)/(1+q)$ real exige que $q$ sea real, y $q=(\beta/\alpha)e^{-2i\theta}$ recorre un círculo de radio $\lvert\beta/\alpha\rvert$ al variar $\theta$: solo es siempre real si $\beta=0$. Entonces $L(v)=\alpha v$ es la multiplicación por un complejo, $\partial_{\bar z}f(z_0)=0$ (Cauchy-Riemann en forma de Wirtinger) y $f'(z_0)=\alpha\ne0$.
 
 ∎
 
@@ -1537,7 +1537,7 @@ $$
 (N\circ M)(z)=\frac{a'\frac{az+b}{cz+d}+b'}{c'\frac{az+b}{cz+d}+d'}=\frac{(a'a+b'c)\,z+(a'b+b'd)}{(c'a+d'c)\,z+(c'b+d'd)},\tag{3.4}
 $$
 
-que es el producto de matrices $\begin{pmatrix}a'&b'\\c'&d'\end{pmatrix}\begin{pmatrix}a&b\\c&d\end{pmatrix}$ y tiene determinante $(a'd'-b'c')(ad-bc)\ne0$ (el determinante del producto es el producto de los determinantes); los casos $z=\infty$ y $z=-d/c$ se comprueban con los mismos cálculos, tomando límites. La identidad tiene matriz $I$. La inversa de $M$ se obtiene despejando $w=\frac{az+b}{cz+d}$: $z=\frac{dw-b}{-cw+a}$, de matriz $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$, con determinante $ad-bc\ne0$. Finalmente, si $\lambda\ne0$, la matriz $\lambda\begin{pmatrix}a&b\\c&d\end{pmatrix}$ da la misma función. Recíprocamente, si dos matrices $A$ y $A'$ dan la misma $M$, entonces $A'^{-1}A$ (cuya homografía es $M^{-1}\circ M$ por la regla del producto) es la identidad: si $\frac{\alpha z+\beta}{\gamma z+\delta}=z$ para todo $z$, entonces $\gamma z^2+(\delta-\alpha)z-\beta=0$ para infinitos $z$, luego $\gamma=\beta=0$ y $\alpha=\delta$, es decir, $A'^{-1}A=\lambda I$ y $A=\lambda A'$. $\blacksquare$
+que es el producto de matrices $\begin{pmatrix}a'&b'\\c'&d'\end{pmatrix}\begin{pmatrix}a&b\\c&d\end{pmatrix}$ y tiene determinante $(a'd'-b'c')(ad-bc)\ne0$ (el determinante del producto es el producto de los determinantes); los casos $z=\infty$ y $z=-d/c$ se comprueban con los mismos cálculos, tomando límites. La identidad tiene matriz $I$. La inversa de $M$ se obtiene despejando $w=\frac{az+b}{cz+d}$: $z=\frac{dw-b}{-cw+a}$, de matriz $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$, con determinante $ad-bc\ne0$. Finalmente, si $\lambda\ne0$, la matriz $\lambda\begin{pmatrix}a&b\\c&d\end{pmatrix}$ da la misma función. Recíprocamente, si dos matrices $A$ y $A'$ dan la misma $M$, entonces $A'^{-1}A$ (cuya homografía es $M^{-1}\circ M$ por la regla del producto) es la identidad: si $\frac{\alpha z+\beta}{\gamma z+\delta}=z$ para todo $z$, entonces $\gamma z^2+(\delta-\alpha)z-\beta=0$ para infinitos $z$, luego $\gamma=\beta=0$ y $\alpha=\delta$, es decir, $A'^{-1}A=\lambda I$ y $A=\lambda A'$.
 
 ∎
 
@@ -1551,7 +1551,7 @@ $$
 
 es decir, una traslación, una **inversión** (*inversion*) $z\mapsto1/z$, un giro con cambio de escala y otra traslación.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-descomposicion).** El caso $c=0$ es inmediato ($d\ne0$ porque $ad\ne0$). Si $c\ne0$, se divide: $az+b=\frac ac(cz+d)+\big(b-\frac{ad}c\big)$, luego $M(z)=\frac ac+\frac{b-ad/c}{cz+d}=\frac ac-\frac{ad-bc}{c}\cdot\frac1{cz+d}$, y se saca $c$ del denominador. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-descomposicion).** El caso $c=0$ es inmediato ($d\ne0$ porque $ad\ne0$). Si $c\ne0$, se divide: $az+b=\frac ac(cz+d)+\big(b-\frac{ad}c\big)$, luego $M(z)=\frac ac+\frac{b-ad/c}{cz+d}=\frac ac-\frac{ad-bc}{c}\cdot\frac1{cz+d}$, y se saca $c$ del denominador.
 
 ∎
 
@@ -1573,7 +1573,7 @@ Cada homografía tiene cuatro números libres (tres, por el escalar), y por eso 
 
 **Lema 3.9** (tres puntos fijos). Si una homografía $M$ fija tres puntos distintos de $\hat{\mathbb C}$, entonces $M(z)=z$ para todo $z$.
 
-**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos).** Primero, si ninguno de los tres puntos fijos es $\infty$, la ecuación $M(z)=z$ equivale a $cz^2+(d-a)z-b=0$, un polinomio de grado $\le2$ con tres raíces distintas, así que todos sus coeficientes son nulos: $c=0$, $a=d$, $b=0$ y $M(z)=z$. Si uno de los tres puntos es $\infty$, $M(\infty)=\infty$ obliga a $c=0$; entonces $M(z)=\frac ad z+\frac bd$ y los otros dos puntos fijos dan $(a-d)z=-b$ con dos soluciones, es decir, $a=d$ y $b=0$. $\blacksquare$
+**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos).** Primero, si ninguno de los tres puntos fijos es $\infty$, la ecuación $M(z)=z$ equivale a $cz^2+(d-a)z-b=0$, un polinomio de grado $\le2$ con tres raíces distintas, así que todos sus coeficientes son nulos: $c=0$, $a=d$, $b=0$ y $M(z)=z$. Si uno de los tres puntos es $\infty$, $M(\infty)=\infty$ obliga a $c=0$; entonces $M(z)=\frac ad z+\frac bd$ y los otros dos puntos fijos dan $(a-d)z=-b$ con dos soluciones, es decir, $a=d$ y $b=0$.
 
 ∎
 
@@ -1591,7 +1591,7 @@ Para tres puntos distintos $p,q,r$, la función $N(z)=(z,q;p,r)=\dfrac{(z-p)(q-r
 
 **Teorema 3.11** (existencia y unicidad por tres puntos). Dados tres puntos distintos $z_1,z_2,z_3$ y otros tres distintos $w_1,w_2,w_3$ de $\hat{\mathbb C}$, existe una única homografía $M$ con $M(z_k)=w_k$ para $k=1,2,3$.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos).** *Existencia.* Sea $N_z$ la homografía que lleva $z_1,z_2,z_3$ a $0,1,\infty$ y $N_w$ la que lleva $w_1,w_2,w_3$ a $0,1,\infty$ (las del párrafo anterior). Entonces $M=N_w^{-1}\circ N_z$ es una homografía por el [Teorema 3.6](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-grupo) y $M(z_k)=N_w^{-1}(N_z(z_k))=w_k$. *Unicidad.* Si $M$ y $M'$ cumplen lo mismo, $M^{-1}\circ M'$ es una homografía que fija $z_1,z_2,z_3$, y por el [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos) es la identidad: $M'=M$. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos).** *Existencia.* Sea $N_z$ la homografía que lleva $z_1,z_2,z_3$ a $0,1,\infty$ y $N_w$ la que lleva $w_1,w_2,w_3$ a $0,1,\infty$ (las del párrafo anterior). Entonces $M=N_w^{-1}\circ N_z$ es una homografía por el [Teorema 3.6](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-grupo) y $M(z_k)=N_w^{-1}(N_z(z_k))=w_k$. *Unicidad.* Si $M$ y $M'$ cumplen lo mismo, $M^{-1}\circ M'$ es una homografía que fija $z_1,z_2,z_3$, y por el [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos) es la identidad: $M'=M$.
 
 ∎
 
@@ -1607,7 +1607,7 @@ Falta la propiedad que da su nombre a la sección.
 
 La idea: la razón cruzada es el valor, en $z_1$, de la homografía que manda $z_3,z_4,z_2$ a $0,\infty,1$; componer con $M$ no cambia el resultado porque esa homografía está determinada por tres puntos.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-invariancia).** Sea $N(z)=(z,z_2;z_3,z_4)$, la homografía con $N(z_3)=0$, $N(z_4)=\infty$, $N(z_2)=1$, de modo que $(z_1,z_2;z_3,z_4)=N(z_1)$. La función $N\circ M^{-1}$ es una homografía que lleva $Mz_3,Mz_4,Mz_2$ a $0,\infty,1$. Pero la homografía $N'(w)=(w,Mz_2;Mz_3,Mz_4)$ también los lleva ahí, y por la unicidad del [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos) $N\circ M^{-1}=N'$. Evaluando en $Mz_1$: $N(z_1)=N'(Mz_1)=(Mz_1,Mz_2;Mz_3,Mz_4)$. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-invariancia).** Sea $N(z)=(z,z_2;z_3,z_4)$, la homografía con $N(z_3)=0$, $N(z_4)=\infty$, $N(z_2)=1$, de modo que $(z_1,z_2;z_3,z_4)=N(z_1)$. La función $N\circ M^{-1}$ es una homografía que lleva $Mz_3,Mz_4,Mz_2$ a $0,\infty,1$. Pero la homografía $N'(w)=(w,Mz_2;Mz_3,Mz_4)$ también los lleva ahí, y por la unicidad del [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos) $N\circ M^{-1}=N'$. Evaluando en $Mz_1$: $N(z_1)=N'(Mz_1)=(Mz_1,Mz_2;Mz_3,Mz_4)$.
 
 ∎
 
@@ -1651,7 +1651,7 @@ $$
 A+2\operatorname{Re}(\bar\beta\,\bar w)+B\lvert w\rvert^2=0 \iff B\lvert w\rvert^2+2\operatorname{Re}(\beta\,w)+A=0 ,\tag{3.8}
 $$
 
-porque $\operatorname{Re}(\bar\beta\bar w)=\operatorname{Re}(\beta w)$. Es la ecuación [(3.7)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-circ) con los coeficientes $(A,\beta,B)$ cambiados por $(B,\bar\beta,A)$, que cumple la misma condición $\lvert\beta\rvert^2>AB$. Así la imagen de un círculo generalizado es un círculo generalizado, y el punto $0$ (que es el que se manda a $\infty$) entra en la cuenta tomando $z=0$ en el lugar de la ecuación original: una recta o círculo pasa por $0$ si y solo si $B=0$, y su imagen es una recta ($A'=B=0$). $\blacksquare$
+porque $\operatorname{Re}(\bar\beta\bar w)=\operatorname{Re}(\beta w)$. Es la ecuación [(3.7)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-circ) con los coeficientes $(A,\beta,B)$ cambiados por $(B,\bar\beta,A)$, que cumple la misma condición $\lvert\beta\rvert^2>AB$. Así la imagen de un círculo generalizado es un círculo generalizado, y el punto $0$ (que es el que se manda a $\infty$) entra en la cuenta tomando $z=0$ en el lugar de la ecuación original: una recta o círculo pasa por $0$ si y solo si $B=0$, y su imagen es una recta ($A'=B=0$).
 
 ∎
 
@@ -1661,7 +1661,7 @@ La cuenta da más: un círculo por el polo se vuelve recta, una recta que no pas
 
 **Corolario 3.16** (razón cruzada real ⇔ cuatro puntos en un círculo generalizado). Sean $z_1,z_2,z_3,z_4$ cuatro puntos distintos de $\hat{\mathbb C}$. La razón cruzada $(z_1,z_2;z_3,z_4)$ es real si y solo si los cuatro puntos están en un mismo círculo generalizado.
 
-**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-concic).** Sea $N(z)=(z,z_2;z_3,z_4)$, que lleva $z_3,z_4,z_2$ a $0,\infty,1$. Por el [Teorema 3.15](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-circulos), $N$ manda el círculo generalizado $\Gamma$ que pasa por $z_2,z_3,z_4$ (existe y es único: tres puntos determinan un círculo generalizado) a un círculo generalizado que contiene $0,1,\infty$, es decir, a $\mathbb R\cup\{\infty\}$. Entonces $z_1\in\Gamma$ si y solo si $N(z_1)=(z_1,z_2;z_3,z_4)$ es real, porque $N$ es biyectiva y $N(\Gamma)=\mathbb R\cup\{\infty\}$. $\blacksquare$
+**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-concic).** Sea $N(z)=(z,z_2;z_3,z_4)$, que lleva $z_3,z_4,z_2$ a $0,\infty,1$. Por el [Teorema 3.15](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-circulos), $N$ manda el círculo generalizado $\Gamma$ que pasa por $z_2,z_3,z_4$ (existe y es único: tres puntos determinan un círculo generalizado) a un círculo generalizado que contiene $0,1,\infty$, es decir, a $\mathbb R\cup\{\infty\}$. Entonces $z_1\in\Gamma$ si y solo si $N(z_1)=(z_1,z_2;z_3,z_4)$ es real, porque $N$ es biyectiva y $N(\Gamma)=\mathbb R\cup\{\infty\}$.
 
 ∎
 
@@ -1705,7 +1705,7 @@ La proyección estereográfica del [cap. 1](https://aaramirez.github.io/mate-var
 
 **Proposición 3.17** (la proyección estereográfica conserva los ángulos). La aplicación $\pi:\mathbb C\to S^2$ del [cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica) conserva el ángulo (no orientado) entre dos curvas $C^1$ que se cortan en un punto.
 
-**Demostración · [Proposición 3.17](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-pi-conforme).** Sea $\gamma$ una curva con $\gamma(0)=z$ y $\gamma'(0)=v\ne0$. Por la fórmula cordal [(1.6)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-cordal), $\lVert\pi(\gamma(t))-\pi(z)\rVert=d(\gamma(t),z)$, y dividiendo entre $\lvert t\rvert$ con $t\to0$ la curva $\pi\circ\gamma$ tiene velocidad de módulo $\lambda\lvert v\rvert$, con $\lambda=2/(1+\lvert z\rvert^2)$ que no depende de la dirección de $v$: el diferencial $d\pi_z$, lineal, multiplica por $\lambda$ la longitud de **todo** vector. Por la identidad de polarización, $\langle d\pi_zu,d\pi_zv\rangle=\tfrac14\big(\lVert d\pi_z(u+v)\rVert^2-\lVert d\pi_z(u-v)\rVert^2\big)=\lambda^2\langle u,v\rangle$, y el coseno del ángulo entre las tangentes no cambia. $\blacksquare$
+**Demostración · [Proposición 3.17](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-pi-conforme).** Sea $\gamma$ una curva con $\gamma(0)=z$ y $\gamma'(0)=v\ne0$. Por la fórmula cordal [(1.6)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-cordal), $\lVert\pi(\gamma(t))-\pi(z)\rVert=d(\gamma(t),z)$, y dividiendo entre $\lvert t\rvert$ con $t\to0$ la curva $\pi\circ\gamma$ tiene velocidad de módulo $\lambda\lvert v\rvert$, con $\lambda=2/(1+\lvert z\rvert^2)$ que no depende de la dirección de $v$: el diferencial $d\pi_z$, lineal, multiplica por $\lambda$ la longitud de **todo** vector. Por la identidad de polarización, $\langle d\pi_zu,d\pi_zv\rangle=\tfrac14\big(\lVert d\pi_z(u+v)\rVert^2-\lVert d\pi_z(u-v)\rVert^2\big)=\lambda^2\langle u,v\rangle$, y el coseno del ángulo entre las tangentes no cambia.
 
 ∎
 
@@ -1727,7 +1727,7 @@ $$
 \lvert az+b\rvert^2+\lvert\bar bz-\bar a\rvert^2=(\lvert a\rvert^2+\lvert b\rvert^2)(\lvert z\rvert^2+1)=\lvert z\rvert^2+1,\tag{3.10}
 $$
 
-pues los dobles productos $2\operatorname{Re}(az\bar b)$ y $-2\operatorname{Re}(\bar bz\,a)$ se cancelan. Como $\lvert\bar bz-\bar a\rvert=\lvert cz+d\rvert$, de [(3.10)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-norma) sale $1+\lvert\rho z\rvert^2=\dfrac{\lvert z\rvert^2+1}{\lvert cz+d\rvert^2}$. Sustituyendo en la distancia cordal, los factores $\lvert cz+d\rvert\lvert cw+d\rvert$ se cancelan y queda $d(\rho z,\rho w)=d(z,w)$. Los casos con $\infty$ son límites. $\blacksquare$
+pues los dobles productos $2\operatorname{Re}(az\bar b)$ y $-2\operatorname{Re}(\bar bz\,a)$ se cancelan. Como $\lvert\bar bz-\bar a\rvert=\lvert cz+d\rvert$, de [(3.10)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-norma) sale $1+\lvert\rho z\rvert^2=\dfrac{\lvert z\rvert^2+1}{\lvert cz+d\rvert^2}$. Sustituyendo en la distancia cordal, los factores $\lvert cz+d\rvert\lvert cw+d\rvert$ se cancelan y queda $d(\rho z,\rho w)=d(z,w)$. Los casos con $\infty$ son límites.
 
 ∎
 
@@ -1737,7 +1737,7 @@ Estas homografías son **todas** las rotaciones de la esfera (es el hecho $\math
 
 **Demostración · [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco).** $\varphi_a$ es una homografía (su determinante es $1-\lvert a\rvert^2\ne0$) y tiene su polo en $1/\bar a$, fuera de $\overline{\mathbb D}$. Para $\lvert z\rvert=1$, $\lvert1-\bar az\rvert=\lvert z\rvert\,\lvert\bar z-\bar a\rvert=\lvert z-a\rvert$, de modo que $\lvert\varphi_a(z)\rvert=1$: la circunferencia va a la circunferencia, y como $\varphi_a$ es biyectiva en $\hat{\mathbb C}$, va **sobre** ella. Entonces manda $\hat{\mathbb C}\setminus\partial\mathbb D$ (que tiene dos componentes: $\mathbb D$ y el exterior) a sí mismo componente a componente, y como $\varphi_a(a)=0\in\mathbb D$, manda $\mathbb D$ en $\mathbb D$. La inversa se comprueba por composición: $\varphi_{-a}\circ\varphi_a=\mathrm{id}$.
 
-Recíprocamente, sea $M(\mathbb D)=\mathbb D$ y $a=M^{-1}(0)\in\mathbb D$. La homografía $M_1=M\circ\varphi_{-a}$ cumple $M_1(\mathbb D)=\mathbb D$ y $M_1(0)=M(a)=0$, así que $M_1(z)=\dfrac{\alpha z}{\gamma z+\delta}$. Como $M_1$ manda la circunferencia unidad a sí misma, $\lvert\alpha\rvert=\lvert\gamma z+\delta\rvert$ para todo $\lvert z\rvert=1$, y $\lvert\gamma z+\delta\rvert^2=\lvert\gamma\rvert^2+\lvert\delta\rvert^2+2\operatorname{Re}(\gamma\bar\delta z)$ es constante en la circunferencia solo si $\gamma\bar\delta=0$. Si $\delta=0$, $M_1$ sería constante ($\alpha/\gamma$), lo cual no es una homografía; luego $\gamma=0$ y $M_1(z)=(\alpha/\delta)z$ con $\lvert\alpha/\delta\rvert=1$, es decir, $M_1(z)=e^{i\theta}z$. Así $M=M_1\circ\varphi_a=e^{i\theta}\varphi_a$. $\blacksquare$
+Recíprocamente, sea $M(\mathbb D)=\mathbb D$ y $a=M^{-1}(0)\in\mathbb D$. La homografía $M_1=M\circ\varphi_{-a}$ cumple $M_1(\mathbb D)=\mathbb D$ y $M_1(0)=M(a)=0$, así que $M_1(z)=\dfrac{\alpha z}{\gamma z+\delta}$. Como $M_1$ manda la circunferencia unidad a sí misma, $\lvert\alpha\rvert=\lvert\gamma z+\delta\rvert$ para todo $\lvert z\rvert=1$, y $\lvert\gamma z+\delta\rvert^2=\lvert\gamma\rvert^2+\lvert\delta\rvert^2+2\operatorname{Re}(\gamma\bar\delta z)$ es constante en la circunferencia solo si $\gamma\bar\delta=0$. Si $\delta=0$, $M_1$ sería constante ($\alpha/\gamma$), lo cual no es una homografía; luego $\gamma=0$ y $M_1(z)=(\alpha/\delta)z$ con $\lvert\alpha/\delta\rvert=1$, es decir, $M_1(z)=e^{i\theta}z$. Así $M=M_1\circ\varphi_a=e^{i\theta}\varphi_a$.
 
 ∎
 
@@ -1773,7 +1773,7 @@ $$
 \frac{\lvert\varphi_a'(z)\rvert}{1-\lvert\varphi_a(z)\rvert^2}=\frac{(1-\lvert a\rvert^2)/\lvert1-\bar az\rvert^2}{(1-\lvert a\rvert^2)(1-\lvert z\rvert^2)/\lvert1-\bar az\rvert^2}=\frac1{1-\lvert z\rvert^2},
 $$
 
-y como $\lvert(\varphi_a\circ\gamma)'\rvert=\lvert\varphi_a'(\gamma)\rvert\lvert\gamma'\rvert$, el integrando de [(3.11)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-long) para $\varphi_a\circ\gamma$ es el de $\gamma$. $\blacksquare$
+y como $\lvert(\varphi_a\circ\gamma)'\rvert=\lvert\varphi_a'(\gamma)\rvert\lvert\gamma'\rvert$, el integrando de [(3.11)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-long) para $\varphi_a\circ\gamma$ es el de $\gamma$.
 
 ∎
 
@@ -1783,7 +1783,7 @@ $$
 d(z,w)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}=2\operatorname{artanh}\left\lvert\frac{z-w}{1-\bar wz}\right\rvert .\tag{3.13}
 $$
 
-**Demostración · [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia).** Sea $\gamma$ un camino de $0$ a $r$, y $\rho(t)=\lvert\gamma(t)\rvert$. Como $\lvert\gamma'\rvert\ge\lvert\rho'\rvert$ (la derivada del módulo no puede ser mayor que la del vector), $L_h(\gamma)\ge\int\frac{2\lvert\rho'\rvert}{1-\rho^2}dt\ge\int_0^r\frac{2\,d\rho}{1-\rho^2}=\ln\frac{1+r}{1-r}$, con igualdad si y solo si $\gamma$ es radial y monótono: el segmento. Para el caso general, $\varphi_w$ es una isometría (teorema anterior) que lleva $w$ a $0$ y $z$ a $\varphi_w(z)$, así que $d(z,w)=d(\varphi_w(z),0)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}$; la segunda igualdad es $\operatorname{artanh}x=\frac12\ln\frac{1+x}{1-x}$. $\blacksquare$
+**Demostración · [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia).** Sea $\gamma$ un camino de $0$ a $r$, y $\rho(t)=\lvert\gamma(t)\rvert$. Como $\lvert\gamma'\rvert\ge\lvert\rho'\rvert$ (la derivada del módulo no puede ser mayor que la del vector), $L_h(\gamma)\ge\int\frac{2\lvert\rho'\rvert}{1-\rho^2}dt\ge\int_0^r\frac{2\,d\rho}{1-\rho^2}=\ln\frac{1+r}{1-r}$, con igualdad si y solo si $\gamma$ es radial y monótono: el segmento. Para el caso general, $\varphi_w$ es una isometría (teorema anterior) que lleva $w$ a $0$ y $z$ a $\varphi_w(z)$, así que $d(z,w)=d(\varphi_w(z),0)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}$; la segunda igualdad es $\operatorname{artanh}x=\frac12\ln\frac{1+x}{1-x}$.
 
 ∎
 
@@ -1791,7 +1791,7 @@ Valores: $d(0,0{,}5)=1{,}098612$, $d(0,0{,}9)=2{,}944439$ y $d(0,0{,}99)=5{,}293
 
 **Corolario 3.24** (las rectas del disco). Las rectas hiperbólicas del disco son los diámetros y los arcos de circunferencia ortogonales al borde $\partial\mathbb D$.
 
-**Demostración · [Corolario 3.24](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-geodesicas).** Por el [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia), los diámetros que pasan por $0$ son geodésicas (la ruta radial es la más corta). Dos puntos cualesquiera $z,w$ se llevan por una isometría $\varphi_w$ a $0$ y a $\varphi_w(z)$, y de ahí por un giro al eje real positivo. La geodésica que une $z$ con $w$ es entonces la imagen del segmento $[0,r]$ por la inversa de esa isometría, que es una homografía. Como el diámetro es ortogonal a $\partial\mathbb D$ y las homografías son conformes (conservan ángulos, y mandan $\partial\mathbb D$ en $\partial\mathbb D$ por el [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco)), su imagen es un círculo generalizado ortogonal a $\partial\mathbb D$: un arco de circunferencia perpendicular al borde, o un diámetro. $\blacksquare$
+**Demostración · [Corolario 3.24](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-geodesicas).** Por el [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia), los diámetros que pasan por $0$ son geodésicas (la ruta radial es la más corta). Dos puntos cualesquiera $z,w$ se llevan por una isometría $\varphi_w$ a $0$ y a $\varphi_w(z)$, y de ahí por un giro al eje real positivo. La geodésica que une $z$ con $w$ es entonces la imagen del segmento $[0,r]$ por la inversa de esa isometría, que es una homografía. Como el diámetro es ortogonal a $\partial\mathbb D$ y las homografías son conformes (conservan ángulos, y mandan $\partial\mathbb D$ en $\partial\mathbb D$ por el [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco)), su imagen es un círculo generalizado ortogonal a $\partial\mathbb D$: un arco de circunferencia perpendicular al borde, o un diámetro.
 
 ∎
 
@@ -1813,7 +1813,7 @@ Una región sin cargas entre conductores tiene un **potencial** (*potential*) $V
 
 **Proposición 3.25** (las transformaciones conformes conservan lo armónico). Si $f:\Omega\to\Omega'$ es holomorfa y $V$ es armónica de clase $C^2$ en $\Omega'$, entonces $V\circ f$ es armónica en $\Omega$ y $\Delta(V\circ f)=\lvert f'\rvert^2\,(\Delta V)\circ f$.
 
-**Demostración · [Proposición 3.25](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-armonica).** Con las derivadas de Wirtinger, $\Delta=4\partial_z\partial_{\bar z}$ y $\partial_{\bar z}(V\circ f)=(\partial_{\bar w}V)\circ f\cdot\overline{f'}$, porque $f$ es holomorfa ($\partial_{\bar z}f=0$) y $\partial_{\bar z}\bar f=\overline{f'}$. Se deriva respecto de $z$: $\overline{f'}$ es antiholomorfa, así que $\partial_z\overline{f'}=0$, y queda $\partial_z\partial_{\bar z}(V\circ f)=(\partial_w\partial_{\bar w}V)\circ f\cdot f'\overline{f'}=\lvert f'\rvert^2(\partial_w\partial_{\bar w}V)\circ f$. Se multiplica por $4$. $\blacksquare$
+**Demostración · [Proposición 3.25](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-armonica).** Con las derivadas de Wirtinger, $\Delta=4\partial_z\partial_{\bar z}$ y $\partial_{\bar z}(V\circ f)=(\partial_{\bar w}V)\circ f\cdot\overline{f'}$, porque $f$ es holomorfa ($\partial_{\bar z}f=0$) y $\partial_{\bar z}\bar f=\overline{f'}$. Se deriva respecto de $z$: $\overline{f'}$ es antiholomorfa, así que $\partial_z\overline{f'}=0$, y queda $\partial_z\partial_{\bar z}(V\circ f)=(\partial_w\partial_{\bar w}V)\circ f\cdot f'\overline{f'}=\lvert f'\rvert^2(\partial_w\partial_{\bar w}V)\circ f$. Se multiplica por $4$.
 
 ∎
 
@@ -1991,7 +1991,7 @@ El primer paso es una comparación con la **serie geométrica** (*geometric seri
 
 **Lema 4.2** (lema de Abel). Si $\lvert c_n\rvert\rho^n\le M$ para todo $n$, entonces $\sum c_n(z-a)^n$ converge absolutamente para $\lvert z-a\rvert<\rho$.
 
-**Demostración · [Lema 4.2](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-abel).** Con $q=\lvert z-a\rvert/\rho<1$, $\lvert c_n(z-a)^n\rvert=\lvert c_n\rvert\rho^nq^n\le Mq^n$, y $\sum Mq^n$ converge. $\blacksquare$
+**Demostración · [Lema 4.2](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-abel).** Con $q=\lvert z-a\rvert/\rho<1$, $\lvert c_n(z-a)^n\rvert=\lvert c_n\rvert\rho^nq^n\le Mq^n$, y $\sum Mq^n$ converge.
 
 ∎
 
@@ -2007,7 +2007,7 @@ La idea: el límite superior dice cuántos términos son «grandes», y basta co
 
 *Fuera.* Si $\lvert z-a\rvert>R$, entonces $\lvert z-a\rvert L>1$, y por la misma definición $\lvert c_n\rvert^{1/n}>1/\lvert z-a\rvert$ para infinitos $n$: allí $\lvert c_n(z-a)^n\rvert>1$. El término general no tiende a $0$ y la serie diverge.
 
-*Uniformidad.* Si $r<R$, la serie $\sum\lvert c_n\rvert r^n$ converge (es el caso «dentro» en un punto con $\lvert z-a\rvert=r$). Como $\lvert c_n(z-a)^n\rvert\le\lvert c_n\rvert r^n$ en $\overline D(a,r)$, el criterio M de Weierstrass da convergencia uniforme ([Sucesiones y series, cap. 7](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)), y un límite uniforme de polinomios continuos es continuo. $\blacksquare$
+*Uniformidad.* Si $r<R$, la serie $\sum\lvert c_n\rvert r^n$ converge (es el caso «dentro» en un punto con $\lvert z-a\rvert=r$). Como $\lvert c_n(z-a)^n\rvert\le\lvert c_n\rvert r^n$ en $\overline D(a,r)$, el criterio M de Weierstrass da convergencia uniforme ([Sucesiones y series, cap. 7](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)), y un límite uniforme de polinomios continuos es continuo.
 
 ∎
 
@@ -2041,7 +2041,7 @@ Lo que ahora importa es que la suma de una serie de potencias es *derivable en $
 
 **Lema 4.6** (la derivada y la primitiva no cambian el radio). Las series $\sum c_n(z-a)^n$, $\ \sum n\,c_n(z-a)^{n-1}$ y $\ \sum\frac{c_n}{n+1}(z-a)^{n+1}$ tienen el mismo radio de convergencia (la última es una **primitiva**, *antiderivative*, de la serie).
 
-**Demostración · [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada).** Para $z\ne a$, $\sum n c_n(z-a)^{n-1}$ converge si y solo si $\sum nc_n(z-a)^n$ converge (se multiplica por la constante $(z-a)$), y esta última tiene coeficientes $nc_n$. Como $n^{1/n}\to1$, $\limsup\lvert nc_n\rvert^{1/n}=\limsup n^{1/n}\lvert c_n\rvert^{1/n}=\limsup\lvert c_n\rvert^{1/n}$: un factor que tiende a $1$ no cambia el límite superior, finito o infinito. El mismo argumento vale con $1/(n+1)$, pues $(n+1)^{-1/n}\to1$. $\blacksquare$
+**Demostración · [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada).** Para $z\ne a$, $\sum n c_n(z-a)^{n-1}$ converge si y solo si $\sum nc_n(z-a)^n$ converge (se multiplica por la constante $(z-a)$), y esta última tiene coeficientes $nc_n$. Como $n^{1/n}\to1$, $\limsup\lvert nc_n\rvert^{1/n}=\limsup n^{1/n}\lvert c_n\rvert^{1/n}=\limsup\lvert c_n\rvert^{1/n}$: un factor que tiende a $1$ no cambia el límite superior, finito o infinito. El mismo argumento vale con $1/(n+1)$, pues $(n+1)^{-1/n}\to1$.
 
 ∎
 
@@ -2055,7 +2055,7 @@ $$
 \frac{f(z)-f(z_0)}{z-z_0}-\sum_{n\ge1}n\,c_nz_0^{n-1}=\sum_{n\ge1}c_n\big(q_n(z)-nz_0^{n-1}\big),\tag{4.2}
 $$
 
-y cada sumando está acotado por $2n\lvert c_n\rvert r^{n-1}$. Por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), $\sum n\lvert c_n\rvert r^{n-1}$ converge ($r<R$): dado $\varepsilon>0$ hay $N$ con $\sum_{n>N}2n\lvert c_n\rvert r^{n-1}<\varepsilon/2$. La parte $n\le N$ de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es una suma finita de funciones continuas de $z$ que se anula en $z=z_0$ (porque $q_n(z_0)=nz_0^{n-1}$): hay $\delta>0$ con valor absoluto menor que $\varepsilon/2$ si $\lvert z-z_0\rvert<\delta$. Así el lado izquierdo de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es menor que $\varepsilon$, y $f'(z_0)=\sum nc_nz_0^{n-1}$. $\blacksquare$
+y cada sumando está acotado por $2n\lvert c_n\rvert r^{n-1}$. Por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), $\sum n\lvert c_n\rvert r^{n-1}$ converge ($r<R$): dado $\varepsilon>0$ hay $N$ con $\sum_{n>N}2n\lvert c_n\rvert r^{n-1}<\varepsilon/2$. La parte $n\le N$ de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es una suma finita de funciones continuas de $z$ que se anula en $z=z_0$ (porque $q_n(z_0)=nz_0^{n-1}$): hay $\delta>0$ con valor absoluto menor que $\varepsilon/2$ si $\lvert z-z_0\rvert<\delta$. Así el lado izquierdo de [(4.2)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-cociente) es menor que $\varepsilon$, y $f'(z_0)=\sum nc_nz_0^{n-1}$.
 
 ∎
 
@@ -2079,7 +2079,7 @@ $$
 
 En particular, dos series con el mismo centro que dan la misma función en un entorno de $a$ tienen los mismos coeficientes.
 
-**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor).** Por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa), $f'$ es la serie $\sum nc_n(z-a)^{n-1}$, que tiene radio $R$ y a la que se aplica de nuevo el teorema; por inducción, $f^{(k)}(z)=\sum_{n\ge k}n(n-1)\cdots(n-k+1)\,c_n(z-a)^{n-k}$. En $z=a$ solo sobrevive $n=k$: $f^{(k)}(a)=k!\,c_k$. Si dos series coinciden cerca de $a$, tienen las mismas derivadas en $a$ y por [(4.3)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-coef) los mismos coeficientes. $\blacksquare$
+**Demostración · [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor).** Por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa), $f'$ es la serie $\sum nc_n(z-a)^{n-1}$, que tiene radio $R$ y a la que se aplica de nuevo el teorema; por inducción, $f^{(k)}(z)=\sum_{n\ge k}n(n-1)\cdots(n-k+1)\,c_n(z-a)^{n-k}$. En $z=a$ solo sobrevive $n=k$: $f^{(k)}(a)=k!\,c_k$. Si dos series coinciden cerca de $a$, tienen las mismas derivadas en $a$ y por [(4.3)](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#eq:vc04-coef) los mismos coeficientes.
 
 ∎
 
@@ -2087,7 +2087,7 @@ Por eso a $\sum\frac{f^{(n)}(a)}{n!}(z-a)^n$ se la llama **serie de Taylor** (*T
 
 **Proposición 4.10** (la primitiva de una serie). Si $f=\sum c_n(z-a)^n$ en $D(a,R)$, la serie $F(z)=\sum\frac{c_n}{n+1}(z-a)^{n+1}$ tiene radio $R$ y $F'=f$ en $D(a,R)$.
 
-**Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-primitiva).** El radio es $R$ por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), y $F'=\sum c_n(z-a)^n=f$ por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa). $\blacksquare$
+**Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-primitiva).** El radio es $R$ por el [Lema 4.6](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-derivada), y $F'=\sum c_n(z-a)^n=f$ por el [Teorema 4.7](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-holomorfa).
 
 ∎
 
@@ -2123,13 +2123,13 @@ En la recta real, una función derivable puede anularse en infinitos puntos que 
 
 **Lema 4.12** (ceros aislados). Sea $f=\sum c_n(z-a)^n$ con radio $R>0$ y no todos los $c_n$ nulos, y sea $m$ el menor índice con $c_m\ne0$. Entonces $f(z)=(z-a)^mg(z)$ con $g$ una serie de radio $R$ y $g(a)=c_m\ne0$, y existe $\rho>0$ tal que $f(z)\ne0$ para $0<\lvert z-a\rvert<\rho$: el cero $a$ es **aislado** (*isolated zero*).
 
-**Demostración · [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros).** $g(z)=\sum_{n\ge m}c_n(z-a)^{n-m}$ tiene el mismo radio (se divide por una potencia de $z-a$) y es continua por el [Teorema 4.3](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-hadamard). Como $g(a)=c_m\ne0$, $g\ne0$ en un disco $D(a,\rho)$, y en él $f(z)=(z-a)^mg(z)\ne0$ si $z\ne a$. $\blacksquare$
+**Demostración · [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros).** $g(z)=\sum_{n\ge m}c_n(z-a)^{n-m}$ tiene el mismo radio (se divide por una potencia de $z-a$) y es continua por el [Teorema 4.3](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-hadamard). Como $g(a)=c_m\ne0$, $g\ne0$ en un disco $D(a,\rho)$, y en él $f(z)=(z-a)^mg(z)\ne0$ si $z\ne a$.
 
 ∎
 
 **Teorema 4.13** (identidad para series). Si $f=\sum c_n(z-a)^n$ tiene radio $R>0$ y existe una sucesión $z_k\to a$, con $z_k\ne a$ y $f(z_k)=0$ para todo $k$, entonces todos los $c_n$ son $0$ y $f\equiv0$ en $D(a,R)$.
 
-**Demostración · [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local).** Si algún $c_n\ne0$, el [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros) da un disco perforado alrededor de $a$ sin ceros, y los $z_k$ terminarían dentro de él. Contradicción: todos los $c_n$ son nulos. $\blacksquare$
+**Demostración · [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local).** Si algún $c_n\ne0$, el [Lema 4.12](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-ceros) da un disco perforado alrededor de $a$ sin ceros, y los $z_k$ terminarían dentro de él. Contradicción: todos los $c_n$ son nulos.
 
 ∎
 
@@ -2139,7 +2139,7 @@ El teorema local es sobre un disco pequeño. Para llevarlo a todo el disco de co
 
 **Proposición 4.14** (recentrar una serie). Sea $f=\sum c_n(z-a)^n$ con radio $R$ y $b\in D(a,R)$. Entonces $f(z)=\sum_{k\ge0}d_k(z-b)^k$ para $\lvert z-b\rvert<R-\lvert b-a\rvert$, con $d_k=\sum_{n\ge k}\binom nk c_n(b-a)^{n-k}$.
 
-**Demostración · [Proposición 4.14](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-recentrado).** Escribe $(z-a)^n=\big((z-b)+(b-a)\big)^n=\sum_{k\le n}\binom nk(z-b)^k(b-a)^{n-k}$. La serie doble $\sum_n\sum_{k\le n}\lvert c_n\rvert\binom nk\lvert z-b\rvert^k\lvert b-a\rvert^{n-k}=\sum_n\lvert c_n\rvert(\lvert z-b\rvert+\lvert b-a\rvert)^n$ converge porque $\lvert z-b\rvert+\lvert b-a\rvert<R$. Una serie doble absolutamente convergente se suma en cualquier orden: agrupar por potencias de $z-b$ da los $d_k$ y su suma es $f(z)$. $\blacksquare$
+**Demostración · [Proposición 4.14](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-recentrado).** Escribe $(z-a)^n=\big((z-b)+(b-a)\big)^n=\sum_{k\le n}\binom nk(z-b)^k(b-a)^{n-k}$. La serie doble $\sum_n\sum_{k\le n}\lvert c_n\rvert\binom nk\lvert z-b\rvert^k\lvert b-a\rvert^{n-k}=\sum_n\lvert c_n\rvert(\lvert z-b\rvert+\lvert b-a\rvert)^n$ converge porque $\lvert z-b\rvert+\lvert b-a\rvert<R$. Una serie doble absolutamente convergente se suma en cualquier orden: agrupar por potencias de $z-b$ da los $d_k$ y su suma es $f(z)$.
 
 ∎
 
@@ -2155,7 +2155,7 @@ La idea: el conjunto de puntos donde $f$ es «nula hasta el infinito» es abiert
 
 *$A\ne\emptyset$:* por continuidad $f(w^*)=0$; recentrada en $w^*$, $f$ es una serie con ceros $w_k\to w^*$, $w_k\ne w^*$ (se descartan los $w_k$ iguales a $w^*$), y por el [Teorema 4.13](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-identidad-local) todos sus coeficientes son $0$, es decir $w^*\in A$.
 
-Como $D$ es convexo y por tanto conexo, un subconjunto abierto, cerrado y no vacío es todo $D$. Así $f^{(k)}(b)=0$ en todo punto, y $f\equiv0$. $\blacksquare$
+Como $D$ es convexo y por tanto conexo, un subconjunto abierto, cerrado y no vacío es todo $D$. Así $f^{(k)}(b)=0$ en todo punto, y $f\equiv0$.
 
 ∎
 
@@ -2171,13 +2171,13 @@ Las series se suman término a término. Multiplicarlas es otro asunto, y todo d
 
 **Teorema 4.18** (producto de Cauchy). Si $f=\sum a_nz^n$ y $g=\sum b_nz^n$ tienen radios $R_f$ y $R_g$, entonces $fg=\sum c_nz^n$ con $c_n=\sum_{k=0}^na_kb_{n-k}$ para $\lvert z\rvert<\min(R_f,R_g)$, y ese $\min$ es una cota inferior del radio de $fg$.
 
-**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto).** Sea $\lvert z\rvert<\min(R_f,R_g)$. Ambas series convergen absolutamente, así que $\sum_n\sum_{k\le n}\lvert a_k\rvert\lvert b_{n-k}\rvert\lvert z\rvert^n=\big(\sum\lvert a_k\rvert\lvert z\rvert^k\big)\big(\sum\lvert b_j\rvert\lvert z\rvert^j\big)<\infty$. La serie doble $\sum_{k,j}a_kb_jz^{k+j}$ converge absolutamente y se puede sumar por filas o agrupar según $n=k+j$: lo primero da $f(z)g(z)$ y lo segundo $\sum c_nz^n$. $\blacksquare$
+**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto).** Sea $\lvert z\rvert<\min(R_f,R_g)$. Ambas series convergen absolutamente, así que $\sum_n\sum_{k\le n}\lvert a_k\rvert\lvert b_{n-k}\rvert\lvert z\rvert^n=\big(\sum\lvert a_k\rvert\lvert z\rvert^k\big)\big(\sum\lvert b_j\rvert\lvert z\rvert^j\big)<\infty$. La serie doble $\sum_{k,j}a_kb_jz^{k+j}$ converge absolutamente y se puede sumar por filas o agrupar según $n=k+j$: lo primero da $f(z)g(z)$ y lo segundo $\sum c_nz^n$.
 
 ∎
 
 **Proposición 4.19** (la exponencial convierte sumas en productos). Con $e^z=\sum_{n\ge0}z^n/n!$, para todos $z,w\in\mathbb C$ vale $e^{z+w}=e^ze^w$.
 
-**Demostración · [Proposición 4.19](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-exp-suma).** Las series de $e^z$ y $e^w$ tienen radio $\infty$ (por Cauchy-Hadamard, $(n!)^{-1/n}\to0$), así que convergen absolutamente y el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto) da $e^ze^w=\sum_n\sum_{k\le n}\dfrac{z^k}{k!}\dfrac{w^{n-k}}{(n-k)!}=\sum_n\dfrac1{n!}\sum_{k\le n}\binom nkz^kw^{n-k}=\sum_n\dfrac{(z+w)^n}{n!}=e^{z+w}$, por el binomio de Newton. $\blacksquare$
+**Demostración · [Proposición 4.19](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-exp-suma).** Las series de $e^z$ y $e^w$ tienen radio $\infty$ (por Cauchy-Hadamard, $(n!)^{-1/n}\to0$), así que convergen absolutamente y el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto) da $e^ze^w=\sum_n\sum_{k\le n}\dfrac{z^k}{k!}\dfrac{w^{n-k}}{(n-k)!}=\sum_n\dfrac1{n!}\sum_{k\le n}\binom nkz^kw^{n-k}=\sum_n\dfrac{(z+w)^n}{n!}=e^{z+w}$, por el binomio de Newton.
 
 ∎
 
@@ -2187,13 +2187,13 @@ Invertir una serie también es posible, con tal de que no se anule en el centro.
 
 **Teorema 4.20** (el inverso de una serie). Si $f=\sum c_nz^n$ tiene radio positivo y $c_0\ne0$, entonces $1/f=\sum b_nz^n$ en un disco $D(0,r_0)$, con $b_0=1/c_0$ y $b_n=-\dfrac1{c_0}\sum_{k=1}^nc_kb_{n-k}$.
 
-**Demostración · [Teorema 4.20](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-inversa).** Dividiendo por $c_0$ se puede suponer $c_0=1$. Define los $b_n$ con la recurrencia, que dice justamente que los coeficientes de $f\cdot\sum b_nz^n$ son $1,0,0,\dots$. Falta ver que $\sum b_nz^n$ converge. Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$, continua y creciente en $[0,R)$, con $h(0)=0$: elige $r_0$ con $h(r_0)<1$. Sea $\beta_0=1$, $\beta_n=\sum_{k=1}^n\lvert c_k\rvert\beta_{n-k}$; por inducción $\lvert b_n\rvert\le\beta_n$. Para $r\le r_0$ y $S_N=\sum_{n\le N}\beta_nr^n$ se tiene $S_N=1+\sum_{n=1}^N\sum_{k=1}^n\lvert c_k\rvert r^k\beta_{n-k}r^{n-k}\le1+h(r)S_N$, es decir $S_N\le1/(1-h(r))$: las sumas parciales están acotadas, $\sum\beta_nr_0^n$ converge, y por comparación $\sum b_nz^n$ converge en $D(0,r_0)$. Por el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto), $f\cdot\sum b_nz^n=1$ allí. $\blacksquare$
+**Demostración · [Teorema 4.20](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-inversa).** Dividiendo por $c_0$ se puede suponer $c_0=1$. Define los $b_n$ con la recurrencia, que dice justamente que los coeficientes de $f\cdot\sum b_nz^n$ son $1,0,0,\dots$. Falta ver que $\sum b_nz^n$ converge. Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$, continua y creciente en $[0,R)$, con $h(0)=0$: elige $r_0$ con $h(r_0)<1$. Sea $\beta_0=1$, $\beta_n=\sum_{k=1}^n\lvert c_k\rvert\beta_{n-k}$; por inducción $\lvert b_n\rvert\le\beta_n$. Para $r\le r_0$ y $S_N=\sum_{n\le N}\beta_nr^n$ se tiene $S_N=1+\sum_{n=1}^N\sum_{k=1}^n\lvert c_k\rvert r^k\beta_{n-k}r^{n-k}\le1+h(r)S_N$, es decir $S_N\le1/(1-h(r))$: las sumas parciales están acotadas, $\sum\beta_nr_0^n$ converge, y por comparación $\sum b_nz^n$ converge en $D(0,r_0)$. Por el [Teorema 4.18](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-producto), $f\cdot\sum b_nz^n=1$ allí.
 
 ∎
 
 **Teorema 4.21** (composición de series). Sean $g(w)=\sum b_kw^k$ de radio $\rho>0$ y $f(z)=\sum_{n\ge1}c_nz^n$ de radio positivo, con $f(0)=0$. Entonces $g(f(z))$ es una serie de potencias en $z$ en un disco pequeño: se obtiene desarrollando cada $f(z)^k$ y juntando las potencias iguales de $z$.
 
-**Demostración · [Teorema 4.21](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-composicion).** Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$: continua con $h(0)=0$, existe $r$ con $h(r)<\rho$. Para $\lvert z\rvert\le r$, cada $f(z)^k$ es, por el producto, una serie cuyos coeficientes están acotados en módulo por los de $\big(\sum\lvert c_n\rvert z^n\big)^k$, y $\sum_k\lvert b_k\rvert h(r)^k<\infty$. La serie doble en $(k,n)$ converge absolutamente y se puede reagrupar por potencias de $z$. $\blacksquare$
+**Demostración · [Teorema 4.21](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-composicion).** Sea $h(r)=\sum_{n\ge1}\lvert c_n\rvert r^n$: continua con $h(0)=0$, existe $r$ con $h(r)<\rho$. Para $\lvert z\rvert\le r$, cada $f(z)^k$ es, por el producto, una serie cuyos coeficientes están acotados en módulo por los de $\big(\sum\lvert c_n\rvert z^n\big)^k$, y $\sum_k\lvert b_k\rvert h(r)^k<\infty$. La serie doble en $(k,n)$ converge absolutamente y se puede reagrupar por potencias de $z$.
 
 ∎
 
@@ -2222,7 +2222,7 @@ La función $\dfrac1{1+x^2}$ es lisa y positiva en toda la recta real. Su serie 
 
 **Proposición 4.23** (un cero del denominador limita el radio). Sea $f=\sum c_n(z-a)^n$ con radio $R$ y sea $q$ una función continua en $D(a,R)$ con $q(z)f(z)=1$ para todo $z\in D(a,R)$. Entonces $q$ no se anula en $D(a,R)$: si $p$ es un cero de $q$, $R\le\lvert p-a\rvert$.
 
-**Demostración · [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador).** Si $q(p)=0$ con $p\in D(a,R)$, entonces $q(p)f(p)=0\ne1$. $\blacksquare$
+**Demostración · [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador).** Si $q(p)=0$ con $p\in D(a,R)$, entonces $q(p)f(p)=0\ne1$.
 
 ∎
 
@@ -2230,7 +2230,7 @@ La condición $q\,f=1$ en todo el disco se cumple si $q$ es un polinomio y $f$ e
 
 **Proposición 4.24** (el radio de 1/(1+z²) en cada centro). La serie de Taylor de $\dfrac1{1+z^2}$ en un centro $a\in\mathbb C\setminus\{\pm i\}$ tiene radio $\min(\lvert a-i\rvert,\lvert a+i\rvert)$. En particular, en $a=x_0$ real el radio es $\sqrt{1+x_0^2}$.
 
-**Demostración · [Proposición 4.24](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-1).** Por fracciones simples ([cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html)), $\dfrac1{1+z^2}=\dfrac1{2i}\Big(\dfrac1{z-i}-\dfrac1{z+i}\Big)$. Para $p=\pm i$, $\dfrac1{z-p}=-\dfrac1{p-a}\cdot\dfrac1{1-\frac{z-a}{p-a}}=-\sum_n\dfrac{(z-a)^n}{(p-a)^{n+1}}$, una geométrica de radio $\lvert p-a\rvert$ (por la unicidad de coeficientes del [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor), la suma de estas series es la serie de Taylor de $1/(1+z^2)$ en $a$). Si $\lvert a-i\rvert\ne\lvert a+i\rvert$, la suma de las dos series tiene el menor de los dos radios (una converge y la otra diverge fuera del menor). Si son iguales, el radio es al menos ese valor común, y por la [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador) con $q=1+z^2$, que se anula en $\pm i$, no puede ser mayor. Con $a=x_0$ real, $\lvert x_0\mp i\rvert=\sqrt{1+x_0^2}$. $\blacksquare$
+**Demostración · [Proposición 4.24](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-radio-1).** Por fracciones simples ([cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html)), $\dfrac1{1+z^2}=\dfrac1{2i}\Big(\dfrac1{z-i}-\dfrac1{z+i}\Big)$. Para $p=\pm i$, $\dfrac1{z-p}=-\dfrac1{p-a}\cdot\dfrac1{1-\frac{z-a}{p-a}}=-\sum_n\dfrac{(z-a)^n}{(p-a)^{n+1}}$, una geométrica de radio $\lvert p-a\rvert$ (por la unicidad de coeficientes del [Corolario 4.9](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-taylor), la suma de estas series es la serie de Taylor de $1/(1+z^2)$ en $a$). Si $\lvert a-i\rvert\ne\lvert a+i\rvert$, la suma de las dos series tiene el menor de los dos radios (una converge y la otra diverge fuera del menor). Si son iguales, el radio es al menos ese valor común, y por la [Proposición 4.23](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html#vc04-denominador) con $q=1+z^2$, que se anula en $\pm i$, no puede ser mayor. Con $a=x_0$ real, $\lvert x_0\mp i\rvert=\sqrt{1+x_0^2}$.
 
 ∎
 
@@ -2486,7 +2486,7 @@ El resultado que decide todo lo demás es que la exponencial convierte sumas en 
 
 La igualdad $e^{z+w}=e^ze^w$ ya está probada en el [cap. 4](https://aaramirez.github.io/mate-variable-compleja/04-series-de-potencias-complejas.html) (producto de dos series absolutamente convergentes y binomio de Newton); no se repite aquí. Lo que se necesita son sus consecuencias.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).** Con $w=-z$ queda $e^ze^{-z}=e^0=1$, así que $e^z\ne0$ y $e^{-z}=1/e^z$. Como los coeficientes de la serie son reales, la conjugada de cada suma parcial es la suma parcial en $\bar z$, y por continuidad $\overline{e^z}=e^{\bar z}$. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).** Con $w=-z$ queda $e^ze^{-z}=e^0=1$, así que $e^z\ne0$ y $e^{-z}=1/e^z$. Como los coeficientes de la serie son reales, la conjugada de cada suma parcial es la suma parcial en $\bar z$, y por continuidad $\overline{e^z}=e^{\bar z}$.
 
 ∎
 
@@ -2504,7 +2504,7 @@ $$
 e^{iy}=\sum_{m\ge0}\frac{(-1)^my^{2m}}{(2m)!}+i\sum_{m\ge0}\frac{(-1)^my^{2m+1}}{(2m+1)!}=\cos y+i\operatorname{sen}y,
 $$
 
-porque esas son las series de Taylor de $\cos$ y $\operatorname{sen}$ reales ([Sucesiones y series, cap. 10](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)). Como $\cos^2y+\operatorname{sen}^2y=1$, $\lvert e^{iy}\rvert=1$, y la última fórmula sale de [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma). $\blacksquare$
+porque esas son las series de Taylor de $\cos$ y $\operatorname{sen}$ reales ([Sucesiones y series, cap. 10](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)). Como $\cos^2y+\operatorname{sen}^2y=1$, $\lvert e^{iy}\rvert=1$, y la última fórmula sale de [Proposición 5.2](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-suma).
 
 ∎
 
@@ -2530,7 +2530,7 @@ En la escuela, un ángulo es una abertura medida con un transportador. Para que 
 
 **Proposición 5.5** (π y la forma polar). (a) $\cos$ tiene un menor cero positivo; se llama $\pi/2$. Entonces $e^{i\pi/2}=i$, $e^{i\pi}=-1$ y $e^{2\pi i}=1$. (b) La aplicación $t\mapsto e^{it}$ de $\mathbb R$ en la circunferencia unidad $\{\lvert w\rvert=1\}$ es sobreyectiva y $e^{it}=1$ si y solo si $t\in2\pi\mathbb Z$. (c) Todo $z\ne0$ se escribe $z=\lvert z\rvert e^{i\theta}$, y $\theta$ queda determinado salvo múltiplos enteros de $2\pi$.
 
-**Demostración · [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo).** (a) Los términos $2^{2n}/(2n)!$ de la serie de $\cos2$ son $1,\,2,\,\tfrac23,\,\tfrac4{45},\dots$ y, a partir del segundo, decrecen, así que la serie alternada cumple $\cos2\le1-2+\tfrac23=-\tfrac13<0$. Como $\cos0=1$ y $\cos$ es continua, hay un menor cero $p\in(0,2)$; se define $\pi=2p$. En $[0,p)$, $\cos>0$, luego $\operatorname{sen}'=\cos>0$ y $\operatorname{sen}>0$ en $(0,p]$; de $\operatorname{sen}^2=1-\cos^2$ sale $\operatorname{sen}p=1$, es decir, $e^{ip}=i$. Elevando, $e^{i\pi}=i^2=-1$ y $e^{2\pi i}=1$. (b) Sea $\lvert w\rvert=1$, $w=a+bi$. Multiplicando por una potencia de $i=e^{ip}$ (un giro de un cuarto de vuelta, que es $e^{ikp}$) se llega a $a,b\ge0$. En $[0,p]$, $\cos'=-\operatorname{sen}<0$ salvo en $0$, así que $\cos$ baja de forma estricta de $1$ a $0$ y toma el valor $a$ en un $t$; entonces $\operatorname{sen}t\ge0$ y $\operatorname{sen}^2t=1-a^2=b^2$ dan $\operatorname{sen}t=b$. Para la segunda afirmación, $e^{i(t+2\pi)}=e^{it}$ por la ley de exponentes y se puede suponer $t\in[0,2\pi)$; escribe $t=kp+u$ con $k\in\{0,1,2,3\}$ y $u\in[0,p)$. Si $e^{it}=1$, entonces $e^{iu}=i^{-k}$; pero $\operatorname{Re}e^{iu}=\cos u>0$ y $\operatorname{Im}e^{iu}\ge0$ obligan a $i^{-k}=1$, es decir $k=0$, y $\cos u=1$ obliga a $u=0$ por la monotonía de $\cos$. (c) Es (b) aplicado a $z/\lvert z\rvert$. Dos ángulos $\theta,\theta'$ de $z$ cumplen $e^{i(\theta-\theta')}=1$, luego difieren en $2\pi\mathbb Z$. $\blacksquare$
+**Demostración · [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo).** (a) Los términos $2^{2n}/(2n)!$ de la serie de $\cos2$ son $1,\,2,\,\tfrac23,\,\tfrac4{45},\dots$ y, a partir del segundo, decrecen, así que la serie alternada cumple $\cos2\le1-2+\tfrac23=-\tfrac13<0$. Como $\cos0=1$ y $\cos$ es continua, hay un menor cero $p\in(0,2)$; se define $\pi=2p$. En $[0,p)$, $\cos>0$, luego $\operatorname{sen}'=\cos>0$ y $\operatorname{sen}>0$ en $(0,p]$; de $\operatorname{sen}^2=1-\cos^2$ sale $\operatorname{sen}p=1$, es decir, $e^{ip}=i$. Elevando, $e^{i\pi}=i^2=-1$ y $e^{2\pi i}=1$. (b) Sea $\lvert w\rvert=1$, $w=a+bi$. Multiplicando por una potencia de $i=e^{ip}$ (un giro de un cuarto de vuelta, que es $e^{ikp}$) se llega a $a,b\ge0$. En $[0,p]$, $\cos'=-\operatorname{sen}<0$ salvo en $0$, así que $\cos$ baja de forma estricta de $1$ a $0$ y toma el valor $a$ en un $t$; entonces $\operatorname{sen}t\ge0$ y $\operatorname{sen}^2t=1-a^2=b^2$ dan $\operatorname{sen}t=b$. Para la segunda afirmación, $e^{i(t+2\pi)}=e^{it}$ por la ley de exponentes y se puede suponer $t\in[0,2\pi)$; escribe $t=kp+u$ con $k\in\{0,1,2,3\}$ y $u\in[0,p)$. Si $e^{it}=1$, entonces $e^{iu}=i^{-k}$; pero $\operatorname{Re}e^{iu}=\cos u>0$ y $\operatorname{Im}e^{iu}\ge0$ obligan a $i^{-k}=1$, es decir $k=0$, y $\cos u=1$ obliga a $u=0$ por la monotonía de $\cos$. (c) Es (b) aplicado a $z/\lvert z\rvert$. Dos ángulos $\theta,\theta'$ de $z$ cumplen $e^{i(\theta-\theta')}=1$, luego difieren en $2\pi\mathbb Z$.
 
 ∎
 
@@ -2582,7 +2582,7 @@ $$
 
 Por tanto $\operatorname{senh}\lvert y\rvert\le\lvert\operatorname{sen}z\rvert\le\cosh y$, $\operatorname{sen}z=0$ si y solo si $z\in\pi\mathbb Z$, y $\operatorname{sen}$ no está acotada en $\mathbb C$.
 
-**Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-modulo-sen).** La fórmula de la suma con $\cos(iy)=\cosh y$ y $\operatorname{sen}(iy)=i\operatorname{senh}y$ da la parte real e imaginaria. Entonces $\lvert\operatorname{sen}z\rvert^2=\operatorname{sen}^2x\cosh^2y+\cos^2x\operatorname{senh}^2y$ y, con $\cosh^2y=1+\operatorname{senh}^2y$, queda $\operatorname{sen}^2x+(\operatorname{sen}^2x+\cos^2x)\operatorname{senh}^2y$. Las cotas salen de $0\le\operatorname{sen}^2x\le1$ y $1+\operatorname{senh}^2y=\cosh^2y$. Si $\operatorname{sen}z=0$, la suma de dos cuadrados reales es cero y $\operatorname{sen}x=0$, $\operatorname{senh}y=0$, o sea $y=0$ y $x\in\pi\mathbb Z$. Para $z=iy$, $\lvert\operatorname{sen}(iy)\rvert=\operatorname{senh}y\to\infty$. $\blacksquare$
+**Demostración · [Proposición 5.9](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-modulo-sen).** La fórmula de la suma con $\cos(iy)=\cosh y$ y $\operatorname{sen}(iy)=i\operatorname{senh}y$ da la parte real e imaginaria. Entonces $\lvert\operatorname{sen}z\rvert^2=\operatorname{sen}^2x\cosh^2y+\cos^2x\operatorname{senh}^2y$ y, con $\cosh^2y=1+\operatorname{senh}^2y$, queda $\operatorname{sen}^2x+(\operatorname{sen}^2x+\cos^2x)\operatorname{senh}^2y$. Las cotas salen de $0\le\operatorname{sen}^2x\le1$ y $1+\operatorname{senh}^2y=\cosh^2y$. Si $\operatorname{sen}z=0$, la suma de dos cuadrados reales es cero y $\operatorname{sen}x=0$, $\operatorname{senh}y=0$, o sea $y=0$ y $x\in\pi\mathbb Z$. Para $z=iy$, $\lvert\operatorname{sen}(iy)\rvert=\operatorname{senh}y\to\infty$.
 
 ∎
 
@@ -2598,7 +2598,7 @@ La exponencial real es inyectiva y su inversa es el logaritmo natural. La comple
 
 **Proposición 5.11** (los valores del logaritmo). Para $z\ne0$, $\log z=\{\ln\lvert z\rvert+i\theta:\theta\in\arg z\}=\operatorname{Log}z+2\pi i\mathbb Z$. En particular $e^z$ toma todos los valores no nulos, y $e^z=e^{z'}$ si y solo si $z-z'\in2\pi i\mathbb Z$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores).** Sea $w=u+iv$. Por [Teorema 5.3](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-euler), $e^w=e^ue^{iv}$ tiene módulo $e^u$ y argumento $v$. Así, $e^w=z$ equivale a $e^u=\lvert z\rvert$, es decir $u=\ln\lvert z\rvert$, y a $e^{iv}=z/\lvert z\rvert$, es decir $v\in\arg z$ por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo). Como $\arg z=\operatorname{Arg}z+2\pi\mathbb Z$, queda la segunda descripción. La última afirmación aplica esto a $z=e^{z'}$. $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores).** Sea $w=u+iv$. Por [Teorema 5.3](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-euler), $e^w=e^ue^{iv}$ tiene módulo $e^u$ y argumento $v$. Así, $e^w=z$ equivale a $e^u=\lvert z\rvert$, es decir $u=\ln\lvert z\rvert$, y a $e^{iv}=z/\lvert z\rvert$, es decir $v\in\arg z$ por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo). Como $\arg z=\operatorname{Arg}z+2\pi\mathbb Z$, queda la segunda descripción. La última afirmación aplica esto a $z=e^{z'}$.
 
 ∎
 
@@ -2626,7 +2626,7 @@ $$
 \frac{\operatorname{Log}(z+h)-\operatorname{Log}z}{h}=\frac{w'-w}{e^{w'}-e^{w}}\longrightarrow\frac1{(e^z)'\big|_{z=w}}=\frac1{e^w}=\frac1z,
 $$
 
-porque $e^z$ es derivable con derivada $e^z\ne0$. En $x<0$, $\operatorname{Arg}(x+iy)\to\pi$ si $y\to0^+$ y $\to-\pi$ si $y\to0^-$. $\blacksquare$
+porque $e^z$ es derivable con derivada $e^z\ne0$. En $x<0$, $\operatorname{Arg}(x+iy)\to\pi$ si $y\to0^+$ y $\to-\pi$ si $y\to0^-$.
 
 ∎
 
@@ -2636,7 +2636,7 @@ El corte no es un defecto de la definición: ninguna otra elección lo evita.
 
 La idea: si hubiera una, al dar una vuelta a la circunferencia volverías al mismo punto con un logaritmo que subió $2\pi i$, pero $L$ es una función, así que daría dos valores en un punto.
 
-**Demostración · [Teorema 5.14](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-sin-rama).** Si $L$ existiera, sea $g(t)=L(e^{it})-it$ para $t\in[0,2\pi]$. Es continua y $e^{g(t)}=e^{L(e^{it})}e^{-it}=1$, así que $g(t)\in2\pi i\mathbb Z$ por [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores). Una función continua de un intervalo con valores en un conjunto discreto es constante: $g(2\pi)=g(0)$. Pero $g(2\pi)=L(1)-2\pi i$ y $g(0)=L(1)$. Contradicción. $\blacksquare$
+**Demostración · [Teorema 5.14](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-sin-rama).** Si $L$ existiera, sea $g(t)=L(e^{it})-it$ para $t\in[0,2\pi]$. Es continua y $e^{g(t)}=e^{L(e^{it})}e^{-it}=1$, así que $g(t)\in2\pi i\mathbb Z$ por [Proposición 5.11](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-log-valores). Una función continua de un intervalo con valores en un conjunto discreto es constante: $g(2\pi)=g(0)$. Pero $g(2\pi)=L(1)-2\pi i$ y $g(0)=L(1)$. Contradicción.
 
 ∎
 
@@ -2664,7 +2664,7 @@ Ahora se puede contar con exactitud.
 
 **Teorema 5.16** (cuántos valores tiene zᵃ). Sea $z\ne0$. (a) Si $a\in\mathbb Z$, $z^a$ tiene un solo valor, $z\cdots z$ ($a$ veces) o su inverso. (b) Si $a=p/q$ con $p,q$ enteros primos entre sí y $q\ge2$, tiene exactamente $q$ valores, $e^{a\operatorname{Log}z}e^{2\pi ikp/q}$, $k=0,\dots,q-1$. (c) Si $a\in\mathbb R\setminus\mathbb Q$ o si $a\notin\mathbb R$, tiene infinitos valores, todos distintos entre sí.
 
-**Demostración · [Teorema 5.16](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-n-valores).** Los valores son $e^{a\operatorname{Log}z}\,e^{2\pi iak}$, y el primer factor no depende de $k$ ni se anula. Así, $k$ y $k'$ dan el mismo valor si y solo si $e^{2\pi ia(k-k')}=1$. Si $a$ es real, por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo) esto pasa si y solo si $a(k-k')\in\mathbb Z$. Con $a\in\mathbb Z$ siempre; con $a=p/q$ irreducible, si y solo si $q$ divide a $k-k'$ (porque $q$ divide a $p(k-k')$ y es primo con $p$), lo que da exactamente $q$ clases; con $a$ irracional, $a(k-k')\in\mathbb Z$ exige $k=k'$. Si $a=\alpha+i\beta$ con $\beta\ne0$, $\lvert e^{2\pi iak}\rvert=e^{-2\pi\beta k}$, que es distinto para cada $k$. $\blacksquare$
+**Demostración · [Teorema 5.16](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-n-valores).** Los valores son $e^{a\operatorname{Log}z}\,e^{2\pi iak}$, y el primer factor no depende de $k$ ni se anula. Así, $k$ y $k'$ dan el mismo valor si y solo si $e^{2\pi ia(k-k')}=1$. Si $a$ es real, por [Proposición 5.5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html#vc05-angulo) esto pasa si y solo si $a(k-k')\in\mathbb Z$. Con $a\in\mathbb Z$ siempre; con $a=p/q$ irreducible, si y solo si $q$ divide a $k-k'$ (porque $q$ divide a $p(k-k')$ y es primo con $p$), lo que da exactamente $q$ clases; con $a$ irracional, $a(k-k')\in\mathbb Z$ exige $k=k'$. Si $a=\alpha+i\beta$ con $\beta\ne0$, $\lvert e^{2\pi iak}\rvert=e^{-2\pi\beta k}$, que es distinto para cada $k$.
 
 ∎
 
@@ -2971,7 +2971,7 @@ $$
 \int_{\tilde\gamma}f\,dz=\int_c^d f(\gamma(\varphi(s)))\,\gamma'(\varphi(s))\,\varphi'(s)\,ds=\int_a^b f(\gamma(t))\,\gamma'(t)\,dt .
 $$
 
-(iv) Aquí $\gamma^-(t)=\gamma(\psi(t))$ con $\psi(t)=a+b-t$ decreciente, $\psi'=-1$: el mismo cambio de variable da un signo menos al invertir los límites de integración. $\blacksquare$
+(iv) Aquí $\gamma^-(t)=\gamma(\psi(t))$ con $\psi(t)=a+b-t$ decreciente, $\psi'=-1$: el mismo cambio de variable da un signo menos al invertir los límites de integración.
 
 ∎
 
@@ -2981,7 +2981,7 @@ El teorema fundamental del cálculo sigue valiendo, con una condición.
 
 **Proposición 6.4** (teorema fundamental para integrales de contorno). Si $F$ es holomorfa en un abierto $\Omega$, $F'=f$ es continua en $\Omega$ y $\gamma$ es un camino en $\Omega$, entonces $\int_\gamma f\,dz=F(\gamma(b))-F(\gamma(a))$. En particular, si $\gamma$ es cerrado, $\oint_\gamma f\,dz=0$.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental).** En cada trozo $C^1$ de $\gamma$, la regla de la cadena da $\frac{d}{dt}F(\gamma(t))=F'(\gamma(t))\gamma'(t)=f(\gamma(t))\gamma'(t)$. Se aplica el teorema fundamental del cálculo a la parte real y a la parte imaginaria de $t\mapsto F(\gamma(t))$ en cada trozo, y se suman los trozos: los valores en los extremos intermedios se cancelan. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental).** En cada trozo $C^1$ de $\gamma$, la regla de la cadena da $\frac{d}{dt}F(\gamma(t))=F'(\gamma(t))\gamma'(t)=f(\gamma(t))\gamma'(t)$. Se aplica el teorema fundamental del cálculo a la parte real y a la parte imaginaria de $t\mapsto F(\gamma(t))$ en cada trozo, y se suman los trozos: los valores en los extremos intermedios se cancelan.
 
 ∎
 
@@ -2999,7 +2999,7 @@ Para medir *cuánto* puede valer una integral sin calcularla (la **estimación M
 
 **Lema 6.7** (el módulo de una integral). Si $g:[a,b]\to\mathbb C$ es continua a trozos, $\bigl|\int_a^b g\,dt\bigr|\le\int_a^b|g|\,dt$.
 
-**Demostración · [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo).** Sea $I=\int g\,dt$. Si $I=0$ no hay nada. Si no, $I=|I|e^{i\alpha}$ y $|I|=e^{-i\alpha}I=\int e^{-i\alpha}g\,dt$, que es real, así que es igual a su parte real $\int\operatorname{Re}(e^{-i\alpha}g)\,dt\le\int|g|\,dt$, porque $\operatorname{Re}w\le|w|$. $\blacksquare$
+**Demostración · [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo).** Sea $I=\int g\,dt$. Si $I=0$ no hay nada. Si no, $I=|I|e^{i\alpha}$ y $|I|=e^{-i\alpha}I=\int e^{-i\alpha}g\,dt$, que es real, así que es igual a su parte real $\int\operatorname{Re}(e^{-i\alpha}g)\,dt\le\int|g|\,dt$, porque $\operatorname{Re}w\le|w|$.
 
 ∎
 
@@ -3009,7 +3009,7 @@ $$
 \Bigl|\int_\gamma f\,dz\Bigr|\le\int_\gamma|f|\,|dz|\le M\,L(\gamma) .\tag{6.2}
 $$
 
-**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-ml).** Por el [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo), $\bigl|\int_a^bf(\gamma(t))\gamma'(t)\,dt\bigr|\le\int_a^b|f(\gamma(t))|\,|\gamma'(t)|\,dt$, que es $\int_\gamma|f|\,|dz|$, y como $|f(\gamma(t))|\le M$, esa integral es a lo más $M\int_a^b|\gamma'|=ML$. $\blacksquare$
+**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-ml).** Por el [Lema 6.7](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-modulo), $\bigl|\int_a^bf(\gamma(t))\gamma'(t)\,dt\bigr|\le\int_a^b|f(\gamma(t))|\,|\gamma'(t)|\,dt$, que es $\int_\gamma|f|\,|dz|$, y como $|f(\gamma(t))|\le M$, esa integral es a lo más $M\int_a^b|\gamma'|=ML$.
 
 ∎
 
@@ -3045,7 +3045,7 @@ $$
 
 para todo $r>0$.
 
-**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo).** Con $z=a+re^{i\theta}$, $0\le\theta\le2\pi$, se tiene $dz=ire^{i\theta}d\theta$ y $(z-a)^n\,dz=ir^{n+1}e^{i(n+1)\theta}d\theta$. Si $n=-1$ queda $i\,d\theta$ y la integral es $2\pi i$. Si $n\ne-1$, $\int_0^{2\pi}e^{i(n+1)\theta}d\theta=\bigl[e^{i(n+1)\theta}/(i(n+1))\bigr]_0^{2\pi}=0$. $\blacksquare$
+**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo).** Con $z=a+re^{i\theta}$, $0\le\theta\le2\pi$, se tiene $dz=ire^{i\theta}d\theta$ y $(z-a)^n\,dz=ir^{n+1}e^{i(n+1)\theta}d\theta$. Si $n=-1$ queda $i\,d\theta$ y la integral es $2\pi i$. Si $n\ne-1$, $\int_0^{2\pi}e^{i(n+1)\theta}d\theta=\bigl[e^{i(n+1)\theta}/(i(n+1))\bigr]_0^{2\pi}=0$.
 
 ∎
 
@@ -3055,7 +3055,7 @@ Con $n\ge0$ el resultado ya lo daba la [Proposición 6.4](https://aaramirez.gith
 
 **Corolario 6.12** (1/z no tiene primitiva). No existe una función holomorfa $F$ en un abierto que contenga una circunferencia centrada en $0$ con $F'(z)=1/z$. En particular, no la hay en $\mathbb C\setminus\{0\}$.
 
-**Demostración · [Corolario 6.12](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-sin-primitiva).** Con una primitiva, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) daría $\oint_{C_r}dz/z=0$, y la [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo) dice que vale $2\pi i$. $\blacksquare$
+**Demostración · [Corolario 6.12](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-sin-primitiva).** Con una primitiva, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) daría $\oint_{C_r}dz/z=0$, y la [Proposición 6.11](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-circulo) dice que vale $2\pi i$.
 
 ∎
 
@@ -3210,7 +3210,7 @@ $$
 \lvert I(R_n)\rvert\le\varepsilon\,d_n\cdot p_n=\varepsilon\,4^{-n}\,d\,p .
 $$
 
-*Paso 6: combinar.* Con [(6.5)](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#eq:vc06-goursat-cadena), $\lvert I(R_0)\rvert\le4^n\lvert I(R_n)\rvert\le\varepsilon\,d\,p$. Como $\varepsilon>0$ es arbitrario, $I(R_0)=0$. $\blacksquare$
+*Paso 6: combinar.* Con [(6.5)](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#eq:vc06-goursat-cadena), $\lvert I(R_0)\rvert\le4^n\lvert I(R_n)\rvert\le\varepsilon\,d\,p$. Como $\varepsilon>0$ es arbitrario, $I(R_0)=0$.
 
 ∎
 
@@ -3230,13 +3230,13 @@ El capítulo 7 necesita dos variantes. Una cambia el rectángulo por un triángu
 
 **Teorema 6.16** (Goursat para triángulos). Sea $f$ holomorfa en un abierto $\Omega$ y $T\subset\Omega$ un triángulo cerrado (con su interior). Entonces $\oint_{\partial T}f\,dz=0$.
 
-**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-triangulo).** Es la misma prueba con otra subdivisión. Los segmentos entre los puntos medios de los lados parten $T$ en cuatro triángulos semejantes a $T$ con razón $\tfrac12$; los lados interiores se recorren dos veces en sentidos opuestos, así que $I(T)=\sum_jI(T^{(j)})$ y alguno cumple $\lvert I\rvert\ge\lvert I(T)\rvert/4$. Repetido, da triángulos compactos anidados $T_n$ con $\lvert I(T_n)\rvert\ge4^{-n}\lvert I(T)\rvert$, diámetro $2^{-n}d$, perímetro $2^{-n}p$ y un punto común $z_0$. Los pasos 4 a 6 solo usan que $\lvert z-z_0\rvert\le d_n$ en $T_n$ y que su borde mide $p_n$: la parte lineal tiene primitiva y ML da $\lvert I(T_n)\rvert\le\varepsilon d_np_n$. Así $I(T)=0$. $\blacksquare$
+**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-triangulo).** Es la misma prueba con otra subdivisión. Los segmentos entre los puntos medios de los lados parten $T$ en cuatro triángulos semejantes a $T$ con razón $\tfrac12$; los lados interiores se recorren dos veces en sentidos opuestos, así que $I(T)=\sum_jI(T^{(j)})$ y alguno cumple $\lvert I\rvert\ge\lvert I(T)\rvert/4$. Repetido, da triángulos compactos anidados $T_n$ con $\lvert I(T_n)\rvert\ge4^{-n}\lvert I(T)\rvert$, diámetro $2^{-n}d$, perímetro $2^{-n}p$ y un punto común $z_0$. Los pasos 4 a 6 solo usan que $\lvert z-z_0\rvert\le d_n$ en $T_n$ y que su borde mide $p_n$: la parte lineal tiene primitiva y ML da $\lvert I(T_n)\rvert\le\varepsilon d_np_n$. Así $I(T)=0$.
 
 ∎
 
 **Teorema 6.17** (Goursat con un punto excepcional). Sea $f$ continua en un abierto $\Omega$ y holomorfa en $\Omega\setminus\{w\}$. Entonces $\oint_{\partial R}f\,dz=0$ para todo rectángulo cerrado $R\subset\Omega$ y $\oint_{\partial T}f\,dz=0$ para todo triángulo cerrado $T\subset\Omega$.
 
-**Demostración · [Teorema 6.17](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-excepcion).** Si $w$ no está en la figura, es Goursat. Si está, basta el caso en que es un vértice: rectas por $w$ paralelas a los ejes parten un rectángulo en a lo más cuatro con un vértice en $w$, y los segmentos de $w$ a los vértices parten un triángulo en a lo más tres; los lados comunes se cancelan. Sea $Q_\varepsilon$ el cuadrado de lado $\varepsilon$ (o el triángulo semejante de razón $\varepsilon$) con vértice en $w$. El resto de la figura se parte en dos rectángulos (o dos triángulos) que no contienen a $w$, con integral $0$ por Goursat, y los lados comunes con $Q_\varepsilon$ se cancelan: la integral sobre el borde es la de $\partial Q_\varepsilon$. Como $f$ es continua en un compacto, $\lvert f\rvert\le M$, y por ML $\lvert\oint_{\partial Q_\varepsilon}f\,dz\rvert\le M\,L(\partial Q_\varepsilon)\to0$ cuando $\varepsilon\to0$. $\blacksquare$
+**Demostración · [Teorema 6.17](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-goursat-excepcion).** Si $w$ no está en la figura, es Goursat. Si está, basta el caso en que es un vértice: rectas por $w$ paralelas a los ejes parten un rectángulo en a lo más cuatro con un vértice en $w$, y los segmentos de $w$ a los vértices parten un triángulo en a lo más tres; los lados comunes se cancelan. Sea $Q_\varepsilon$ el cuadrado de lado $\varepsilon$ (o el triángulo semejante de razón $\varepsilon$) con vértice en $w$. El resto de la figura se parte en dos rectángulos (o dos triángulos) que no contienen a $w$, con integral $0$ por Goursat, y los lados comunes con $Q_\varepsilon$ se cancelan: la integral sobre el borde es la de $\partial Q_\varepsilon$. Como $f$ es continua en un compacto, $\lvert f\rvert\le M$, y por ML $\lvert\oint_{\partial Q_\varepsilon}f\,dz\rvert\le M\,L(\partial Q_\varepsilon)\to0$ cuando $\varepsilon\to0$.
 
 ∎
 
@@ -3264,7 +3264,7 @@ $$
 
 Ahora la primera integral no depende de $x$ y la segunda es $\int_{x_0}^{x}f(s+iy)\,ds$, de modo que $\partial F/\partial x=f(z)$.
 
-Las dos parciales son continuas y cumplen $F_y=iF_x$, que son las ecuaciones de Cauchy-Riemann; por el criterio de suficiencia del [cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html), $F$ es holomorfa y $F'=F_x=f$. Para el camino cerrado, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) da $0$. $\blacksquare$
+Las dos parciales son continuas y cumplen $F_y=iF_x$, que son las ecuaciones de Cauchy-Riemann; por el criterio de suficiencia del [cap. 2](https://aaramirez.github.io/mate-variable-compleja/02-funciones-holomorfas.html), $F$ es holomorfa y $F'=F_x=f$. Para el camino cerrado, la [Proposición 6.4](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html#vc06-fundamental) da $0$.
 
 ∎
 
@@ -3300,7 +3300,7 @@ $$
 \frac{F(z+h)-F(z)}h-f(z)=\frac1h\int_{[z,z+h]}\bigl(f(w)-f(z)\bigr)\,dw ,\tag{6.8}
 $$
 
-y por la estimación ML el módulo del lado derecho es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert$, que tiende a $0$ con $h$ por la continuidad de $f$. Entonces $F'=f$ en $D$. Así $F$ es holomorfa, y su derivada $f=F'$ también lo es, por el resultado del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) según el cual toda derivada de una holomorfa es holomorfa. Ese resultado se prueba a partir de la fórmula integral de Cauchy, que solo usa el teorema de Cauchy en un disco: no hay círculo vicioso. $\blacksquare$
+y por la estimación ML el módulo del lado derecho es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert$, que tiende a $0$ con $h$ por la continuidad de $f$. Entonces $F'=f$ en $D$. Así $F$ es holomorfa, y su derivada $f=F'$ también lo es, por el resultado del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) según el cual toda derivada de una holomorfa es holomorfa. Ese resultado se prueba a partir de la fórmula integral de Cauchy, que solo usa el teorema de Cauchy en un disco: no hay círculo vicioso.
 
 ∎
 
@@ -3336,7 +3336,7 @@ $$
 
 Por la estimación ML, $\lvert n(\gamma,a)-n(\gamma,a_0)\rvert\le\frac{L(\gamma)}{2\pi}\cdot\frac{2\lvert a-a_0\rvert}{\delta^2}\to0$: el índice es continuo. Una función continua con valores enteros es constante en cada conjunto conexo por caminos (por el teorema del valor intermedio a lo largo de un camino), y las componentes de un abierto lo son.
 
-(c) Sea $\gamma^*\subset D(0,\rho)$. Si $\lvert a\rvert>\rho+L(\gamma)/2\pi$, entonces $\lvert z-a\rvert\ge\lvert a\rvert-\rho$ en $\gamma^*$ y, por ML, $\lvert n(\gamma,a)\rvert\le L(\gamma)/\bigl(2\pi(\lvert a\rvert-\rho)\bigr)<1$; siendo un entero, es $0$. Esos $a$ forman parte de la componente no acotada, porque $\{\lvert a\rvert>\rho\}$ es conexo y no toca a $\gamma^*$. $\blacksquare$
+(c) Sea $\gamma^*\subset D(0,\rho)$. Si $\lvert a\rvert>\rho+L(\gamma)/2\pi$, entonces $\lvert z-a\rvert\ge\lvert a\rvert-\rho$ en $\gamma^*$ y, por ML, $\lvert n(\gamma,a)\rvert\le L(\gamma)/\bigl(2\pi(\lvert a\rvert-\rho)\bigr)<1$; siendo un entero, es $0$. Esos $a$ forman parte de la componente no acotada, porque $\{\lvert a\rvert>\rho\}$ es conexo y no toca a $\gamma^*$.
 
 ∎
 
@@ -3508,7 +3508,7 @@ Se necesita primero un resultado técnico: el teorema de Cauchy del cap. 6 sigue
 
 La idea: un triángulo que no toca a $z$ se resuelve con Goursat; uno que lo toca se corta en pedazos, y el pedazo que contiene a $z$ se puede hacer tan chico que su integral se pierde, porque $g$ es acotada.
 
-**Demostración · [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion).** Es la observación sobre el punto excepcional del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html): Goursat da $\oint_{\partial R}g=0$ en todo rectángulo $R\subset D$ aunque contenga a $z$, porque $g$ es continua y el pedazo que lo contiene se achica hasta que su integral se pierde; con eso la primitiva se construye como allí, y de la primitiva sale $\oint_\sigma g=0$. $\blacksquare$
+**Demostración · [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion).** Es la observación sobre el punto excepcional del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html): Goursat da $\oint_{\partial R}g=0$ en todo rectángulo $R\subset D$ aunque contenga a $z$, porque $g$ es continua y el pedazo que lo contiene se achica hasta que su integral se pierde; con eso la primitiva se construye como allí, y de la primitiva sale $\oint_\sigma g=0$.
 
 ∎
 
@@ -3526,7 +3526,7 @@ $$
 g(w)=\frac{f(w)-f(z)}{w-z}\quad(w\ne z),\qquad g(z)=f'(z).
 $$
 
-Es continua en $D$ (la derivada es el límite del cociente) y holomorfa fuera de $z$. Por el [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion), $\oint_\gamma g\,dw=0$, es decir $\oint_\gamma\frac{f(w)}{w-z}dw=f(z)\oint_\gamma\frac{dw}{w-z}$. El índice $n(\gamma,z)=\frac1{2\pi i}\oint_\gamma\frac{dw}{w-z}$ es entero y continuo en $z$ (cap. 6), luego constante en el disco conexo $D(a,R)$, y en $z=a$ vale $\frac1{2\pi i}\int_0^{2\pi}\frac{iRe^{it}}{Re^{it}}dt=1$. Entonces $\oint_\gamma\frac{f(w)}{w-z}dw=2\pi i\,f(z)$. $\blacksquare$
+Es continua en $D$ (la derivada es el límite del cociente) y holomorfa fuera de $z$. Por el [Lema 7.1](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-excepcion), $\oint_\gamma g\,dw=0$, es decir $\oint_\gamma\frac{f(w)}{w-z}dw=f(z)\oint_\gamma\frac{dw}{w-z}$. El índice $n(\gamma,z)=\frac1{2\pi i}\oint_\gamma\frac{dw}{w-z}$ es entero y continuo en $z$ (cap. 6), luego constante en el disco conexo $D(a,R)$, y en $z=a$ vale $\frac1{2\pi i}\int_0^{2\pi}\frac{iRe^{it}}{Re^{it}}dt=1$. Entonces $\oint_\gamma\frac{f(w)}{w-z}dw=2\pi i\,f(z)$.
 
 ∎
 
@@ -3576,7 +3576,7 @@ $$
 T_N=\frac1{1-q^N}\sum_{n\ge0}c_nr^n\,q^{\,n\bmod N},\qquad T_N-f(z)=\frac{q^Nf(z)+\sum_{n\ge N}c_nr^n\bigl(q^{\,n\bmod N}-q^n\bigr)}{1-q^N}.\tag{7.4}
 $$
 
-**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-error-trapecio).** Con $w=re^{2\pi ik/N}$, $\frac{w}{w-z}=\sum_{j\ge0}(z/w)^j$ (converge, pues $\lvert z/w\rvert<1$), de modo que $T_N=\sum_nc_n\sum_{j\ge0}z^j\,\frac1N\sum_kw_k^{\,n-j}$. La suma $\frac1N\sum_kw_k^{m}$ vale $r^m$ si $N$ divide a $m$ y $0$ si no (suma de una progresión geométrica de raíces de la unidad). Entonces solo cuentan los $j\equiv n\pmod N$, $j\ge0$, que son $j=(n\bmod N)+sN$, $s\ge0$, y $\sum_s z^{j}r^{n-j}=r^n\,q^{\,n\bmod N}/(1-q^N)$. La segunda igualdad sale de restar $f(z)=\sum c_nr^nq^n$. $\blacksquare$
+**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-error-trapecio).** Con $w=re^{2\pi ik/N}$, $\frac{w}{w-z}=\sum_{j\ge0}(z/w)^j$ (converge, pues $\lvert z/w\rvert<1$), de modo que $T_N=\sum_nc_n\sum_{j\ge0}z^j\,\frac1N\sum_kw_k^{\,n-j}$. La suma $\frac1N\sum_kw_k^{m}$ vale $r^m$ si $N$ divide a $m$ y $0$ si no (suma de una progresión geométrica de raíces de la unidad). Entonces solo cuentan los $j\equiv n\pmod N$, $j\ge0$, que son $j=(n\bmod N)+sN$, $s\ge0$, y $\sum_s z^{j}r^{n-j}=r^n\,q^{\,n\bmod N}/(1-q^N)$. La segunda igualdad sale de restar $f(z)=\sum c_nr^nq^n$.
 
 ∎
 
@@ -3693,7 +3693,7 @@ $$
 \frac{u^n-v^n}{h}=\sum_{k=0}^{n-1}u^{k+1}v^{\,n-k}.
 $$
 
-Cuando $h\to0$, $u\to v$ uniformemente en $w\in\gamma$ (porque $\lvert u-v\rvert\le\lvert h\rvert/\delta^2$), y cada sumando tiende a $v^{n+1}$, así que el lado derecho tiende a $n\,v^{n+1}$ uniformemente. Se integra $\varphi(w)\cdot$ esa expresión sobre $\gamma$ (con longitud finita y $\varphi$ acotada) y se obtiene $\frac{F_n(z+h)-F_n(z)}h\to n\,F_{n+1}(z)$. $\blacksquare$
+Cuando $h\to0$, $u\to v$ uniformemente en $w\in\gamma$ (porque $\lvert u-v\rvert\le\lvert h\rvert/\delta^2$), y cada sumando tiende a $v^{n+1}$, así que el lado derecho tiende a $n\,v^{n+1}$ uniformemente. Se integra $\varphi(w)\cdot$ esa expresión sobre $\gamma$ (con longitud finita y $\varphi$ acotada) y se obtiene $\frac{F_n(z+h)-F_n(z)}h\to n\,F_{n+1}(z)$.
 
 ∎
 
@@ -3703,7 +3703,7 @@ $$
 f^{(n)}(z)=\frac{n!}{2\pi i}\oint_{\lvert w-a\rvert=R}\frac{f(w)}{(w-z)^{n+1}}\,dw .\tag{7.5}
 $$
 
-**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-derivadas).** Por la fórmula [(7.1)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy), $f=\frac1{2\pi i}F_1$ con $\varphi=f$. Por el [Lema 7.6](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-integral-n), $f'=\frac1{2\pi i}F_2$ y, por inducción, $f^{(n)}=\frac{n!}{2\pi i}F_{n+1}$, que es [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas). Cada $F_{n+1}$ es holomorfa por el lema, luego cada $f^{(n)}$ también. $\blacksquare$
+**Demostración · [Teorema 7.7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-derivadas).** Por la fórmula [(7.1)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy), $f=\frac1{2\pi i}F_1$ con $\varphi=f$. Por el [Lema 7.6](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-integral-n), $f'=\frac1{2\pi i}F_2$ y, por inducción, $f^{(n)}=\frac{n!}{2\pi i}F_{n+1}$, que es [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas). Cada $F_{n+1}$ es holomorfa por el lema, luego cada $f^{(n)}$ también.
 
 ∎
 
@@ -3711,7 +3711,7 @@ Dos consecuencias inmediatas. La primera es que **ser derivable una vez en el se
 
 **Corolario 7.8** (partes real e imaginaria). Si $f=u+iv$ es holomorfa, $u$ y $v$ son de clase $C^\infty$ y son armónicas: $u_{xx}+u_{yy}=0$ y $v_{xx}+v_{yy}=0$.
 
-**Demostración · [Corolario 7.8](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-armonicas).** Como $f'=u_x+iv_x$ y $f''$ existen y son continuas (son holomorfas), todas las parciales de $u$ y $v$ de cualquier orden existen y son continuas, pues $f^{(n)}$ es combinación de ellas. Con Cauchy-Riemann $u_x=v_y$, $u_y=-v_x$ y la igualdad de las parciales cruzadas (por ser $C^2$): $u_{xx}+u_{yy}=\partial_x v_y-\partial_y v_x=0$; igual con $v$. $\blacksquare$
+**Demostración · [Corolario 7.8](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-armonicas).** Como $f'=u_x+iv_x$ y $f''$ existen y son continuas (son holomorfas), todas las parciales de $u$ y $v$ de cualquier orden existen y son continuas, pues $f^{(n)}$ es combinación de ellas. Con Cauchy-Riemann $u_x=v_y$, $u_y=-v_x$ y la igualdad de las parciales cruzadas (por ser $C^2$): $u_{xx}+u_{yy}=\partial_x v_y-\partial_y v_x=0$; igual con $v$.
 
 ∎
 
@@ -3735,7 +3735,7 @@ $$
 \frac1{w-z}=\frac1{(w-a)-(z-a)}=\sum_{n\ge0}\frac{(z-a)^n}{(w-a)^{n+1}},\qquad\Bigl\lvert\frac{f(w)\,(z-a)^n}{(w-a)^{n+1}}\Bigr\rvert\le\frac{\max_\gamma\lvert f\rvert}{r}\,q^n .
 $$
 
-La serie $\sum q^n$ converge, así que por el criterio $M$ de Weierstrass la serie converge **uniformemente** en $w\in\gamma$ y puede integrarse término a término: $f(z)=\sum_{n}\bigl[\frac1{2\pi i}\oint_\gamma\frac{f(w)}{(w-a)^{n+1}}dw\bigr](z-a)^n$. Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, el corchete es $f^{(n)}(a)/n!$. $\blacksquare$
+La serie $\sum q^n$ converge, así que por el criterio $M$ de Weierstrass la serie converge **uniformemente** en $w\in\gamma$ y puede integrarse término a término: $f(z)=\sum_{n}\bigl[\frac1{2\pi i}\oint_\gamma\frac{f(w)}{(w-a)^{n+1}}dw\bigr](z-a)^n$. Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, el corchete es $f^{(n)}(a)/n!$.
 
 ∎
 
@@ -3743,7 +3743,7 @@ Es el resultado que faltaba en el cap. 4, donde se vio que una serie de potencia
 
 **Corolario 7.11** (holomorfa es lo mismo que analítica). Una función es holomorfa en un abierto $\Omega$ si y solo si es **analítica** (*analytic*) en $\Omega$: cerca de cada punto es la suma de su serie de Taylor. Además, el radio de convergencia del desarrollo en $a$ es al menos $d(a,\mathbb C\setminus\Omega)$, la distancia de $a$ al borde del dominio; y si $f$ se vuelve infinita en un punto $b$ en el borde de ese disco, el radio es exactamente $\lvert b-a\rvert$.
 
-**Demostración · [Corolario 7.11](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-analitica).** Una dirección es el cap. 4 (la suma de una serie de potencias es holomorfa) y la otra, el teorema [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor): el mayor disco $D(a,\rho)$ contenido en $\Omega$ tiene $\rho=d(a,\mathbb C\setminus\Omega)$ y allí la serie converge a $f$. Si el radio $\rho'$ fuera mayor que $\lvert b-a\rvert$, con $f$ no acotada cerca de $b$ pero igual a la suma de la serie en $D(a,\lvert b-a\rvert)$, la suma de la serie sería continua en $b$, y por tanto acotada cerca de él: contradicción. $\blacksquare$
+**Demostración · [Corolario 7.11](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-analitica).** Una dirección es el cap. 4 (la suma de una serie de potencias es holomorfa) y la otra, el teorema [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor): el mayor disco $D(a,\rho)$ contenido en $\Omega$ tiene $\rho=d(a,\mathbb C\setminus\Omega)$ y allí la serie converge a $f$. Si el radio $\rho'$ fuera mayor que $\lvert b-a\rvert$, con $f$ no acotada cerca de $b$ pero igual a la suma de la serie en $D(a,\lvert b-a\rvert)$, la suma de la serie sería continua en $b$, y por tanto acotada cerca de él: contradicción.
 
 ∎
 
@@ -3773,7 +3773,7 @@ $$
 \lvert f^{(n)}(a)\rvert\le\frac{n!\,M(r)}{r^n}.\tag{7.7}
 $$
 
-**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-cauchy-ineq).** Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, $f^{(n)}(a)=\frac{n!}{2\pi i}\oint\frac{f(w)}{(w-a)^{n+1}}dw$. En la circunferencia, $\lvert f(w)\rvert\le M(r)$ y $\lvert w-a\rvert^{n+1}=r^{n+1}$, y la longitud es $2\pi r$. La estimación ML (*ML estimate*: la integral no pasa de $M\cdot L$) del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) da $\lvert f^{(n)}(a)\rvert\le\frac{n!}{2\pi}\cdot\frac{M(r)}{r^{n+1}}\cdot2\pi r=\frac{n!\,M(r)}{r^n}$. $\blacksquare$
+**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-cauchy-ineq).** Por [(7.5)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-derivadas) con $z=a$, $f^{(n)}(a)=\frac{n!}{2\pi i}\oint\frac{f(w)}{(w-a)^{n+1}}dw$. En la circunferencia, $\lvert f(w)\rvert\le M(r)$ y $\lvert w-a\rvert^{n+1}=r^{n+1}$, y la longitud es $2\pi r$. La estimación ML (*ML estimate*: la integral no pasa de $M\cdot L$) del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) da $\lvert f^{(n)}(a)\rvert\le\frac{n!}{2\pi}\cdot\frac{M(r)}{r^{n+1}}\cdot2\pi r=\frac{n!\,M(r)}{r^n}$.
 
 ∎
 
@@ -3783,7 +3783,7 @@ Esa libertad para elegir $r$ es la que decide el teorema siguiente (**teorema de
 
 **Teorema 7.14** (Liouville). Toda función entera y acotada es constante.
 
-**Demostración · [Teorema 7.14](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-liouville).** Sea $f$ entera con $\lvert f\rvert\le M$ en todo $\mathbb C$. Para cualquier $a$ y cualquier $r>0$, la desigualdad [(7.7)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy-ineq) con $n=1$ da $\lvert f'(a)\rvert\le M/r$. Haciendo $r\to\infty$, $f'(a)=0$ para todo $a$. Una función con derivada nula en todo $\mathbb C$ (conexo) es constante: $f(z)-f(0)=\int_0^1f'(tz)\,z\,dt=0$. $\blacksquare$
+**Demostración · [Teorema 7.14](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-liouville).** Sea $f$ entera con $\lvert f\rvert\le M$ en todo $\mathbb C$. Para cualquier $a$ y cualquier $r>0$, la desigualdad [(7.7)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-cauchy-ineq) con $n=1$ da $\lvert f'(a)\rvert\le M/r$. Haciendo $r\to\infty$, $f'(a)=0$ para todo $a$. Una función con derivada nula en todo $\mathbb C$ (conexo) es constante: $f(z)-f(0)=\int_0^1f'(tz)\,z\,dt=0$.
 
 ∎
 
@@ -3797,7 +3797,7 @@ Es un teorema de rigidez: **en el plano no hay funciones holomorfas de «campana
 
 **Teorema 7.16** (teorema fundamental del álgebra). Todo polinomio no constante $p(z)=c_nz^n+\dots+c_0$ con coeficientes complejos tiene una raíz en $\mathbb C$. (En inglés, *fundamental theorem of algebra*.)
 
-**Demostración · [Teorema 7.16](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-fta).** Si $p$ no tuviera ninguna raíz, $g=1/p$ sería entera. Como $\lvert p(z)\rvert\ge\lvert z\rvert^n\bigl(\lvert c_n\rvert-\sum_{k<n}\lvert c_k\rvert\lvert z\rvert^{k-n}\bigr)\to\infty$, existe $R$ con $\lvert g\rvert\le1$ fuera de $\overline D(0,R)$, y adentro $g$ es continua en un compacto, luego acotada. Por Liouville $g$ es constante, luego $p$ también: contradicción. $\blacksquare$
+**Demostración · [Teorema 7.16](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-fta).** Si $p$ no tuviera ninguna raíz, $g=1/p$ sería entera. Como $\lvert p(z)\rvert\ge\lvert z\rvert^n\bigl(\lvert c_n\rvert-\sum_{k<n}\lvert c_k\rvert\lvert z\rvert^{k-n}\bigr)\to\infty$, existe $R$ con $\lvert g\rvert\le1$ fuera de $\overline D(0,R)$, y adentro $g$ es continua en un compacto, luego acotada. Por Liouville $g$ es constante, luego $p$ también: contradicción.
 
 ∎
 
@@ -3829,7 +3829,7 @@ $$
 f(a)=\frac1{2\pi}\int_0^{2\pi}f\bigl(a+re^{it}\bigr)\,dt .\tag{7.8}
 $$
 
-**Demostración · [Teorema 7.18](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-valor-medio).** Es la fórmula [(7.2)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-promedio) con $z=a$: el peso $re^{it}/(a+re^{it}-a)$ vale $1$. $\blacksquare$
+**Demostración · [Teorema 7.18](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-valor-medio).** Es la fórmula [(7.2)](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#eq:vc07-promedio) con $z=a$: el peso $re^{it}/(a+re^{it}-a)$ vale $1$.
 
 ∎
 
@@ -3837,7 +3837,7 @@ La **propiedad del valor medio** (*mean value property*) dice que el valor en el
 
 **Lema 7.19** (constante en un disco, constante en la región). Si $f$ es holomorfa en una región $\Omega$ y $f'=0$ en un disco $D\subset\Omega$, entonces $f$ es constante en $\Omega$.
 
-**Demostración · [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region).** Sea $A=\{z\in\Omega:f^{(n)}(z)=0\ \text{para todo }n\ge1\}$. No es vacío, pues contiene a $D$. Es cerrado en $\Omega$, porque cada $f^{(n)}$ es continua. Es abierto: si $z_0\in A$, el desarrollo [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor) en $z_0$ solo tiene el término constante, así que $f$ es constante en un disco alrededor de $z_0$ y todas sus derivadas se anulan allí. Como $\Omega$ es conexa, $A=\Omega$; entonces $f$ es localmente constante y, por conexidad, constante. $\blacksquare$
+**Demostración · [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region).** Sea $A=\{z\in\Omega:f^{(n)}(z)=0\ \text{para todo }n\ge1\}$. No es vacío, pues contiene a $D$. Es cerrado en $\Omega$, porque cada $f^{(n)}$ es continua. Es abierto: si $z_0\in A$, el desarrollo [Teorema 7.10](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-taylor) en $z_0$ solo tiene el término constante, así que $f$ es constante en un disco alrededor de $z_0$ y todas sus derivadas se anulan allí. Como $\Omega$ es conexa, $A=\Omega$; entonces $f$ es localmente constante y, por conexidad, constante.
 
 ∎
 
@@ -3849,7 +3849,7 @@ $$
 \lvert f(a)\rvert\le\frac1{2\pi}\int_0^{2\pi}\lvert f(a+re^{it})\rvert\,dt\le\lvert f(a)\rvert ,
 $$
 
-así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt=0$, con integrando continuo y no negativo: es idénticamente cero. Entonces $\lvert f\rvert=\lvert f(a)\rvert=c$ en todos los círculos de radio $r<\rho$, es decir, en $D(a,\rho)$. Si $c=0$, $f=0$ ahí. Si $c>0$, de $u^2+v^2=c^2$ se deriva respecto de $x$ y de $y$: $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con Cauchy-Riemann ($u_y=-v_x$, $v_y=u_x$) la segunda dice $-uv_x+vu_x=0$. El sistema en $(u_x,v_x)$ tiene determinante $-(u^2+v^2)=-c^2\ne0$, así que $u_x=v_x=0$ y $f'=u_x+iv_x=0$ en $D(a,\rho)$: $f$ es constante en el disco. Por el [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region), $f$ es constante en toda la región $\Omega$. $\blacksquare$
+así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt=0$, con integrando continuo y no negativo: es idénticamente cero. Entonces $\lvert f\rvert=\lvert f(a)\rvert=c$ en todos los círculos de radio $r<\rho$, es decir, en $D(a,\rho)$. Si $c=0$, $f=0$ ahí. Si $c>0$, de $u^2+v^2=c^2$ se deriva respecto de $x$ y de $y$: $uu_x+vv_x=0$ y $uu_y+vv_y=0$; con Cauchy-Riemann ($u_y=-v_x$, $v_y=u_x$) la segunda dice $-uv_x+vu_x=0$. El sistema en $(u_x,v_x)$ tiene determinante $-(u^2+v^2)=-c^2\ne0$, así que $u_x=v_x=0$ y $f'=u_x+iv_x=0$ en $D(a,\rho)$: $f$ es constante en el disco. Por el [Lema 7.19](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-const-region), $f$ es constante en toda la región $\Omega$.
 
 ∎
 
@@ -3857,7 +3857,7 @@ así que $\int_0^{2\pi}\bigl(\lvert f(a)\rvert-\lvert f(a+re^{it})\rvert\bigr)dt
 
 **Corolario 7.21** (forma débil, mínimo y parte real). Sea $\Omega$ acotada, $f$ continua en $\overline\Omega$ y holomorfa en $\Omega$. Entonces $\max_{\overline\Omega}\lvert f\rvert$ se alcanza en la frontera. Si además $f$ no se anula en $\Omega$, $\lvert f\rvert$ también alcanza su mínimo en la frontera. Y si $f$ es holomorfa en una región y no constante, $\operatorname{Re}f$ no tiene máximos locales.
 
-**Demostración · [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil).** El máximo existe por compacidad. Si se alcanza en un punto interior, es un máximo local y $f$ es constante en cada componente del interior; por continuidad tiene el mismo valor en un punto de su frontera, que no es vacía por ser acotada. Para el mínimo, se aplica lo anterior a $1/f$. Para $\operatorname{Re}f$: $\lvert e^{f}\rvert=e^{\operatorname{Re}f}$, y $e^f$ es holomorfa; un máximo local de $\operatorname{Re}f$ es uno de $\lvert e^f\rvert$, y entonces $e^f$ es constante y $f'=0$. $\blacksquare$
+**Demostración · [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil).** El máximo existe por compacidad. Si se alcanza en un punto interior, es un máximo local y $f$ es constante en cada componente del interior; por continuidad tiene el mismo valor en un punto de su frontera, que no es vacía por ser acotada. Para el mínimo, se aplica lo anterior a $1/f$. Para $\operatorname{Re}f$: $\lvert e^{f}\rvert=e^{\operatorname{Re}f}$, y $e^f$ es holomorfa; un máximo local de $\operatorname{Re}f$ es uno de $\lvert e^f\rvert$, y entonces $e^f$ es constante y $f'=0$.
 
 ∎
 
@@ -3873,7 +3873,7 @@ Dos advertencias. La forma débil necesita una región **acotada**: $f(z)=e^{-iz
 
 La idea: dividir por $z$ quita el cero y deja una función con $\lvert g\rvert\le1/r$ sobre cada círculo; el módulo máximo la baja a $1$ adentro.
 
-**Demostración · [Teorema 7.22](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz).** Por Taylor, $f(z)=\sum_{n\ge1}c_nz^n$ en $\mathbb D$, así que $g(z)=f(z)/z=\sum_{n\ge1}c_nz^{n-1}$ (con $g(0)=f'(0)$) es holomorfa en $\mathbb D$. Si $0<r<1$ y $\lvert z\rvert=r$, $\lvert g(z)\rvert=\lvert f(z)\rvert/r<1/r$. Por el [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil) en $\overline D(0,r)$, $\lvert g(z)\rvert\le1/r$ para $\lvert z\rvert\le r$. Fijado $z\in\mathbb D$, haciendo $r\to1$ queda $\lvert g(z)\rvert\le1$: $\lvert f(z)\rvert\le\lvert z\rvert$ y $\lvert f'(0)\rvert=\lvert g(0)\rvert\le1$. Si $\lvert f(z_0)\rvert=\lvert z_0\rvert$ con $z_0\ne0$, o $\lvert f'(0)\rvert=1$, entonces $\lvert g\rvert$ vale $1$ en un punto de $\mathbb D$ y nunca pasa de $1$: tiene un máximo interior, así que $g$ es constante, $g\equiv e^{i\varphi}$, y $f(z)=e^{i\varphi}z$. $\blacksquare$
+**Demostración · [Teorema 7.22](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz).** Por Taylor, $f(z)=\sum_{n\ge1}c_nz^n$ en $\mathbb D$, así que $g(z)=f(z)/z=\sum_{n\ge1}c_nz^{n-1}$ (con $g(0)=f'(0)$) es holomorfa en $\mathbb D$. Si $0<r<1$ y $\lvert z\rvert=r$, $\lvert g(z)\rvert=\lvert f(z)\rvert/r<1/r$. Por el [Corolario 7.21](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-max-debil) en $\overline D(0,r)$, $\lvert g(z)\rvert\le1/r$ para $\lvert z\rvert\le r$. Fijado $z\in\mathbb D$, haciendo $r\to1$ queda $\lvert g(z)\rvert\le1$: $\lvert f(z)\rvert\le\lvert z\rvert$ y $\lvert f'(0)\rvert=\lvert g(0)\rvert\le1$. Si $\lvert f(z_0)\rvert=\lvert z_0\rvert$ con $z_0\ne0$, o $\lvert f'(0)\rvert=1$, entonces $\lvert g\rvert$ vale $1$ en un punto de $\mathbb D$ y nunca pasa de $1$: tiene un máximo interior, así que $g$ es constante, $g\equiv e^{i\varphi}$, y $f(z)=e^{i\varphi}z$.
 
 ∎
 
@@ -3893,13 +3893,13 @@ La consecuencia más famosa es la descripción de todas las transformaciones del
 
 **Proposición 7.24** (automorfismos del disco). Para $a\in\mathbb D$, $\varphi_a(z)=\dfrac{z-a}{1-\bar az}$ es una biyección holomorfa de $\mathbb D$ en $\mathbb D$, con inversa $\varphi_{-a}$ y $\varphi_a(a)=0$. Las biyecciones holomorfas de $\mathbb D$ en $\mathbb D$ (los **automorfismos**, *disc automorphisms*, cuya inversa también es holomorfa, hecho que el cap. 11 prueba) son exactamente las $z\mapsto e^{i\theta}\varphi_a(z)$ con $\theta\in\mathbb R$, $a\in\mathbb D$.
 
-**Demostración · [Proposición 7.24](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-aut).** Que $\varphi_a$ es una biyección de $\mathbb D$ en sí mismo con inversa $\varphi_{-a}$ está demostrado en el [cap. 3](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco). Las rotaciones $e^{i\theta}z$ también son automorfismos. Recíprocamente, sea $f$ un automorfismo y $c=f(0)$. Entonces $g=\varphi_c\circ f$ es un automorfismo con $g(0)=0$, y también $g^{-1}$. Por Schwarz, $\lvert g(z)\rvert\le\lvert z\rvert$ y $\lvert g^{-1}(w)\rvert\le\lvert w\rvert$; con $w=g(z)$ la segunda dice $\lvert z\rvert\le\lvert g(z)\rvert$. Luego $\lvert g(z)\rvert=\lvert z\rvert$ y $g(z)=e^{i\theta}z$. Entonces $f=\varphi_{-c}(e^{i\theta}z)=\dfrac{e^{i\theta}z+c}{1+\bar c\,e^{i\theta}z}=e^{i\theta}\varphi_a(z)$ con $a=-c\,e^{-i\theta}$. $\blacksquare$
+**Demostración · [Proposición 7.24](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-aut).** Que $\varphi_a$ es una biyección de $\mathbb D$ en sí mismo con inversa $\varphi_{-a}$ está demostrado en el [cap. 3](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco). Las rotaciones $e^{i\theta}z$ también son automorfismos. Recíprocamente, sea $f$ un automorfismo y $c=f(0)$. Entonces $g=\varphi_c\circ f$ es un automorfismo con $g(0)=0$, y también $g^{-1}$. Por Schwarz, $\lvert g(z)\rvert\le\lvert z\rvert$ y $\lvert g^{-1}(w)\rvert\le\lvert w\rvert$; con $w=g(z)$ la segunda dice $\lvert z\rvert\le\lvert g(z)\rvert$. Luego $\lvert g(z)\rvert=\lvert z\rvert$ y $g(z)=e^{i\theta}z$. Entonces $f=\varphi_{-c}(e^{i\theta}z)=\dfrac{e^{i\theta}z+c}{1+\bar c\,e^{i\theta}z}=e^{i\theta}\varphi_a(z)$ con $a=-c\,e^{-i\theta}$.
 
 ∎
 
 **Proposición 7.25** (Schwarz en el semiplano). Si $f:\mathbb H\to\mathbb D$ es holomorfa y $f(i)=0$, entonces $\lvert f(z)\rvert\le\lvert C(z)\rvert=\Bigl\lvert\dfrac{z-i}{z+i}\Bigr\rvert$ para todo $z\in\mathbb H$.
 
-**Demostración · [Proposición 7.25](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz-cayley).** $C$ es una biyección holomorfa de $\mathbb H$ en $\mathbb D$ (cap. 3) con $C(i)=0$. La función $g=f\circ C^{-1}:\mathbb D\to\mathbb D$ es holomorfa con $g(0)=f(i)=0$. Por Schwarz, $\lvert g(w)\rvert\le\lvert w\rvert$; con $w=C(z)$ queda $\lvert f(z)\rvert\le\lvert C(z)\rvert$. $\blacksquare$
+**Demostración · [Proposición 7.25](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html#vc07-schwarz-cayley).** $C$ es una biyección holomorfa de $\mathbb H$ en $\mathbb D$ (cap. 3) con $C(i)=0$. La función $g=f\circ C^{-1}:\mathbb D\to\mathbb D$ es holomorfa con $g(0)=f(i)=0$. Por Schwarz, $\lvert g(w)\rvert\le\lvert w\rvert$; con $w=C(z)$ queda $\lvert f(z)\rvert\le\lvert C(z)\rvert$.
 
 ∎
 
@@ -3921,7 +3921,7 @@ $$
 \lvert f_n^{(k)}(z)-f^{(k)}(z)\rvert=\frac{k!}{2\pi}\Bigl\lvert\oint_{\gamma_z}\frac{f_n(w)-f(w)}{(w-z)^{k+1}}dw\Bigr\rvert\le\frac{k!}{(2\rho)^{k}}\max_{K'}\lvert f_n-f\rvert\to0,
 $$
 
-y la cota no depende de $z\in K$. $\blacksquare$
+y la cota no depende de $z\in K$.
 
 ∎
 
@@ -4082,7 +4082,7 @@ $$
 \oint_\gamma\frac{dz}{z(z-2)}=\pi i\,(n_2-n_0) .\tag{8.1}
 $$
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-hilo).** Por las fracciones simples, la integral es $\frac12\oint_\gamma\frac{dz}{z-2}-\frac12\oint_\gamma\frac{dz}{z}$, y por la definición del índice, $\oint_\gamma\frac{dz}{z-a}=2\pi i\,n(\gamma,a)$. Queda $\frac12\,2\pi i\,n_2-\frac12\,2\pi i\,n_0$. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-hilo).** Por las fracciones simples, la integral es $\frac12\oint_\gamma\frac{dz}{z-2}-\frac12\oint_\gamma\frac{dz}{z}$, y por la definición del índice, $\oint_\gamma\frac{dz}{z-a}=2\pi i\,n(\gamma,a)$. Queda $\frac12\,2\pi i\,n_2-\frac12\,2\pi i\,n_0$.
 
 ∎
 
@@ -4114,7 +4114,7 @@ El ejemplo que más se usa es el de cortar un rectángulo. Si $R=[a,b]\times[c,d
 
 **Lema 8.4** (los lados comunes se cancelan). Con ese corte, $\partial R_1+\partial R_2=\partial R$ como cadenas.
 
-**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-rectangulos).** El lado de abajo de $R$ es la suma de los de abajo de $R_1$ y $R_2$ (propiedad de partir un camino), y lo mismo el de arriba; el lado izquierdo de $R$ es el de $R_1$ y el derecho el de $R_2$. Queda el lado $x=t$: en $\partial R_1$ se recorre hacia arriba, y en $\partial R_2$, hacia abajo. Como $\int_{\gamma^-}f\,dz=-\int_\gamma f\,dz$, las dos integrales se cancelan para toda $f$ continua. $\blacksquare$
+**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-rectangulos).** El lado de abajo de $R$ es la suma de los de abajo de $R_1$ y $R_2$ (propiedad de partir un camino), y lo mismo el de arriba; el lado izquierdo de $R$ es el de $R_1$ y el derecho el de $R_2$. Queda el lado $x=t$: en $\partial R_1$ se recorre hacia arriba, y en $\partial R_2$, hacia abajo. Como $\int_{\gamma^-}f\,dz=-\int_\gamma f\,dz$, las dos integrales se cancelan para toda $f$ continua.
 
 ∎
 
@@ -4148,7 +4148,7 @@ El caso que el cap. 6 ya cubría es el de un disco.
 
 **Proposición 8.6** (en un disco todo ciclo es homólogo a cero). Si $\Omega=D(c,r)$ y $\Gamma$ es un ciclo en $\Omega$, entonces $\Gamma\sim0$.
 
-**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-disco).** Sea $a\notin\Omega$. El conjunto $\mathbb C\setminus D(c,r)$ es conexo, no acotado y no toca a $\Gamma^*\subset\Omega$, así que está contenido en una sola componente conexa de $\mathbb C\setminus\Gamma^*$, y esa es la no acotada. Por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) el índice de cada camino cerrado es constante en esa componente y vale $0$ ahí; sumando sobre los caminos de $\Gamma$, $n(\Gamma,a)=0$. $\blacksquare$
+**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-disco).** Sea $a\notin\Omega$. El conjunto $\mathbb C\setminus D(c,r)$ es conexo, no acotado y no toca a $\Gamma^*\subset\Omega$, así que está contenido en una sola componente conexa de $\mathbb C\setminus\Gamma^*$, y esa es la no acotada. Por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) el índice de cada camino cerrado es constante en esa componente y vale $0$ ahí; sumando sobre los caminos de $\Gamma$, $n(\Gamma,a)=0$.
 
 ∎
 
@@ -4188,7 +4188,7 @@ $$
 \oint_{\partial T}F(z)\,dz=\int_\gamma\Bigl(\oint_{\partial T}\varphi(z,w)\,dz\Bigr)dw=0 ,
 $$
 
-porque para cada $w$ la función $\varphi(\cdot,w)$ es holomorfa en el disco y el teorema de Cauchy en un disco ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)) da $0$ en el paréntesis. Por el teorema de Morera del cap. 6, $F$ es holomorfa en $D(z_0,\rho)$. $\blacksquare$
+porque para cada $w$ la función $\varphi(\cdot,w)$ es holomorfa en el disco y el teorema de Cauchy en un disco ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)) da $0$ en el paréntesis. Por el teorema de Morera del cap. 6, $F$ es holomorfa en $D(z_0,\rho)$.
 
 ∎
 
@@ -4202,7 +4202,7 @@ $$
 
 es holomorfa en $\mathbb C\setminus\gamma^*$, y $F^{(k)}(z)=k!\int_\gamma\frac{g(w)}{(w-z)^{k+1}}\,dw$ para todo $k\ge0$.
 
-**Demostración · [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo).** $\varphi(z,w)=g(w)/(w-z)$ es continua en $(\mathbb C\setminus\gamma^*)\times\gamma^*$ y holomorfa en $z$, y el teorema da la holomorfía. Para las derivadas, sea $z\notin\gamma^*$, $\delta=\operatorname{dist}(z,\gamma^*)$ y $\lvert h\rvert<\delta/2$. Con $x=w-z$ se verifica $x^{-k}-(x-h)^{-k}=-h\,k\int_0^1(x-sh)^{-k-1}ds$, de modo que $\frac{(x-h)^{-k}-x^{-k}}{h}\to kx^{-k-1}$ cuando $h\to0$, uniformemente en $w\in\gamma^*$ (allí $\lvert x\rvert\ge\delta$ y $\lvert x-sh\rvert\ge\delta/2$). Como $g$ está acotada en $\gamma^*$, se puede pasar al límite bajo la integral en $\frac{G_k(z+h)-G_k(z)}{h}$ con $G_k(z)=\int_\gamma g(w)(w-z)^{-k}dw$ y queda $G_k'=k\,G_{k+1}$. Por inducción, $F=G_1$ y $F^{(k)}=k!\,G_{k+1}$. $\blacksquare$
+**Demostración · [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo).** $\varphi(z,w)=g(w)/(w-z)$ es continua en $(\mathbb C\setminus\gamma^*)\times\gamma^*$ y holomorfa en $z$, y el teorema da la holomorfía. Para las derivadas, sea $z\notin\gamma^*$, $\delta=\operatorname{dist}(z,\gamma^*)$ y $\lvert h\rvert<\delta/2$. Con $x=w-z$ se verifica $x^{-k}-(x-h)^{-k}=-h\,k\int_0^1(x-sh)^{-k-1}ds$, de modo que $\frac{(x-h)^{-k}-x^{-k}}{h}\to kx^{-k-1}$ cuando $h\to0$, uniformemente en $w\in\gamma^*$ (allí $\lvert x\rvert\ge\delta$ y $\lvert x-sh\rvert\ge\delta/2$). Como $g$ está acotada en $\gamma^*$, se puede pasar al límite bajo la integral en $\frac{G_k(z+h)-G_k(z)}{h}$ con $G_k(z)=\int_\gamma g(w)(w-z)^{-k}dw$ y queda $G_k'=k\,G_{k+1}$. Por inducción, $F=G_1$ y $F^{(k)}=k!\,G_{k+1}$.
 
 ∎
 
@@ -4234,7 +4234,7 @@ $$
 g(z,w)=\int_0^1f'\bigl(w+t(z-w)\bigr)\,dt .\tag{8.6}
 $$
 
-La derivada $f'$ es continua (es holomorfa, por el cap. 7), y una integral sobre $[0,1]$ de una función continua en $(t,z,w)$ es continua en $(z,w)$. $\blacksquare$
+La derivada $f'$ es continua (es holomorfa, por el cap. 7), y una integral sobre $[0,1]$ de una función continua en $(t,z,w)$ es continua en $(z,w)$.
 
 ∎
 
@@ -4258,7 +4258,7 @@ $$
 0=n(\Gamma,a)F(a)=\frac1{2\pi i}\int_\Gamma\frac{(w-a)f(w)}{w-a}\,dw=\frac1{2\pi i}\int_\Gamma f(w)\,dw .
 $$
 
-*(b).* En el abierto $\Omega\setminus\Gamma^*$, $n(\Gamma,\cdot)$ es localmente constante ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que la derivada $k$-ésima del lado izquierdo de [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula) es $n(\Gamma,a)f^{(k)}(a)$. El lado derecho es una integral de tipo Cauchy con $g=f/(2\pi i)$ sobre $\Gamma$, cuya derivada $k$-ésima, por el [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo), es $\frac{k!}{2\pi i}\int_\Gamma f(w)(w-a)^{-k-1}dw$. $\blacksquare$
+*(b).* En el abierto $\Omega\setminus\Gamma^*$, $n(\Gamma,\cdot)$ es localmente constante ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que la derivada $k$-ésima del lado izquierdo de [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula) es $n(\Gamma,a)f^{(k)}(a)$. El lado derecho es una integral de tipo Cauchy con $g=f/(2\pi i)$ sobre $\Gamma$, cuya derivada $k$-ésima, por el [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo), es $\frac{k!}{2\pi i}\int_\Gamma f(w)(w-a)^{-k-1}dw$.
 
 ∎
 
@@ -4266,7 +4266,7 @@ De (a) sale lo que le da el nombre al capítulo: lo único que importa es la cla
 
 **Corolario 8.13** (invariancia por homología). Si $\Gamma_0$ y $\Gamma_1$ son ciclos homólogos en $\Omega$ y $f$ es holomorfa en $\Omega$, entonces $\int_{\Gamma_0}f\,dz=\int_{\Gamma_1}f\,dz$.
 
-**Demostración · [Corolario 8.13](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-invariancia).** $\Gamma_0-\Gamma_1\sim0$, y por el [Teorema 8.12](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-homologico) (a) y la linealidad, $\int_{\Gamma_0}f-\int_{\Gamma_1}f=\int_{\Gamma_0-\Gamma_1}f=0$. $\blacksquare$
+**Demostración · [Corolario 8.13](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-invariancia).** $\Gamma_0-\Gamma_1\sim0$, y por el [Teorema 8.12](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-homologico) (a) y la linealidad, $\int_{\Gamma_0}f-\int_{\Gamma_1}f=\int_{\Gamma_0-\Gamma_1}f=0$.
 
 ∎
 
@@ -4435,7 +4435,7 @@ $$
 0=h(a)=\frac1{2\pi i}\int_\Gamma\frac{f(w)}{w-a}\,dw-f(a)\,n(\Gamma,a) ,
 $$
 
-que es la fórmula [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula). $\blacksquare$
+que es la fórmula [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula).
 
 ∎
 
@@ -4461,7 +4461,7 @@ Es la definición que usan las demostraciones; las otras (todo camino cerrado es
 
 **Lema 8.16** (complemento sin partes acotadas). Si toda componente conexa de $\mathbb C\setminus\Omega$ es no acotada, $\Omega$ es simplemente conexa.
 
-**Demostración · [Lema 8.16](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-complemento).** Sea $a\notin\Omega$ y $K$ su componente conexa en $\mathbb C\setminus\Omega$, no acotada. Si $\gamma$ es un ciclo en $\Omega$, $K$ es conexo, no toca a $\gamma^*\subset\Omega$ y no es acotado: está en la componente no acotada de $\mathbb C\setminus\gamma^*$, donde el índice vale $0$. $\blacksquare$
+**Demostración · [Lema 8.16](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-complemento).** Sea $a\notin\Omega$ y $K$ su componente conexa en $\mathbb C\setminus\Omega$, no acotada. Si $\gamma$ es un ciclo en $\Omega$, $K$ es conexo, no toca a $\gamma^*\subset\Omega$ y no es acotado: está en la componente no acotada de $\mathbb C\setminus\gamma^*$, donde el índice vale $0$.
 
 ∎
 
@@ -4485,7 +4485,7 @@ $$
 
 cuyo módulo, por la estimación ML, es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert\to0$ por la continuidad de $f$. Entonces $F'=f$.
 
-(c) $f'/f$ es holomorfa en $\Omega$ (el denominador no se anula), y por (b) tiene una primitiva $G$. Entonces $\bigl(fe^{-G}\bigr)'=f'e^{-G}-fG'e^{-G}=0$, de modo que $fe^{-G}$ es constante en la región, igual a $c\ne0$. Si $c=e^{c_0}$, $g=G+c_0$ cumple $e^g=f$. Para las raíces, $h=e^{g/n}$ da $h^n=e^g=f$. $\blacksquare$
+(c) $f'/f$ es holomorfa en $\Omega$ (el denominador no se anula), y por (b) tiene una primitiva $G$. Entonces $\bigl(fe^{-G}\bigr)'=f'e^{-G}-fG'e^{-G}=0$, de modo que $fe^{-G}$ es constante en la región, igual a $c\ne0$. Si $c=e^{c_0}$, $g=G+c_0$ cumple $e^g=f$. Para las raíces, $h=e^{g/n}$ da $h^n=e^g=f$.
 
 ∎
 
@@ -4646,7 +4646,7 @@ Para una curva cerrada $\gamma$ en $\Omega$ se define su **periodo** (*period*) 
 
 **Proposición 9.2** (los periodos son múltiplos enteros de 2πi). Si $f$ es holomorfa y sin ceros en $\Omega$ y $\gamma$ es una curva cerrada en $\Omega$, entonces $P(\gamma)=2\pi i\,n(f\circ\gamma,0)\in2\pi i\mathbb Z$, donde $n(f\circ\gamma,0)$ es el número de vueltas de la curva imagen alrededor de $0$.
 
-**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-periodo).** La curva $f\circ\gamma$ es cerrada, de clase $C^1$ a trozos y no pasa por $0$. Con $w=f(\gamma(t))$, $dw=f'(\gamma(t))\gamma'(t)\,dt$, así que $\oint_\gamma\frac{f'}{f}dz=\int_a^b\frac{f'(\gamma(t))\gamma'(t)}{f(\gamma(t))}dt=\oint_{f\circ\gamma}\frac{dw}{w}=2\pi i\,n(f\circ\gamma,0)$, y el índice es un entero por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html). $\blacksquare$
+**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-periodo).** La curva $f\circ\gamma$ es cerrada, de clase $C^1$ a trozos y no pasa por $0$. Con $w=f(\gamma(t))$, $dw=f'(\gamma(t))\gamma'(t)\,dt$, así que $\oint_\gamma\frac{f'}{f}dz=\int_a^b\frac{f'(\gamma(t))\gamma'(t)}{f(\gamma(t))}dt=\oint_{f\circ\gamma}\frac{dw}{w}=2\pi i\,n(f\circ\gamma,0)$, y el índice es un entero por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html).
 
 ∎
 
@@ -4654,7 +4654,7 @@ Para una curva cerrada $\gamma$ en $\Omega$ se define su **periodo** (*period*) 
 
 **Teorema 9.3** (cuándo existe el logaritmo). Sea $f$ holomorfa y sin ceros en una región $\Omega$. Existe una determinación del logaritmo de $f$ en $\Omega$ si y solo si todos los periodos de $f$ son $0$.
 
-**Demostración · [Teorema 9.3](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-existe-log).** Si existe $L$, entonces $f'/f=L'$ tiene primitiva y su integral sobre toda curva cerrada es $0$ (teorema fundamental, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)). Al revés, si todos los periodos son $0$, la integral de $f'/f$ no depende del camino. Se fija $a\in\Omega$, se elige $c$ con $e^c=f(a)$ y se define $L(z)=c+\int_a^zf'/f$ por cualquier camino; es holomorfa con $L'=f'/f$. Entonces $(fe^{-L})'=(f'-fL')e^{-L}=0$, así que $fe^{-L}$ es constante, y vale $f(a)e^{-c}=1$. Por tanto $e^L=f$. $\blacksquare$
+**Demostración · [Teorema 9.3](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-existe-log).** Si existe $L$, entonces $f'/f=L'$ tiene primitiva y su integral sobre toda curva cerrada es $0$ (teorema fundamental, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)). Al revés, si todos los periodos son $0$, la integral de $f'/f$ no depende del camino. Se fija $a\in\Omega$, se elige $c$ con $e^c=f(a)$ y se define $L(z)=c+\int_a^zf'/f$ por cualquier camino; es holomorfa con $L'=f'/f$. Entonces $(fe^{-L})'=(f'-fL')e^{-L}=0$, así que $fe^{-L}$ es constante, y vale $f(a)e^{-c}=1$. Por tanto $e^L=f$.
 
 ∎
 
@@ -4692,7 +4692,7 @@ $$
 I'(\rho)=\int_0^{2\pi}\big[H'(a+\rho e^{it})\,i\rho e^{2it}+iH(a+\rho e^{it})e^{it}\big]dt .
 $$
 
-Como $\frac{d}{dt}H(a+\rho e^{it})=H'(a+\rho e^{it})\,i\rho e^{it}$, el primer sumando es $\int_0^{2\pi}e^{it}\frac{d}{dt}H(\cdots)\,dt=\big[e^{it}H(\cdots)\big]_0^{2\pi}-\int_0^{2\pi}ie^{it}H(\cdots)dt$. El término entre corchetes vale $0$ por periodicidad, y lo que queda cancela al segundo sumando: $I'(\rho)=0$. $\blacksquare$
+Como $\frac{d}{dt}H(a+\rho e^{it})=H'(a+\rho e^{it})\,i\rho e^{it}$, el primer sumando es $\int_0^{2\pi}e^{it}\frac{d}{dt}H(\cdots)\,dt=\big[e^{it}H(\cdots)\big]_0^{2\pi}-\int_0^{2\pi}ie^{it}H(\cdots)dt$. El término entre corchetes vale $0$ por periodicidad, y lo que queda cancela al segundo sumando: $I'(\rho)=0$.
 
 ∎
 
@@ -4714,7 +4714,7 @@ $$
 
 *Paso 3: convergencia y cota.* La estimación $ML$ del [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) en la fórmula de $c_n$ da $\lvert c_n\rvert\le M(\rho)\rho^{-n}$ para todo $\rho\in(r,R)$. Para $n\ge0$ y $\lvert z-a\rvert<\rho<R$ queda $\lvert c_n(z-a)^n\rvert\le M(\rho)(\lvert z-a\rvert/\rho)^n$, geométrica convergente: la parte regular converge en $\lvert z-a\rvert<R$. Para $n=-k$, $k\ge1$, y $\rho>r$ con $\rho<\lvert z-a\rvert$, $\lvert c_{-k}(z-a)^{-k}\rvert\le M(\rho)(\rho/\lvert z-a\rvert)^k$: la parte principal converge en $\lvert z-a\rvert>r$. El criterio $M$ de Weierstrass da la convergencia uniforme en subanillos cerrados.
 
-*Paso 4: unicidad.* Si $f=\sum b_n(z-a)^n$ uniformemente sobre $\lvert z-a\rvert=\rho$, se multiplica por $(z-a)^{-k-1}$ y se integra término a término: $\oint(z-a)^{n-k-1}dz=2\pi i$ si $n=k$ y $0$ en otro caso (cap. 6), de modo que $\oint f(z)(z-a)^{-k-1}dz=2\pi i\,b_k$, es decir $b_k=c_k$. $\blacksquare$
+*Paso 4: unicidad.* Si $f=\sum b_n(z-a)^n$ uniformemente sobre $\lvert z-a\rvert=\rho$, se multiplica por $(z-a)^{-k-1}$ y se integra término a término: $\oint(z-a)^{n-k-1}dz=2\pi i$ si $n=k$ y $0$ en otro caso (cap. 6), de modo que $\oint f(z)(z-a)^{-k-1}dz=2\pi i\,b_k$, es decir $b_k=c_k$.
 
 ∎
 
@@ -4752,7 +4752,7 @@ La unicidad y la invariancia dan también el resultado anunciado en la sección 
 
 **Corolario 9.8** (logaritmos en un anillo). Sea $f$ holomorfa y sin ceros en $A=A(a;r,R)$, y sea $m=\frac1{2\pi i}\oint_{\lvert z-a\rvert=\rho}\frac{f'}{f}dz\in\mathbb Z$. Entonces $f(z)=(z-a)^me^{h(z)}$ con $h$ holomorfa en $A$, y el módulo de periodicidad de $f$ en $A$ es $2\pi i\,m\,\mathbb Z$. En particular, $f$ tiene un logaritmo holomorfo en $A$ si y solo si $m=0$.
 
-**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-log-anillo).** La integral no depende de $\rho$ por el lema de invariancia, y es entera por la proposición [Proposición 9.2](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-periodo). Sea $g=f/(z-a)^m$, que es holomorfa y sin ceros en $A$, con $g'/g=f'/f-m/(z-a)$ y $c_{-1}(g'/g)=\frac1{2\pi i}\oint g'/g=m-m=0$. La serie de Laurent de $g'/g$ en $A$ no tiene el término $(z-a)^{-1}$, así que se puede tomar primitiva término a término, $h(z)=\sum_{n\ne-1}c_n(z-a)^{n+1}/(n+1)$, que converge en $A$ (dividir por $n+1$ no cambia los radios). Entonces $(ge^{-h})'=0$ y $g=Ke^{h}$; absorbiendo $K=e^{\kappa}$ en $h$ queda $f=(z-a)^me^{h}$. Con esa forma, $f'/f=m/(z-a)+h'$, y como $h'$ tiene primitiva, el periodo de una curva cerrada $\gamma$ en $A$ es $m\oint_\gamma\frac{dz}{z-a}=2\pi i\,m\,n(\gamma,a)$; como $n(\gamma,a)$ toma todos los valores enteros (círculos recorridos varias veces), el módulo es $2\pi im\mathbb Z$. $\blacksquare$
+**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-log-anillo).** La integral no depende de $\rho$ por el lema de invariancia, y es entera por la proposición [Proposición 9.2](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-periodo). Sea $g=f/(z-a)^m$, que es holomorfa y sin ceros en $A$, con $g'/g=f'/f-m/(z-a)$ y $c_{-1}(g'/g)=\frac1{2\pi i}\oint g'/g=m-m=0$. La serie de Laurent de $g'/g$ en $A$ no tiene el término $(z-a)^{-1}$, así que se puede tomar primitiva término a término, $h(z)=\sum_{n\ne-1}c_n(z-a)^{n+1}/(n+1)$, que converge en $A$ (dividir por $n+1$ no cambia los radios). Entonces $(ge^{-h})'=0$ y $g=Ke^{h}$; absorbiendo $K=e^{\kappa}$ en $h$ queda $f=(z-a)^me^{h}$. Con esa forma, $f'/f=m/(z-a)+h'$, y como $h'$ tiene primitiva, el periodo de una curva cerrada $\gamma$ en $A$ es $m\oint_\gamma\frac{dz}{z-a}=2\pi i\,m\,n(\gamma,a)$; como $n(\gamma,a)$ toma todos los valores enteros (círculos recorridos varias veces), el módulo es $2\pi im\mathbb Z$.
 
 ∎
 
@@ -4831,7 +4831,7 @@ La clasificación se puede hacer sin calcular la serie, mirando cómo se porta $
 
 **Teorema 9.10** (Riemann de la singularidad evitable). Sea $f$ holomorfa en $0<\lvert z-a\rvert<R$. Son equivalentes: (i) $f$ se extiende a una función holomorfa en $D(a,R)$; (ii) $f$ está acotada cerca de $a$; (iii) $\lim_{z\to a}(z-a)f(z)=0$. En ese caso $f(a)=\lim_{z\to a}f(z)=c_0$.
 
-**Demostración · [Teorema 9.10](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-riemann).** (i)⇒(ii)⇒(iii) es inmediato ((ii)⇒(iii) porque $\lvert(z-a)f\rvert\le M\lvert z-a\rvert\to0$). Falta (iii)⇒(i). Para $k\ge1$ y $0<\rho<R$, la fórmula de los coeficientes y la estimación $ML$ dan $\lvert c_{-k}\rvert=\big\lvert\frac1{2\pi i}\oint_{\lvert w-a\rvert=\rho}f(w)(w-a)^{k-1}dw\big\rvert\le\rho^{k}\max_{\lvert w-a\rvert=\rho}\lvert f\rvert$. Por (iii), para todo $\epsilon>0$ y $\rho$ pequeño, $\max\lvert f\rvert\le\epsilon/\rho$, y entonces $\lvert c_{-k}\rvert\le\epsilon\rho^{k-1}\le\epsilon R^{k-1}$. Como $\epsilon$ es arbitrario, $c_{-k}=0$ para todo $k\ge1$: la parte principal es $0$ y $f=\sum_{n\ge0}c_n(z-a)^n$, que es holomorfa en $D(a,R)$ con valor $c_0$ en $a$. $\blacksquare$
+**Demostración · [Teorema 9.10](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-riemann).** (i)⇒(ii)⇒(iii) es inmediato ((ii)⇒(iii) porque $\lvert(z-a)f\rvert\le M\lvert z-a\rvert\to0$). Falta (iii)⇒(i). Para $k\ge1$ y $0<\rho<R$, la fórmula de los coeficientes y la estimación $ML$ dan $\lvert c_{-k}\rvert=\big\lvert\frac1{2\pi i}\oint_{\lvert w-a\rvert=\rho}f(w)(w-a)^{k-1}dw\big\rvert\le\rho^{k}\max_{\lvert w-a\rvert=\rho}\lvert f\rvert$. Por (iii), para todo $\epsilon>0$ y $\rho$ pequeño, $\max\lvert f\rvert\le\epsilon/\rho$, y entonces $\lvert c_{-k}\rvert\le\epsilon\rho^{k-1}\le\epsilon R^{k-1}$. Como $\epsilon$ es arbitrario, $c_{-k}=0$ para todo $k\ge1$: la parte principal es $0$ y $f=\sum_{n\ge0}c_n(z-a)^n$, que es holomorfa en $D(a,R)$ con valor $c_0$ en $a$.
 
 ∎
 
@@ -4839,7 +4839,7 @@ Para los polos, la caracterización es por el comportamiento al infinito de $\lv
 
 **Teorema 9.11** (caracterización de los polos). Sea $f$ holomorfa en $0<\lvert z-a\rvert<R$ y $m\ge1$. Son equivalentes: (i) $f$ tiene en $a$ un polo de orden $m$; (ii) $f(z)=g(z)/(z-a)^m$ con $g$ holomorfa en $D(a,R)$ y $g(a)\ne0$; (iii) $\lvert f(z)\rvert\to\infty$ cuando $z\to a$ y $1/f$ (con $1/f(a):=0$) tiene un cero de orden $m$ en $a$. En ese caso $\lim_{z\to a}(z-a)^mf(z)=c_{-m}\ne0$.
 
-**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-polos).** (i)⇒(ii): $g(z)=(z-a)^mf(z)=\sum_{n\ge-m}c_n(z-a)^{n+m}$ es una serie de potencias que converge en $D(a,R)$, con $g(a)=c_{-m}\ne0$. (ii)⇒(iii): cerca de $a$, $\lvert g\rvert\ge\lvert g(a)\rvert/2>0$, así que $\lvert f\rvert\ge\frac{\lvert g(a)\rvert}{2}\lvert z-a\rvert^{-m}\to\infty$; y $1/f=(z-a)^m/g$ es holomorfa en $a$ con un cero de orden $m$. (iii)⇒(i): si $1/f=(z-a)^mh$ con $h$ holomorfa y $h(a)\ne0$ (Taylor), $f=(z-a)^{-m}(1/h)$ y $1/h=\sum d_n(z-a)^n$ con $d_0\ne0$ cerca de $a$; por la unicidad el desarrollo de $f$ es $\sum_{n\ge0}d_n(z-a)^{n-m}$: parte principal con $m$ términos y $c_{-m}=d_0\ne0$. El límite sale de (ii). $\blacksquare$
+**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-polos).** (i)⇒(ii): $g(z)=(z-a)^mf(z)=\sum_{n\ge-m}c_n(z-a)^{n+m}$ es una serie de potencias que converge en $D(a,R)$, con $g(a)=c_{-m}\ne0$. (ii)⇒(iii): cerca de $a$, $\lvert g\rvert\ge\lvert g(a)\rvert/2>0$, así que $\lvert f\rvert\ge\frac{\lvert g(a)\rvert}{2}\lvert z-a\rvert^{-m}\to\infty$; y $1/f=(z-a)^m/g$ es holomorfa en $a$ con un cero de orden $m$. (iii)⇒(i): si $1/f=(z-a)^mh$ con $h$ holomorfa y $h(a)\ne0$ (Taylor), $f=(z-a)^{-m}(1/h)$ y $1/h=\sum d_n(z-a)^n$ con $d_0\ne0$ cerca de $a$; por la unicidad el desarrollo de $f$ es $\sum_{n\ge0}d_n(z-a)^{n-m}$: parte principal con $m$ términos y $c_{-m}=d_0\ne0$. El límite sale de (ii).
 
 ∎
 
@@ -4865,7 +4865,7 @@ El caso evitable y el del polo tienen imágenes controladas: en un entorno peque
 
 **Teorema 9.12** (Casorati-Weierstrass). Si $f$ tiene una singularidad esencial aislada en $a$, entonces para todo $\delta>0$ pequeño la imagen $f\big(\{0<\lvert z-a\rvert<\delta\}\big)$ es **densa** (*dense*) en $\mathbb C$: para todo $w_0\in\mathbb C$ y todo $\epsilon>0$ hay $z$ con $0<\lvert z-a\rvert<\delta$ y $\lvert f(z)-w_0\rvert<\epsilon$. Recíprocamente, si una singularidad aislada tiene esa propiedad, es esencial.
 
-**Demostración · [Teorema 9.12](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-casorati).** Por contradicción: supón que existen $w_0\in\mathbb C$, $\epsilon>0$ y $\delta>0$ con $\lvert f(z)-w_0\rvert\ge\epsilon$ en $0<\lvert z-a\rvert<\delta$. Entonces $g(z)=\dfrac1{f(z)-w_0}$ es holomorfa en ese disco pinchado y $\lvert g\rvert\le1/\epsilon$. Por el teorema de Riemann [Teorema 9.10](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-riemann), $g$ se extiende a una función holomorfa en $D(a,\delta)$. Hay dos casos. Si $g(a)\ne0$, $f=w_0+1/g$ es holomorfa en $a$ y la singularidad es evitable. Si $g(a)=0$, $g$ no es idénticamente cero y tiene un cero de orden $m\ge1$ en $a$; entonces $f-w_0=1/g$ cumple [Teorema 9.11](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-polos) (iii) y $f$ tiene un polo de orden $m$. En ambos casos $a$ no es esencial: contradicción. Para el recíproco, la imagen de un entorno de una singularidad evitable queda cerca de $c_0$ y la de un polo queda fuera de un disco grande: ninguna es densa. $\blacksquare$
+**Demostración · [Teorema 9.12](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-casorati).** Por contradicción: supón que existen $w_0\in\mathbb C$, $\epsilon>0$ y $\delta>0$ con $\lvert f(z)-w_0\rvert\ge\epsilon$ en $0<\lvert z-a\rvert<\delta$. Entonces $g(z)=\dfrac1{f(z)-w_0}$ es holomorfa en ese disco pinchado y $\lvert g\rvert\le1/\epsilon$. Por el teorema de Riemann [Teorema 9.10](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-riemann), $g$ se extiende a una función holomorfa en $D(a,\delta)$. Hay dos casos. Si $g(a)\ne0$, $f=w_0+1/g$ es holomorfa en $a$ y la singularidad es evitable. Si $g(a)=0$, $g$ no es idénticamente cero y tiene un cero de orden $m\ge1$ en $a$; entonces $f-w_0=1/g$ cumple [Teorema 9.11](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-polos) (iii) y $f$ tiene un polo de orden $m$. En ambos casos $a$ no es esencial: contradicción. Para el recíproco, la imagen de un entorno de una singularidad evitable queda cerca de $c_0$ y la de un polo queda fuera de un disco grande: ninguna es densa.
 
 ∎
 
@@ -4893,7 +4893,7 @@ $$
 
 todas distintas, con $\lvert z_k\rvert\to0$ cuando $\lvert k\rvert\to\infty$. Si $w=0$, no hay solución.
 
-**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-exp-valores).** $e^{u}=w$ equivale a $u\in\log w=\operatorname{Log}w+2\pi i\mathbb Z$ ([cap. 5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html)); con $u=1/z$ queda $z=1/u$, que existe cuando $u\ne0$. Se tiene $u=0$ solo si $\operatorname{Log}w+2\pi ik=0$, es decir $\ln\lvert w\rvert=0$ y $\operatorname{Arg}w=-2\pi k\in(-\pi,\pi]$, lo que obliga a $k=0$ y $w=1$. Los $u_k=\operatorname{Log}w+2\pi ik$ son distintos y $\lvert u_k\rvert\ge2\pi\lvert k\rvert-\lvert\operatorname{Log}w\rvert\to\infty$, luego $\lvert z_k\rvert\to0$. Como $e^u\ne0$ para todo $u$, $w=0$ no se alcanza. $\blacksquare$
+**Demostración · [Proposición 9.13](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-exp-valores).** $e^{u}=w$ equivale a $u\in\log w=\operatorname{Log}w+2\pi i\mathbb Z$ ([cap. 5](https://aaramirez.github.io/mate-variable-compleja/05-exponencial-y-logaritmo.html)); con $u=1/z$ queda $z=1/u$, que existe cuando $u\ne0$. Se tiene $u=0$ solo si $\operatorname{Log}w+2\pi ik=0$, es decir $\ln\lvert w\rvert=0$ y $\operatorname{Arg}w=-2\pi k\in(-\pi,\pi]$, lo que obliga a $k=0$ y $w=1$. Los $u_k=\operatorname{Log}w+2\pi ik$ son distintos y $\lvert u_k\rvert\ge2\pi\lvert k\rvert-\lvert\operatorname{Log}w\rvert\to\infty$, luego $\lvert z_k\rvert\to0$. Como $e^u\ne0$ para todo $u$, $w=0$ no se alcanza.
 
 ∎
 
@@ -4947,7 +4947,7 @@ Liouville es el teorema de Riemann en el infinito.
 
 **Proposición 9.16** (enteras y su comportamiento en el infinito). Sea $f=\sum c_nz^n$ entera. (a) $\infty$ es evitable si y solo si $f$ es constante; (b) $\infty$ es un polo de orden $m$ si y solo si $f$ es un polinomio de grado $m$; (c) $\infty$ es esencial si y solo si $f$ no es un polinomio (una entera **trascendente**: $e^z$, $\operatorname{sen}z$).
 
-**Demostración · [Proposición 9.16](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-enteras).** Como $f$ es entera, su serie de Taylor es su serie de Laurent en $\lvert z\rvert>R_0$ para todo $R_0$. Las condiciones sobre los $c_n$, $n\ge1$, de la clasificación en el infinito son entonces: ninguno distinto de cero (a: $f=c_0$), un número finito con último $c_m\ne0$ (b: polinomio de grado $m$) o infinitos (c). Para (a), también: si $f$ es acotada, $g(w)=f(1/w)$ lo es, es evitable en $0$ por Riemann, y $f$ es constante. $\blacksquare$
+**Demostración · [Proposición 9.16](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-enteras).** Como $f$ es entera, su serie de Taylor es su serie de Laurent en $\lvert z\rvert>R_0$ para todo $R_0$. Las condiciones sobre los $c_n$, $n\ge1$, de la clasificación en el infinito son entonces: ninguno distinto de cero (a: $f=c_0$), un número finito con último $c_m\ne0$ (b: polinomio de grado $m$) o infinitos (c). Para (a), también: si $f$ es acotada, $g(w)=f(1/w)$ lo es, es evitable en $0$ por Riemann, y $f$ es constante.
 
 ∎
 
@@ -4955,7 +4955,7 @@ Las únicas meromorfas «sin problemas en el infinito» son las racionales.
 
 **Teorema 9.17** (meromorfas en la esfera de Riemann). Sea $f$ meromorfa en $\mathbb C$ y con $\infty$ evitable o polo (**meromorfa en $\hat{\mathbb C}$**). Entonces $f$ es una función racional (un cociente de polinomios), y recíprocamente.
 
-**Demostración · [Teorema 9.17](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-racionales).** Como $\infty$ no es esencial, no hay polos en $\lvert z\rvert>R_0$ para algún $R_0$; los polos en $\mathbb C$ son entonces los de un disco cerrado, finitos por no acumularse: $a_1,\dots,a_s$. Sea $p_j(z)=\sum_{k=1}^{m_j}c^{(j)}_{-k}(z-a_j)^{-k}$ la parte principal de $f$ en $a_j$, y $q(z)=\sum_{n=1}^{m}c_nz^n$ la parte principal en $\infty$ (un polinomio, o $0$ si $\infty$ es evitable). La función $h=f-\sum_jp_j-q$ tiene en cada $a_j$ una singularidad evitable (se resta justo la parte principal; los demás $p_i$ y $q$ son holomorfos allí), así que es entera; y en $\infty$, $f-q$ tiene parte principal $0$ y cada $p_j\to0$, de modo que $h$ está acotada en $\lvert z\rvert>R_0$, y también en el disco cerrado. Por Liouville ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)), $h$ es constante. Entonces $f=\text{cte}+\sum_jp_j+q$ es racional. Recíprocamente, una racional tiene finitos polos y $\infty$ evitable o polo (su orden en $\infty$ es grado del numerador menos grado del denominador). $\blacksquare$
+**Demostración · [Teorema 9.17](https://aaramirez.github.io/mate-variable-compleja/09-laurent-y-singularidades.html#vc09-racionales).** Como $\infty$ no es esencial, no hay polos en $\lvert z\rvert>R_0$ para algún $R_0$; los polos en $\mathbb C$ son entonces los de un disco cerrado, finitos por no acumularse: $a_1,\dots,a_s$. Sea $p_j(z)=\sum_{k=1}^{m_j}c^{(j)}_{-k}(z-a_j)^{-k}$ la parte principal de $f$ en $a_j$, y $q(z)=\sum_{n=1}^{m}c_nz^n$ la parte principal en $\infty$ (un polinomio, o $0$ si $\infty$ es evitable). La función $h=f-\sum_jp_j-q$ tiene en cada $a_j$ una singularidad evitable (se resta justo la parte principal; los demás $p_i$ y $q$ son holomorfos allí), así que es entera; y en $\infty$, $f-q$ tiene parte principal $0$ y cada $p_j\to0$, de modo que $h$ está acotada en $\lvert z\rvert>R_0$, y también en el disco cerrado. Por Liouville ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)), $h$ es constante. Entonces $f=\text{cte}+\sum_jp_j+q$ es racional. Recíprocamente, una racional tiene finitos polos y $\infty$ evitable o polo (su orden en $\infty$ es grado del numerador menos grado del denominador).
 
 ∎
 
@@ -5106,7 +5106,7 @@ $$
 \operatorname{Res}(f,a)=\frac1{2\pi i}\oint_{C_\rho}f(z)\,dz .\tag{10.1}
 $$
 
-**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-res-integral).** La serie de Laurent converge uniformemente sobre el compacto $C_\rho$ (cap. 9), así que se integra término a término. Con $z=a+\rho e^{it}$, $\oint_{C_\rho}(z-a)^n\,dz=i\rho^{n+1}\int_0^{2\pi}e^{i(n+1)t}dt$, que vale $0$ si $n\ne-1$ (la integral de $e^{imt}$, $m\ne0$, sobre un periodo es nula) y $2\pi i$ si $n=-1$. Solo sobrevive $c_{-1}$. $\blacksquare$
+**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-res-integral).** La serie de Laurent converge uniformemente sobre el compacto $C_\rho$ (cap. 9), así que se integra término a término. Con $z=a+\rho e^{it}$, $\oint_{C_\rho}(z-a)^n\,dz=i\rho^{n+1}\int_0^{2\pi}e^{i(n+1)t}dt$, que vale $0$ si $n\ne-1$ (la integral de $e^{imt}$, $m\ne0$, sobre un periodo es nula) y $2\pi i$ si $n=-1$. Solo sobrevive $c_{-1}$.
 
 ∎
 
@@ -5118,7 +5118,7 @@ Esto ya calcula un residuo sin desarrollar nada, y es la prueba de la que depend
 2. Si $m=1$, $\operatorname{Res}(f,a)=\lim_{z\to a}(z-a)f(z)$.
 3. Si $f=p/q$ con $p,q$ holomorfas en $a$, $p(a)\ne0$, $q(a)=0$ y $q'(a)\ne0$, entonces $a$ es un polo simple y $\operatorname{Res}(f,a)=p(a)/q'(a)$.
 
-**Demostración · [Teorema 10.3](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-formulas).** (1) Como $g$ es holomorfa en un disco alrededor de $a$, es igual a su serie de Taylor (cap. 7): $f(z)=\dfrac{g(z)}{(z-a)^m}=\sum_{k\ge0}\dfrac{g^{(k)}(a)}{k!}(z-a)^{k-m}$. El exponente es $-1$ cuando $k=m-1$, y ese coeficiente es $g^{(m-1)}(a)/(m-1)!$. (2) es (1) con $m=1$. (3) Como $q(a)=0$ y $q'(a)\ne0$, $q(z)=(z-a)h(z)$ con $h$ holomorfa y $h(a)=q'(a)$, así que $(z-a)f(z)=p(z)/h(z)\to p(a)/q'(a)$. $\blacksquare$
+**Demostración · [Teorema 10.3](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-formulas).** (1) Como $g$ es holomorfa en un disco alrededor de $a$, es igual a su serie de Taylor (cap. 7): $f(z)=\dfrac{g(z)}{(z-a)^m}=\sum_{k\ge0}\dfrac{g^{(k)}(a)}{k!}(z-a)^{k-m}$. El exponente es $-1$ cuando $k=m-1$, y ese coeficiente es $g^{(m-1)}(a)/(m-1)!$. (2) es (1) con $m=1$. (3) Como $q(a)=0$ y $q'(a)\ne0$, $q(z)=(z-a)h(z)$ con $h$ holomorfa y $h(a)=q'(a)$, así que $(z-a)f(z)=p(z)/h(z)\to p(a)/q'(a)$.
 
 ∎
 
@@ -5154,7 +5154,7 @@ En todos los contornos de este capítulo (circunferencias, semicírculos, rectá
 
 **Demostración · [Teorema 10.5](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-teorema).** Para cada $k$, sea $P_k(z)=\sum_{n\ge1}c^{(k)}_{-n}(z-a_k)^{-n}$ la parte principal de $f$ en $a_k$ (cap. 9). Esa serie converge para todo $z\ne a_k$: es la parte de Laurent que converge «hacia afuera» en el anillo $0<\lvert z-a_k\rvert<\infty$, así que $P_k$ es holomorfa en $\mathbb C\setminus\{a_k\}$. Cerca de $a_k$, $f-P_k$ es la serie de potencias $\sum_{n\ge0}c_n(z-a_k)^n$ (la parte no negativa de Laurent), holomorfa en el disco, y los $P_j$ con $j\ne k$ son holomorfas en $a_k$. Entonces $g=f-\sum_jP_j$ está acotada cerca de cada $a_k$ y, por el teorema de Riemann sobre singularidades evitables (cap. 9), se extiende a una función holomorfa en todo $\Omega$.
 
-Por el teorema de Cauchy homológico del [cap. 8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html), $\oint_\gamma g\,dz=0$. Además $\oint_\gamma(z-a)^{-n}dz=0$ si $n\ge2$ (tiene primitiva $(z-a)^{1-n}/(1-n)$ en $\mathbb C\setminus\{a\}$) y $\oint_\gamma(z-a)^{-1}dz=2\pi i\,n(\gamma,a)$. Integrando término a término la serie de $P_k$ (converge uniformemente sobre el compacto $\gamma$), $\oint_\gamma P_k\,dz=2\pi i\,n(\gamma,a_k)\,c^{(k)}_{-1}$. Al sumar, $\oint_\gamma f\,dz=\oint_\gamma g\,dz+\sum_k\oint_\gamma P_k\,dz=2\pi i\sum_kn(\gamma,a_k)\operatorname{Res}(f,a_k)$. $\blacksquare$
+Por el teorema de Cauchy homológico del [cap. 8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html), $\oint_\gamma g\,dz=0$. Además $\oint_\gamma(z-a)^{-n}dz=0$ si $n\ge2$ (tiene primitiva $(z-a)^{1-n}/(1-n)$ en $\mathbb C\setminus\{a\}$) y $\oint_\gamma(z-a)^{-1}dz=2\pi i\,n(\gamma,a)$. Integrando término a término la serie de $P_k$ (converge uniformemente sobre el compacto $\gamma$), $\oint_\gamma P_k\,dz=2\pi i\,n(\gamma,a_k)\,c^{(k)}_{-1}$. Al sumar, $\oint_\gamma f\,dz=\oint_\gamma g\,dz+\sum_k\oint_\gamma P_k\,dz=2\pi i\sum_kn(\gamma,a_k)\operatorname{Res}(f,a_k)$.
 
 ∎
 
@@ -5228,7 +5228,7 @@ $$
 
 **Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-racional).** Sea $f=P/Q$ y $q=\operatorname{gr}Q$, $p=\operatorname{gr}P\le q-2$. Para $\lvert z\rvert=R$ grande, $\lvert P(z)\rvert\le AR^p$ y, como $Q(z)=c\,z^q(1+O(1/z))$, $\lvert Q(z)\rvert\ge\tfrac12\lvert c\rvert R^q$; entonces $\lvert f(z)\rvert\le K/R^2$ con $K$ constante. En particular $\lvert f(x)\rvert\le K/x^2$ para $\lvert x\rvert$ grande y la integral converge absolutamente.
 
-Sea $C_R$ el arco $Re^{it}$, $0\le t\le\pi$, y $\gamma_R$ el segmento $[-R,R]$ seguido de $C_R$: es antihorario y para $R$ mayor que el módulo de todos los polos encierra exactamente los polos del semiplano superior ($n=1$ en ellos). Por el teorema de los residuos, $\int_{-R}^Rf\,dx+\int_{C_R}f\,dz=2\pi i\sum\operatorname{Res}$. La estimación ML (cap. 6) da $\bigl\lvert\int_{C_R}f\,dz\bigr\rvert\le\pi R\cdot K/R^2=\pi K/R\to0$. Al hacer $R\to\infty$ queda [(10.4)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-racional). $\blacksquare$
+Sea $C_R$ el arco $Re^{it}$, $0\le t\le\pi$, y $\gamma_R$ el segmento $[-R,R]$ seguido de $C_R$: es antihorario y para $R$ mayor que el módulo de todos los polos encierra exactamente los polos del semiplano superior ($n=1$ en ellos). Por el teorema de los residuos, $\int_{-R}^Rf\,dx+\int_{C_R}f\,dz=2\pi i\sum\operatorname{Res}$. La estimación ML (cap. 6) da $\bigl\lvert\int_{C_R}f\,dz\bigr\rvert\le\pi R\cdot K/R^2=\pi K/R\to0$. Al hacer $R\to\infty$ queda [(10.4)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-racional).
 
 ∎
 
@@ -5365,7 +5365,7 @@ $$
 \int_0^{\pi/2}e^{-aR\operatorname{sen}t}\,dt\le\int_0^{\pi/2}e^{-2aRt/\pi}dt=\frac{\pi}{2aR}\bigl(1-e^{-aR}\bigr)\le\frac\pi{2aR},
 $$
 
-y el producto da $\le2M(R)R\cdot\frac\pi{2aR}=\frac\pi aM(R)$. $\blacksquare$
+y el producto da $\le2M(R)R\cdot\frac\pi{2aR}=\frac\pi aM(R)$.
 
 ∎
 
@@ -5381,7 +5381,7 @@ $$
 
 Si $f$ es real en el eje real, $\int f\cos(ax)\,dx$ y $\int f\operatorname{sen}(ax)\,dx$ son la parte real y la imaginaria de este número.
 
-**Demostración · [Teorema 10.10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-fourier).** Es la demostración del teorema racional con el lema de Jordan en lugar de la estimación ML: $M(R)\le K/R\to0$, así que el arco desaparece. La integral converge (condicionalmente si $\operatorname{gr}Q=\operatorname{gr}P+1$) como límite de las integrales sobre $[-R,R]$ por [(10.5)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-jordan). $\blacksquare$
+**Demostración · [Teorema 10.10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-fourier).** Es la demostración del teorema racional con el lema de Jordan en lugar de la estimación ML: $M(R)\le K/R\to0$, así que el arco desaparece. La integral converge (condicionalmente si $\operatorname{gr}Q=\operatorname{gr}P+1$) como límite de las integrales sobre $[-R,R]$ por [(10.5)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-jordan).
 
 ∎
 
@@ -5399,7 +5399,7 @@ Hay integrales donde un polo cae justo sobre el eje, y otras donde el integrando
 
 **Lema 10.11** (el semicírculo pequeño). Sea $f$ con un polo simple en $a$, y $c_\varepsilon$ el arco de la circunferencia $\lvert z-a\rvert=\varepsilon$ de ángulo $\alpha$ recorrido en sentido antihorario. Entonces $\displaystyle\lim_{\varepsilon\to0}\int_{c_\varepsilon}f(z)\,dz=i\alpha\operatorname{Res}(f,a)$.
 
-**Demostración · [Lema 10.11](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-muesca).** Cerca de $a$, $f(z)=\dfrac{c}{z-a}+h(z)$ con $c=\operatorname{Res}(f,a)$ y $h$ holomorfa, luego acotada por una constante $K$ en un disco alrededor de $a$. Con $z=a+\varepsilon e^{it}$, $\int_{c_\varepsilon}\frac{c\,dz}{z-a}=c\int_{t_0}^{t_0+\alpha}i\,dt=i\alpha c$, y por la estimación ML $\bigl\lvert\int_{c_\varepsilon}h\,dz\bigr\rvert\le K\cdot\alpha\varepsilon\to0$. $\blacksquare$
+**Demostración · [Lema 10.11](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-muesca).** Cerca de $a$, $f(z)=\dfrac{c}{z-a}+h(z)$ con $c=\operatorname{Res}(f,a)$ y $h$ holomorfa, luego acotada por una constante $K$ en un disco alrededor de $a$. Con $z=a+\varepsilon e^{it}$, $\int_{c_\varepsilon}\frac{c\,dz}{z-a}=c\int_{t_0}^{t_0+\alpha}i\,dt=i\alpha c$, y por la estimación ML $\bigl\lvert\int_{c_\varepsilon}h\,dz\bigr\rvert\le K\cdot\alpha\varepsilon\to0$.
 
 ∎
 
@@ -5407,7 +5407,7 @@ Un semicírculo recorrido en sentido horario ($\alpha=-\pi$) aporta $-i\pi\opera
 
 **Teorema 10.12** (integral de Dirichlet). $\displaystyle\int_0^\infty\frac{\operatorname{sen}x}{x}\,dx=\frac\pi2$.
 
-**Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-dirichlet).** La función $f(z)=e^{iz}/z$ tiene un polo simple en $0$ con residuo $1$. Sea $\gamma$ el contorno formado por el segmento $[-R,-\varepsilon]$, el semicírculo pequeño $c_\varepsilon$ de $-\varepsilon$ a $\varepsilon$ (horario, por arriba del polo), el segmento $[\varepsilon,R]$ y el arco grande $C_R$ (antihorario). Como $f$ es holomorfa dentro de $\gamma$, $\oint_\gamma f\,dz=0$. Los segmentos suman $\int_\varepsilon^R\frac{e^{ix}-e^{-ix}}{x}dx=2i\int_\varepsilon^R\frac{\operatorname{sen}x}{x}dx$ (en $[-R,-\varepsilon]$ se cambia $x\to-x$). Por el lema anterior, $\int_{c_\varepsilon}f\,dz\to-i\pi$. Por el lema de Jordan con $f(z)=1/z$ y $M(R)=1/R$, $\int_{C_R}\to0$. Entonces $0=2i\int_0^\infty\frac{\operatorname{sen}x}{x}dx-i\pi$, de donde la integral vale $\pi/2$. $\blacksquare$
+**Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-dirichlet).** La función $f(z)=e^{iz}/z$ tiene un polo simple en $0$ con residuo $1$. Sea $\gamma$ el contorno formado por el segmento $[-R,-\varepsilon]$, el semicírculo pequeño $c_\varepsilon$ de $-\varepsilon$ a $\varepsilon$ (horario, por arriba del polo), el segmento $[\varepsilon,R]$ y el arco grande $C_R$ (antihorario). Como $f$ es holomorfa dentro de $\gamma$, $\oint_\gamma f\,dz=0$. Los segmentos suman $\int_\varepsilon^R\frac{e^{ix}-e^{-ix}}{x}dx=2i\int_\varepsilon^R\frac{\operatorname{sen}x}{x}dx$ (en $[-R,-\varepsilon]$ se cambia $x\to-x$). Por el lema anterior, $\int_{c_\varepsilon}f\,dz\to-i\pi$. Por el lema de Jordan con $f(z)=1/z$ y $M(R)=1/R$, $\int_{C_R}\to0$. Entonces $0=2i\int_0^\infty\frac{\operatorname{sen}x}{x}dx-i\pi$, de donde la integral vale $\pi/2$.
 
 ∎
 
@@ -5423,7 +5423,7 @@ $$
 \int_0^\infty\frac{x^{a-1}}{1+x}\,dx=\frac{\pi}{\operatorname{sen}(\pi a)} .\tag{10.7}
 $$
 
-**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cerradura).** En $\mathbb C\setminus[0,\infty)$ sea $z^{a-1}=\exp\bigl((a-1)(\ln\lvert z\rvert+i\arg z)\bigr)$ con $\arg z\in(0,2\pi)$; $f(z)=z^{a-1}/(1+z)$ es holomorfa allí salvo en el polo simple $z=-1=e^{i\pi}$, con residuo $e^{i\pi(a-1)}=-e^{i\pi a}$. El contorno es: el borde de arriba del corte de $\varepsilon$ a $R$, donde $z=x$ y $f=x^{a-1}/(1+x)$; el círculo $\lvert z\rvert=R$ antihorario; el borde de abajo de $R$ a $\varepsilon$, donde $z=xe^{2\pi i}$ y $z^{a-1}=x^{a-1}e^{2\pi ia}$; y el círculo $\lvert z\rvert=\varepsilon$ en sentido horario. (Se aplica el teorema con el corte desplazado una distancia $\delta$ y se hace $\delta\to0$; $f$ tiene límites continuos por los dos lados.) Como $\lvert z^{a-1}\rvert=\lvert z\rvert^{a-1}$, en el círculo grande, $\lvert f\rvert\le R^{a-1}/(R-1)$ y la integral es a lo más $2\pi R^{a}/(R-1)\to0$ (pues $a<1$); en el pequeño, $\lvert f\rvert\le\varepsilon^{a-1}/(1-\varepsilon)$ y la integral es a lo más $2\pi\varepsilon^{a}/(1-\varepsilon)\to0$ (pues $a>0$). Quedan los bordes: $I-e^{2\pi ia}I=2\pi i\,(-e^{i\pi a})$, con $I=\int_0^\infty\frac{x^{a-1}}{1+x}dx$. Entonces $I=\dfrac{-2\pi i\,e^{i\pi a}}{1-e^{2\pi ia}}=\dfrac{-2\pi i}{e^{-i\pi a}-e^{i\pi a}}=\dfrac{-2\pi i}{-2i\operatorname{sen}\pi a}=\dfrac\pi{\operatorname{sen}\pi a}$. $\blacksquare$
+**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cerradura).** En $\mathbb C\setminus[0,\infty)$ sea $z^{a-1}=\exp\bigl((a-1)(\ln\lvert z\rvert+i\arg z)\bigr)$ con $\arg z\in(0,2\pi)$; $f(z)=z^{a-1}/(1+z)$ es holomorfa allí salvo en el polo simple $z=-1=e^{i\pi}$, con residuo $e^{i\pi(a-1)}=-e^{i\pi a}$. El contorno es: el borde de arriba del corte de $\varepsilon$ a $R$, donde $z=x$ y $f=x^{a-1}/(1+x)$; el círculo $\lvert z\rvert=R$ antihorario; el borde de abajo de $R$ a $\varepsilon$, donde $z=xe^{2\pi i}$ y $z^{a-1}=x^{a-1}e^{2\pi ia}$; y el círculo $\lvert z\rvert=\varepsilon$ en sentido horario. (Se aplica el teorema con el corte desplazado una distancia $\delta$ y se hace $\delta\to0$; $f$ tiene límites continuos por los dos lados.) Como $\lvert z^{a-1}\rvert=\lvert z\rvert^{a-1}$, en el círculo grande, $\lvert f\rvert\le R^{a-1}/(R-1)$ y la integral es a lo más $2\pi R^{a}/(R-1)\to0$ (pues $a<1$); en el pequeño, $\lvert f\rvert\le\varepsilon^{a-1}/(1-\varepsilon)$ y la integral es a lo más $2\pi\varepsilon^{a}/(1-\varepsilon)\to0$ (pues $a>0$). Quedan los bordes: $I-e^{2\pi ia}I=2\pi i\,(-e^{i\pi a})$, con $I=\int_0^\infty\frac{x^{a-1}}{1+x}dx$. Entonces $I=\dfrac{-2\pi i\,e^{i\pi a}}{1-e^{2\pi ia}}=\dfrac{-2\pi i}{e^{-i\pi a}-e^{i\pi a}}=\dfrac{-2\pi i}{-2i\operatorname{sen}\pi a}=\dfrac\pi{\operatorname{sen}\pi a}$.
 
 ∎
 
@@ -5439,7 +5439,7 @@ Los residuos también suman series: si una función tiene residuos $f(n)$ en los
 
 **Lema 10.14** (π cot(πz) en los cuadrados). La función $\pi\cot(\pi z)=\pi\cos(\pi z)/\operatorname{sen}(\pi z)$ tiene polos simples en los enteros, con residuo $1$ en cada uno. Sea $C_N$ el borde del cuadrado de vértices $(\pm(N+\tfrac12))(1\pm i)$. Entonces $\lvert\pi\cot(\pi z)\rvert\le\pi\coth(\pi/2)<4$ sobre $C_N$, para todo $N\ge0$.
 
-**Demostración · [Lema 10.14](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cot).** Los ceros de $\operatorname{sen}(\pi z)$ son los enteros, simples, con derivada $\pi\cos(\pi n)\ne0$, y el numerador $\pi\cos(\pi n)$ da residuo $\pi\cos(\pi n)/(\pi\cos(\pi n))=1$ (fórmula $p/q'$). En los lados verticales, $z=\pm(N+\tfrac12)+iy$, $\cot(\pi z)=-\tan(i\pi y)=-i\tanh(\pi y)$, de módulo $\le1$. En los horizontales, $z=x\pm i(N+\tfrac12)$, $\lvert\cot(x+iy)\rvert^2=\frac{\cos^2x+\operatorname{senh}^2y}{\operatorname{sen}^2x+\operatorname{senh}^2y}\le\frac{1+\operatorname{senh}^2y}{\operatorname{senh}^2y}=\coth^2y$, y $\coth y\le\coth(\pi/2)=1{,}0903$ para $\lvert y\rvert\ge\pi/2$ (aquí $\lvert y\rvert=\pi(N+\tfrac12)\ge\pi/2$). $\blacksquare$
+**Demostración · [Lema 10.14](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cot).** Los ceros de $\operatorname{sen}(\pi z)$ son los enteros, simples, con derivada $\pi\cos(\pi n)\ne0$, y el numerador $\pi\cos(\pi n)$ da residuo $\pi\cos(\pi n)/(\pi\cos(\pi n))=1$ (fórmula $p/q'$). En los lados verticales, $z=\pm(N+\tfrac12)+iy$, $\cot(\pi z)=-\tan(i\pi y)=-i\tanh(\pi y)$, de módulo $\le1$. En los horizontales, $z=x\pm i(N+\tfrac12)$, $\lvert\cot(x+iy)\rvert^2=\frac{\cos^2x+\operatorname{senh}^2y}{\operatorname{sen}^2x+\operatorname{senh}^2y}\le\frac{1+\operatorname{senh}^2y}{\operatorname{senh}^2y}=\coth^2y$, y $\coth y\le\coth(\pi/2)=1{,}0903$ para $\lvert y\rvert\ge\pi/2$ (aquí $\lvert y\rvert=\pi(N+\tfrac12)\ge\pi/2$).
 
 ∎
 
@@ -5451,7 +5451,7 @@ $$
 \frac1{2\pi i}\oint_{C_N}g\,dz=-\frac{\pi^2}3+2\sum_{n=1}^N\frac1{n^2}.\tag{10.8}
 $$
 
-En $C_N$, $\lvert z\rvert\ge N+\tfrac12$ y la longitud del cuadrado es $8(N+\tfrac12)$, así que por el lema y la estimación ML $\bigl\lvert\oint_{C_N}g\,dz\bigr\rvert\le4\cdot\frac{8(N+1/2)}{(N+1/2)^2}=\frac{32}{N+1/2}\to0$. Por tanto $2\sum_{n\ge1}1/n^2=\pi^2/3$. $\blacksquare$
+En $C_N$, $\lvert z\rvert\ge N+\tfrac12$ y la longitud del cuadrado es $8(N+\tfrac12)$, así que por el lema y la estimación ML $\bigl\lvert\oint_{C_N}g\,dz\bigr\rvert\le4\cdot\frac{8(N+1/2)}{(N+1/2)^2}=\frac{32}{N+1/2}\to0$. Por tanto $2\sum_{n\ge1}1/n^2=\pi^2/3$.
 
 ∎
 
@@ -5627,7 +5627,7 @@ $$
 
 y $h'/h$ es holomorfa en $a$. En particular, $f'/f$ tiene en $a$ un polo simple con residuo $m$ (el orden del cero, o menos el orden del polo).
 
-**Demostración · [Lema 11.1](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-logder).** Derivar el producto da $f'=m(z-a)^{m-1}h+(z-a)^mh'$. Se divide entre $f=(z-a)^mh$. Como $h(a)\ne0$, el cociente $h'/h$ es holomorfo cerca de $a$, así que el único término singular es $m/(z-a)$. $\blacksquare$
+**Demostración · [Lema 11.1](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-logder).** Derivar el producto da $f'=m(z-a)^{m-1}h+(z-a)^mh'$. Se divide entre $f=(z-a)^mh$. Como $h(a)\ne0$, el cociente $h'/h$ es holomorfo cerca de $a$, así que el único término singular es $m/(z-a)$.
 
 ∎
 
@@ -5639,7 +5639,7 @@ $$
 
 Si $\gamma$ es simple y antihoraria, esto es $N-P$: el número de ceros menos el número de polos dentro de $\gamma$, contados con multiplicidad.
 
-**Demostración · [Teorema 11.2](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-pa).** Los ceros y polos de $f$ forman un conjunto cerrado y discreto en $\Omega$. Los puntos con $n(\gamma,\cdot)\ne0$ están en una parte compacta de $\Omega$ (el índice es $0$ fuera de $\Omega$ y localmente constante, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que son un número finito $A$. Sea $\Omega'$ la región que queda al quitar a $\Omega$ los demás ceros y polos, que son un conjunto discreto y cerrado, y todos tienen índice $0$. Entonces $f'/f$ es holomorfa en $\Omega'\setminus A$ y $\gamma$ es homólogo a $0$ en $\Omega'$. Por el lema, en cada punto de $A$ el residuo de $f'/f$ es $m_j$ o $-p_k$. El teorema de los residuos del [cap. 10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html) da [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa). $\blacksquare$
+**Demostración · [Teorema 11.2](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-pa).** Los ceros y polos de $f$ forman un conjunto cerrado y discreto en $\Omega$. Los puntos con $n(\gamma,\cdot)\ne0$ están en una parte compacta de $\Omega$ (el índice es $0$ fuera de $\Omega$ y localmente constante, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que son un número finito $A$. Sea $\Omega'$ la región que queda al quitar a $\Omega$ los demás ceros y polos, que son un conjunto discreto y cerrado, y todos tienen índice $0$. Entonces $f'/f$ es holomorfa en $\Omega'\setminus A$ y $\gamma$ es homólogo a $0$ en $\Omega'$. Por el lema, en cada punto de $A$ el residuo de $f'/f$ es $m_j$ o $-p_k$. El teorema de los residuos del [cap. 10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html) da [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa).
 
 ∎
 
@@ -5661,7 +5661,7 @@ $$
 \oint_\gamma\frac{f'}{f}\,dz=\int_a^b\frac{w'(t)}{w(t)}\,dt=\oint_{f\circ\gamma}\frac{dw}{w}=2\pi i\,n(f\circ\gamma,0).
 $$
 
-El índice es entero ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), y vale $\frac1{2\pi}\Delta\arg f$ porque, escribiendo $\log w=\ln\lvert w\rvert+i\arg w$ a lo largo de la curva, $\ln\lvert w\rvert$ vuelve a su valor inicial y solo queda $i\,\Delta\arg f$. Con [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa) se llega a [(11.3)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-vueltas). $\blacksquare$
+El índice es entero ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), y vale $\frac1{2\pi}\Delta\arg f$ porque, escribiendo $\log w=\ln\lvert w\rvert+i\arg w$ a lo largo de la curva, $\ln\lvert w\rvert$ vuelve a su valor inicial y solo queda $i\,\Delta\arg f$. Con [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa) se llega a [(11.3)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-vueltas).
 
 ∎
 
@@ -5701,7 +5701,7 @@ $$
 N(t)=\frac1{2\pi i}\oint_\gamma\frac{f'+tg'}{f+tg}\,dz\tag{11.5}
 $$
 
-es un entero: el número de ceros de $f+tg$ dentro de $\gamma$. La función $(t,z)\mapsto(f'+tg')/(f+tg)$ es continua en el compacto $[0,1]\times\gamma$ (el denominador es mayor o igual que $\mu$), luego uniformemente continua, y por eso $N(t)$ es continua en $t$. Una función continua de $[0,1]$ en los enteros es constante: $N(0)=N(1)$, es decir, $f$ y $f+g$ tienen los mismos ceros dentro. $\blacksquare$
+es un entero: el número de ceros de $f+tg$ dentro de $\gamma$. La función $(t,z)\mapsto(f'+tg')/(f+tg)$ es continua en el compacto $[0,1]\times\gamma$ (el denominador es mayor o igual que $\mu$), luego uniformemente continua, y por eso $N(t)$ es continua en $t$. Una función continua de $[0,1]$ en los enteros es constante: $N(0)=N(1)$, es decir, $f$ y $f+g$ tienen los mismos ceros dentro.
 
 ∎
 
@@ -5731,7 +5731,7 @@ $$
 
 entonces $p$ no tiene raíces sobre $\lvert z\rvert=\rho$ y tiene exactamente $k$ raíces (con multiplicidad) en $\lvert z\rvert<\rho$.
 
-**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-termino).** Sea $f(z)=a_kz^k$ y $g=p-f$. Sobre $\lvert z\rvert=\rho$, por la desigualdad triangular $\lvert g(z)\rvert\le\sum_{j\ne k}\lvert a_j\rvert\rho^j<\lvert a_k\rvert\rho^k=\lvert f(z)\rvert$. Por Rouché, $p$ tiene tantos ceros dentro como $a_kz^k$, que tiene uno de orden $k$ en el origen. Sobre la circunferencia, $\lvert p\rvert\ge\lvert f\rvert-\lvert g\rvert>0$. $\blacksquare$
+**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-termino).** Sea $f(z)=a_kz^k$ y $g=p-f$. Sobre $\lvert z\rvert=\rho$, por la desigualdad triangular $\lvert g(z)\rvert\le\sum_{j\ne k}\lvert a_j\rvert\rho^j<\lvert a_k\rvert\rho^k=\lvert f(z)\rvert$. Por Rouché, $p$ tiene tantos ceros dentro como $a_kz^k$, que tiene uno de orden $k$ en el origen. Sobre la circunferencia, $\lvert p\rvert\ge\lvert f\rvert-\lvert g\rvert>0$.
 
 ∎
 
@@ -5840,7 +5840,7 @@ $$
 \delta=\min_{\lvert z-z_0\rvert=r}\lvert f(z)-w_0\rvert>0 .\tag{11.7}
 $$
 
-Para $w$ con $\lvert w-w_0\rvert<\delta$, escribe $f(z)-w=(f(z)-w_0)+(w_0-w)$. Sobre $\lvert z-z_0\rvert=r$, la parte «perro» cumple $\lvert w_0-w\rvert<\delta\le\lvert f(z)-w_0\rvert$, que es la hipótesis de Rouché con dueño $f-w_0$ y perro la constante $w_0-w$. Entonces $f-w$ tiene en $D(z_0,r)$ tantos ceros como $f-w_0$, que tiene al menos uno (en $z_0$). Así existe $z\in D(z_0,r)$ con $f(z)=w$, es decir, $D(w_0,\delta)\subset f(D(z_0,r))\subset f(U)$. $\blacksquare$
+Para $w$ con $\lvert w-w_0\rvert<\delta$, escribe $f(z)-w=(f(z)-w_0)+(w_0-w)$. Sobre $\lvert z-z_0\rvert=r$, la parte «perro» cumple $\lvert w_0-w\rvert<\delta\le\lvert f(z)-w_0\rvert$, que es la hipótesis de Rouché con dueño $f-w_0$ y perro la constante $w_0-w$. Entonces $f-w$ tiene en $D(z_0,r)$ tantos ceros como $f-w_0$, que tiene al menos uno (en $z_0$). Así existe $z\in D(z_0,r)$ con $f(z)=w$, es decir, $D(w_0,\delta)\subset f(D(z_0,r))\subset f(U)$.
 
 ∎
 
@@ -5848,7 +5848,7 @@ La demostración dice más: cuenta cuántas veces se cubre el entorno de $w_0$.
 
 **Teorema 11.13** (forma local). Si $f(z)-f(z_0)$ tiene en $z_0$ un cero de orden $m\ge1$, existen $r,\delta>0$ tales que todo $w$ con $0<\lvert w-f(z_0)\rvert<\delta$ tiene exactamente $m$ preimágenes en $D(z_0,r)$, todas simples. En particular $f$ es inyectiva cerca de $z_0$ si y solo si $f'(z_0)\ne0$.
 
-**Demostración · [Teorema 11.13](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-local).** Como $f'$ no es idénticamente cero, sus ceros son aislados: elige $r$ de la demostración anterior con $f'\ne0$ en $0<\lvert z-z_0\rvert\le r$. Con el mismo $\delta$, para $0<\lvert w-w_0\rvert<\delta$ Rouché da que $f-w$ tiene en $D(z_0,r)$ exactamente $m$ ceros (los de $f-w_0$, que son $m$ en $z_0$ y ninguno más). Ninguno es $z_0$ (ahí $f=w_0\ne w$), así que están en la zona donde $f'\ne0$, y son simples. La última afirmación es el caso $m=1\iff f'(z_0)\ne0$. $\blacksquare$
+**Demostración · [Teorema 11.13](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-local).** Como $f'$ no es idénticamente cero, sus ceros son aislados: elige $r$ de la demostración anterior con $f'\ne0$ en $0<\lvert z-z_0\rvert\le r$. Con el mismo $\delta$, para $0<\lvert w-w_0\rvert<\delta$ Rouché da que $f-w$ tiene en $D(z_0,r)$ exactamente $m$ ceros (los de $f-w_0$, que son $m$ en $z_0$ y ninguno más). Ninguno es $z_0$ (ahí $f=w_0\ne w$), así que están en la zona donde $f'\ne0$, y son simples. La última afirmación es el caso $m=1\iff f'(z_0)\ne0$.
 
 ∎
 
@@ -5865,14 +5865,14 @@ La demostración dice más: cuenta cuántas veces se cubre el entorno de $w_0$.
 **Demostración · [Corolario 11.14](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-inversa).** Si $f'(z_0)=0$, el cero de $f-f(z_0)$ tiene orden $m\ge2$ y por la forma local hay $w$ con $m\ge2$ preimágenes: $f$ no sería inyectiva. Por el teorema, $f(\Omega)$ es abierto, y $f^{-1}$ es continua porque la preimagen de un abierto $V\subset\Omega$ por $f^{-1}$ es $f(V)$, abierto. Si $w=f(z)$ y $w_0=f(z_0)$, con $z=f^{-1}(w)\to z_0$ cuando $w\to w_0$,
 
 $$
-\frac{f^{-1}(w)-f^{-1}(w_0)}{w-w_0}=\frac{z-z_0}{f(z)-f(z_0)}\longrightarrow\frac1{f'(z_0)} .\ \blacksquare
+\frac{f^{-1}(w)-f^{-1}(w_0)}{w-w_0}=\frac{z-z_0}{f(z)-f(z_0)}\longrightarrow\frac1{f'(z_0)} .
 $$
 
 ∎
 
 **Corolario 11.15** (módulo máximo, otra vez). Si $f$ es holomorfa y no constante en una región, $\lvert f\rvert$ no tiene máximo local en ningún punto. Si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante en una región, $f$ es constante.
 
-**Demostración · [Corolario 11.15](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-max).** Si $\lvert f\rvert$ tuviera un máximo local en $z_0$, la imagen de un disco pequeño estaría contenida en el disco cerrado de radio $\lvert f(z_0)\rvert$, y $f(z_0)$ estaría en su borde, sin ningún entorno abierto dentro de la imagen: contradice la aplicación abierta. Y si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante, $f(\Omega)$ está en una recta o en una circunferencia, que no tienen puntos interiores: $f(\Omega)$ no sería abierto. $\blacksquare$
+**Demostración · [Corolario 11.15](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-max).** Si $\lvert f\rvert$ tuviera un máximo local en $z_0$, la imagen de un disco pequeño estaría contenida en el disco cerrado de radio $\lvert f(z_0)\rvert$, y $f(z_0)$ estaría en su borde, sin ningún entorno abierto dentro de la imagen: contradice la aplicación abierta. Y si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante, $f(\Omega)$ está en una recta o en una circunferencia, que no tienen puntos interiores: $f(\Omega)$ no sería abierto.
 
 ∎
 
@@ -5884,7 +5884,7 @@ Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-form
 
 **Teorema 11.16** (teorema de Hurwitz). Sea $\Omega$ una región y $f_n$ holomorfas en $\Omega$ con $f_n\to f$ uniformemente sobre compactos, $f\not\equiv0$. Si $\overline D(z_0,r)\subset\Omega$ y $f$ no se anula sobre $\lvert z-z_0\rvert=r$, entonces existe $n_0$ tal que para $n\ge n_0$, $f_n$ y $f$ tienen el mismo número de ceros en $D(z_0,r)$, contados con multiplicidad.
 
-**Demostración · [Teorema 11.16](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz).** Sea $\mu=\min_{\lvert z-z_0\rvert=r}\lvert f\rvert>0$. Por la convergencia uniforme sobre la circunferencia (un compacto), existe $n_0$ con $\lvert f_n-f\rvert<\mu\le\lvert f\rvert$ sobre ella para $n\ge n_0$. Se aplica Rouché con dueño $f$ y perro $g=f_n-f$: $f+g=f_n$ tiene en $D(z_0,r)$ tantos ceros como $f$. $\blacksquare$
+**Demostración · [Teorema 11.16](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz).** Sea $\mu=\min_{\lvert z-z_0\rvert=r}\lvert f\rvert>0$. Por la convergencia uniforme sobre la circunferencia (un compacto), existe $n_0$ con $\lvert f_n-f\rvert<\mu\le\lvert f\rvert$ sobre ella para $n\ge n_0$. Se aplica Rouché con dueño $f$ y perro $g=f_n-f$: $f+g=f_n$ tiene en $D(z_0,r)$ tantos ceros como $f$.
 
 ∎
 
@@ -5892,7 +5892,7 @@ Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-form
 
 **Corolario 11.17** (límites sin ceros y límites inyectivos). Sea $f_n\to f$ uniformemente sobre compactos en una región $\Omega$. (a) Si ninguna $f_n$ se anula en $\Omega$, entonces $f\equiv0$ o $f$ no se anula nunca. (b) Si todas las $f_n$ son inyectivas, entonces $f$ es constante o inyectiva.
 
-**Demostración · [Corolario 11.17](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz-cor).** (a) Si $f\not\equiv0$ y $f(z_0)=0$, los ceros de $f$ son aislados: hay una circunferencia alrededor de $z_0$ donde $f\ne0$. Por Hurwitz, $f_n$ tiene al menos un cero en su interior para $n$ grande: contradicción. (b) Supón $f$ no constante y $f(z_1)=f(z_2)=w$ con $z_1\ne z_2$. Las funciones $f_n-w$ convergen a $f-w\not\equiv0$, que tiene ceros en $z_1$ y $z_2$. Toma dos discos disjuntos alrededor de $z_1$ y $z_2$ con $f\ne w$ sobre sus bordes. Por Hurwitz, para $n$ grande $f_n-w$ se anula en cada disco: hay $a\ne b$ con $f_n(a)=f_n(b)=w$, y $f_n$ no sería inyectiva. $\blacksquare$
+**Demostración · [Corolario 11.17](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz-cor).** (a) Si $f\not\equiv0$ y $f(z_0)=0$, los ceros de $f$ son aislados: hay una circunferencia alrededor de $z_0$ donde $f\ne0$. Por Hurwitz, $f_n$ tiene al menos un cero en su interior para $n$ grande: contradicción. (b) Supón $f$ no constante y $f(z_1)=f(z_2)=w$ con $z_1\ne z_2$. Las funciones $f_n-w$ convergen a $f-w\not\equiv0$, que tiene ceros en $z_1$ y $z_2$. Toma dos discos disjuntos alrededor de $z_1$ y $z_2$ con $f\ne w$ sobre sus bordes. Por Hurwitz, para $n$ grande $f_n-w$ se anula en cada disco: hay $a\ne b$ con $f_n(a)=f_n(b)=w$, y $f_n$ no sería inyectiva.
 
 ∎
 
@@ -5914,7 +5914,7 @@ polos con $\operatorname{Re}s>0$, y es estable si y solo si $Z=0$.
 
 **Demostración · [Teorema 11.18](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-nyquist).** Sea $L=1+G$, cuyos ceros son los polos del lazo cerrado y cuyos polos son los de $G$. Ambos conjuntos son finitos en $\operatorname{Re}s\ge0$, y ninguno está sobre el eje imaginario. Toma $R$ tan grande que $D_R$ (el segmento de $-iR$ a $iR$ y la semicircunferencia de radio $R$ en $\operatorname{Re}s\ge0$ que cierra desde $iR$ hasta $-iR$) deje adentro todos los ceros y polos de $L$ con $\operatorname{Re}s>0$. Este contorno se recorre en sentido **horario**: el semiplano derecho queda a la derecha al subir por el eje. Por el principio del argumento aplicado al camino antihorario $-D_R$, $\frac1{2\pi i}\oint_{-D_R}L'/L\,dz=Z-P$, luego el índice de $L\circ D_R$ respecto del origen, que es $\frac1{2\pi i}\oint_{D_R}L'/L\,dz$, vale $-(Z-P)$: $L\circ D_R$ da $Z-P$ vueltas horarias alrededor de $0$.
 
-Como $G$ es estrictamente propia, existe $C$ con $\lvert G(z)\rvert\le C/\lvert z\rvert$ para $\lvert z\rvert$ grande. Sobre la semicircunferencia, $L=1+G$ queda entonces en $D(1,C/R)$, y el argumento de $L$ varía a lo sumo $2\arcsin(C/R)$, que tiende a $0$ cuando $R\to\infty$. Sea $V_R$ la variación del argumento de $L(i\omega)$ para $\omega\in[-R,R]$ y $A_R$ la del arco. Entonces $V_R+A_R=-2\pi(Z-P)$ y $A_R\to0$. Además $G(i\omega)\to0$ cuando $\lvert\omega\rvert\to\infty$, así que la curva $L(i\omega)$, $\omega\in\mathbb R$, se cierra en el punto $1$ en los dos extremos y $V_R$ tiende a la variación total $V_\infty$ de esa curva cerrada. Resulta $V_\infty=-2\pi(Z-P)$. Pero $V_\infty=-2\pi N$: son las vueltas horarias de $1+G(i\omega)$ alrededor de $0$, es decir, las de $G(i\omega)$ alrededor de $-1$. Luego $Z-P=N$. $\blacksquare$
+Como $G$ es estrictamente propia, existe $C$ con $\lvert G(z)\rvert\le C/\lvert z\rvert$ para $\lvert z\rvert$ grande. Sobre la semicircunferencia, $L=1+G$ queda entonces en $D(1,C/R)$, y el argumento de $L$ varía a lo sumo $2\arcsin(C/R)$, que tiende a $0$ cuando $R\to\infty$. Sea $V_R$ la variación del argumento de $L(i\omega)$ para $\omega\in[-R,R]$ y $A_R$ la del arco. Entonces $V_R+A_R=-2\pi(Z-P)$ y $A_R\to0$. Además $G(i\omega)\to0$ cuando $\lvert\omega\rvert\to\infty$, así que la curva $L(i\omega)$, $\omega\in\mathbb R$, se cierra en el punto $1$ en los dos extremos y $V_R$ tiende a la variación total $V_\infty$ de esa curva cerrada. Resulta $V_\infty=-2\pi(Z-P)$. Pero $V_\infty=-2\pi N$: son las vueltas horarias de $1+G(i\omega)$ alrededor de $0$, es decir, las de $G(i\omega)$ alrededor de $-1$. Luego $Z-P=N$.
 
 ∎
 
@@ -6128,7 +6128,7 @@ En la recta real extender no es rígido: $g(x)=e^{-1/x}$ si $x>0$ y $g(x)=0$ si 
 
 **Teorema 12.2** (unicidad de la continuación). Sean $D\subset\Omega$ regiones y $f$ holomorfa en $D$. Si $F$ y $G$ son holomorfas en $\Omega$ y coinciden con $f$ en $D$ (basta con que coincidan en un abierto no vacío de $D$, o en un conjunto con un punto de acumulación en $\Omega$), entonces $F=G$ en $\Omega$.
 
-**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad).** Se pasa del disco (cap. 4) a la región con el argumento de abierto y cerrado. Sea $A=\{w\in\Omega:\ F^{(k)}(w)=G^{(k)}(w)\ \forall k\ge0\}$. Es **cerrado** (intersección de conjuntos cerrados, porque las derivadas son continuas). Es **abierto**: si $w\in A$ y $D(w,r)\subset\Omega$, por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) $F$ y $G$ son iguales en $D(w,r)$ a series con los mismos coeficientes, luego $F=G$ ahí y todo el disco está en $A$. Es **no vacío**: en el abierto (o en el punto de acumulación, por la identidad en el disco) donde $F=G$ coinciden todas las derivadas. Como $\Omega$ es conexa, $A=\Omega$. $\blacksquare$
+**Demostración · [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad).** Se pasa del disco (cap. 4) a la región con el argumento de abierto y cerrado. Sea $A=\{w\in\Omega:\ F^{(k)}(w)=G^{(k)}(w)\ \forall k\ge0\}$. Es **cerrado** (intersección de conjuntos cerrados, porque las derivadas son continuas). Es **abierto**: si $w\in A$ y $D(w,r)\subset\Omega$, por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html) $F$ y $G$ son iguales en $D(w,r)$ a series con los mismos coeficientes, luego $F=G$ ahí y todo el disco está en $A$. Es **no vacío**: en el abierto (o en el punto de acumulación, por la identidad en el disco) donde $F=G$ coinciden todas las derivadas. Como $\Omega$ es conexa, $A=\Omega$.
 
 ∎
 
@@ -6158,7 +6158,7 @@ La intersección de dos discos es convexa: basta que $f_0=f_1$ en un abierto no 
 
 **Proposición 12.5** (un paso de la cadena). Sea $f$ holomorfa en $D(a,R)$ y $b\in D(a,R)$. La serie de Taylor de $f$ en $b$ tiene radio $R_b\ge R-\lvert b-a\rvert$ y suma $f$ en $D(b,R_b)\cap D(a,R)$. Si $R_b>R-\lvert b-a\rvert$, el disco $D(b,R_b)$ sale de $D(a,R)$ y la serie en $b$ **extiende** a $f$ a la unión de los dos discos.
 
-**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-paso).** El disco $D(b,R-\lvert b-a\rvert)$ está en $D(a,R)$, donde $f$ es holomorfa, y por el teorema de Taylor ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)) la serie en $b$ converge a $f$ en él: $R_b\ge R-\lvert b-a\rvert$. En $D(b,R_b)\cap D(a,R)$, convexo, la suma de la serie y $f$ coinciden cerca de $b$ y por tanto en toda la intersección; así quedan pegadas en la unión. $\blacksquare$
+**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-paso).** El disco $D(b,R-\lvert b-a\rvert)$ está en $D(a,R)$, donde $f$ es holomorfa, y por el teorema de Taylor ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)) la serie en $b$ converge a $f$ en él: $R_b\ge R-\lvert b-a\rvert$. En $D(b,R_b)\cap D(a,R)$, convexo, la suma de la serie y $f$ coinciden cerca de $b$ y por tanto en toda la intersección; así quedan pegadas en la unión.
 
 ∎
 
@@ -6200,7 +6200,7 @@ El cap. 4 dijo que sobre el círculo de convergencia «no hay regla general». L
 
 *Las $g_j$ se pegan.* Sean $D_i\cap D_j\ne\emptyset$ y $p$ un punto de la intersección. La proyección sobre el disco cerrado $\overline D(0,R)$ no aumenta las distancias y deja fijos $b_i$ y $b_j$ (están en el círculo), así que la proyección $p'$ de $p$ sobre $\lvert z\rvert=R$ (o $p$ mismo, si ya está dentro) cumple $\lvert p'-b_i\rvert\le\lvert p-b_i\rvert$ y lo mismo con $b_j$: está en $D_i\cap D_j$. Esta intersección es abierta, luego contiene puntos con $\lvert z\rvert<R$ cerca de $p'$. En el abierto no vacío $D_i\cap D_j\cap D(0,R)$, $g_i=f=g_j$, y como $D_i\cap D_j$ es convexo, la identidad da $g_i=g_j$ en todo $D_i\cap D_j$.
 
-Se define entonces $F=f$ en $D(0,R)$ y $F=g_j$ en $D_j$: queda bien definida y holomorfa en el abierto $U=D(0,R)\cup D_1\cup\dots\cup D_m$. Como $U$ contiene el compacto $\overline D(0,R)$, contiene un disco $D(0,R+\varepsilon)$. Por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html), la serie de Taylor de $F$ en $0$, que es $\sum a_nz^n$, converge en $D(0,R+\varepsilon)$: el radio sería $\ge R+\varepsilon$, y contradice que sea $R$. $\blacksquare$
+Se define entonces $F=f$ en $D(0,R)$ y $F=g_j$ en $D_j$: queda bien definida y holomorfa en el abierto $U=D(0,R)\cup D_1\cup\dots\cup D_m$. Como $U$ contiene el compacto $\overline D(0,R)$, contiene un disco $D(0,R+\varepsilon)$. Por el teorema de Taylor del [cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html), la serie de Taylor de $F$ en $0$, que es $\sum a_nz^n$, converge en $D(0,R+\varepsilon)$: el radio sería $\ge R+\varepsilon$, y contradice que sea $R$.
 
 ∎
 
@@ -6216,7 +6216,7 @@ $$
 
 y el primer término tiende a $0$ mientras la serie converge absolutamente (la dominan $\frac2{\lvert1-z\rvert}\sum(\frac1n-\frac1{n+1})$). La tercera tiene términos de módulo $1/n^2$.
 
-*Singularidad en $1$.* En $D(0,1)$ las sumas son $f_1=\frac1{1-z}$ y $f_2=-\operatorname{Log}(1-z)$ (ambas tienen derivada $\frac1{1-z}$, como las series, y se anulan en $0$). Si $g$ extendiera $f_1$ o $f_2$ a $D(1,r)$, sería continua y acotada cerca de $1$; pero $f_1(x)=\frac1{1-x}$ y $f_2(x)=-\ln(1-x)$ no lo están cuando $x\to1^-$. Para la tercera, $f_3'(z)=\sum z^{n-1}/n=-\operatorname{Log}(1-z)/z$ no es acotada cuando $x\to1^-$, y una extensión $g$ tendría $g'=f_3'$ continua, luego acotada, cerca de $1$. $\blacksquare$
+*Singularidad en $1$.* En $D(0,1)$ las sumas son $f_1=\frac1{1-z}$ y $f_2=-\operatorname{Log}(1-z)$ (ambas tienen derivada $\frac1{1-z}$, como las series, y se anulan en $0$). Si $g$ extendiera $f_1$ o $f_2$ a $D(1,r)$, sería continua y acotada cerca de $1$; pero $f_1(x)=\frac1{1-x}$ y $f_2(x)=-\ln(1-x)$ no lo están cuando $x\to1^-$. Para la tercera, $f_3'(z)=\sum z^{n-1}/n=-\operatorname{Log}(1-z)/z$ no es acotada cuando $x\to1^-$, y una extensión $g$ tendría $g'=f_3'$ continua, luego acotada, cerca de $1$.
 
 ∎
 
@@ -6254,7 +6254,7 @@ $$
 f(\rho\zeta)=\sum_{n<m}(\rho\zeta)^{2^n}+\sum_{n\ge m}\rho^{2^n}=S_m(\rho\zeta)+f\bigl(\rho^{2^m}\bigr),\tag{12.3}
 $$
 
-con $S_m$ una suma finita, acotada. Como $\rho^{2^m}\to1^-$, $\lvert f(\rho\zeta)\rvert\to\infty$. Si $\zeta$ fuera regular, con $g$ holomorfa en $D(\zeta,r)$, $g$ sería acotada cerca de $\zeta$ y también $f(\rho\zeta)=g(\rho\zeta)$: contradicción. El conjunto de los puntos regulares es abierto, así que el de los singulares es cerrado; contiene las raíces de orden $2^m$ (los ángulos $2\pi j/2^m$), que son densas, y es todo el círculo. $\blacksquare$
+con $S_m$ una suma finita, acotada. Como $\rho^{2^m}\to1^-$, $\lvert f(\rho\zeta)\rvert\to\infty$. Si $\zeta$ fuera regular, con $g$ holomorfa en $D(\zeta,r)$, $g$ sería acotada cerca de $\zeta$ y también $f(\rho\zeta)=g(\rho\zeta)$: contradicción. El conjunto de los puntos regulares es abierto, así que el de los singulares es cerrado; contiene las raíces de orden $2^m$ (los ángulos $2\pi j/2^m$), que son densas, y es todo el círculo.
 
 ∎
 
@@ -6284,7 +6284,7 @@ La condición (ii) dice que cada elemento es continuación directa de sus vecino
 
 *Cerrado.* Sea $t_n\in T$, $t_n\to t_0$. Para $n$ grande, $\gamma(t_n)\in D_{t_0}\cap E_{t_0}$, $f_{t_n}=f_{t_0}$ y $g_{t_n}=g_{t_0}$ en las intersecciones, y $f_{t_n}=g_{t_n}$ cerca de $\gamma(t_n)$: luego $f_{t_0}=g_{t_0}$ en un abierto no vacío del convexo $D_{t_0}\cap E_{t_0}$, y por la identidad en todo él, entorno de $\gamma(t_0)$.
 
-Como $[0,1]$ es conexo, $T=[0,1]$. $\blacksquare$
+Como $[0,1]$ es conexo, $T=[0,1]$.
 
 ∎
 
@@ -6308,7 +6308,7 @@ La idea: si se deforma un poquito el camino, los mismos discos siguen sirviendo 
 
 *La misma cadena continúa $f$ a lo largo de $\gamma_s$.* Los elementos $(g_j,\,D'_t)$, con $D'_t\subset E_j$ un disco centrado en $\gamma_s(t)$ para $t\in[t_{j-1},t_j]$, cumplen la definición (porque $g_j=g_{j+1}$ en $E_j\cap E_{j+1}$) y parten de $f$. Por unicidad son *la* continuación, y terminan en $g_n$, que no depende de $s$. Luego $e(s)=g_n$ si $\lvert s-s_0\rvert<\varepsilon$.
 
-Una función localmente constante en $[0,1]$ es constante: $e(0)=e(1)$. $\blacksquare$
+Una función localmente constante en $[0,1]$ es constante: $e(0)=e(1)$.
 
 ∎
 
@@ -6340,7 +6340,7 @@ $$
 f_t(z)=L(t)+\operatorname{Log}\frac{z-c}{\lambda(t)-c},\qquad z\in D\bigl(\lambda(t),\lvert\lambda(t)-c\rvert\bigr),
 $$
 
-son una continuación a lo largo de $\lambda$ (el cociente cae en $D(1,1)$) que empieza en una determinación de $\log(z-c)$ y termina en esa más $L(1)-L(0)=2\pi i\,n$. Para el producto se exponencia. $\blacksquare$
+son una continuación a lo largo de $\lambda$ (el cociente cae en $D(1,1)$) que empieza en una determinación de $\log(z-c)$ y termina en esa más $L(1)-L(0)=2\pi i\,n$. Para el producto se exponencia.
 
 ∎
 
@@ -6368,7 +6368,7 @@ Converge absolutamente ($\lvert t^{z-1}e^{-t}\rvert=t^{x-1}e^{-t}$, integrable e
 
 **Proposición 12.23** (ecuación funcional). Para $\operatorname{Re}z>0$, $\Gamma(z+1)=z\,\Gamma(z)$. Como $\Gamma(1)=\int_0^\infty e^{-t}dt=1$, queda $\Gamma(n+1)=n!$ para $n\in\mathbb N$.
 
-**Demostración · [Proposición 12.23](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-ec-funcional).** Por partes en $[\epsilon,T]$: $\int_\epsilon^Tt^ze^{-t}dt=\bigl[-t^ze^{-t}\bigr]_\epsilon^T+z\int_\epsilon^Tt^{z-1}e^{-t}dt$. Los términos de borde tienden a $0$ cuando $\epsilon\to0$, $T\to\infty$ ($\lvert t^ze^{-t}\rvert=t^xe^{-t}$, $x>0$) y queda $\Gamma(z+1)=z\Gamma(z)$. Para $n$ entero, $\Gamma(n+1)=n\Gamma(n)=\dots=n!\,\Gamma(1)$. $\blacksquare$
+**Demostración · [Proposición 12.23](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-ec-funcional).** Por partes en $[\epsilon,T]$: $\int_\epsilon^Tt^ze^{-t}dt=\bigl[-t^ze^{-t}\bigr]_\epsilon^T+z\int_\epsilon^Tt^{z-1}e^{-t}dt$. Los términos de borde tienden a $0$ cuando $\epsilon\to0$, $T\to\infty$ ($\lvert t^ze^{-t}\rvert=t^xe^{-t}$, $x>0$) y queda $\Gamma(z+1)=z\Gamma(z)$. Para $n$ entero, $\Gamma(n+1)=n\Gamma(n)=\dots=n!\,\Gamma(1)$.
 
 ∎
 
@@ -6384,7 +6384,7 @@ $$
 
 Como $\operatorname{Re}(z+k)>0$, el numerador es holomorfo, y el denominador solo se anula en los puntos quitados: $\Gamma_k$ es holomorfa en $U_k$. En $\operatorname{Re}z>0$, aplicar $k$ veces la ecuación funcional da $\Gamma(z+k)=z(z+1)\cdots(z+k-1)\Gamma(z)$, es decir $\Gamma_k=\Gamma$: cada $\Gamma_k$ es una continuación de la integral. Dos de ellas, $\Gamma_k$ y $\Gamma_{k+1}$, son holomorfas en la región $U_k\subset U_{k+1}$ y coinciden en $\operatorname{Re}z>0$; por el [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad) coinciden en todo $U_k$. Así las $\Gamma_k$ se pegan en una sola función holomorfa en $\mathbb C\setminus\{0,-1,-2,\dots\}$, que es una región (el plano sin un conjunto discreto y cerrado), y la unicidad de la extensión es otra vez el [Teorema 12.2](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad). La ecuación funcional vale en todo punto: $\Gamma(z+1)$ y $z\Gamma(z)$ son holomorfas en esa región y coinciden en $\operatorname{Re}z>0$.
 
-*Polos.* Cerca de $z=-n$, $\Gamma(z)=\Gamma(z+n+1)/[z(z+1)\cdots(z+n)]$: el numerador vale $\Gamma(1)=1$ en $-n$ y el denominador tiene un cero simple con el factor restante $(-n)(-n+1)\cdots(-1)=(-1)^nn!$. Luego $(z+n)\Gamma(z)\to(-1)^n/n!$. $\blacksquare$
+*Polos.* Cerca de $z=-n$, $\Gamma(z)=\Gamma(z+n+1)/[z(z+1)\cdots(z+n)]$: el numerador vale $\Gamma(1)=1$ en $-n$ y el denominador tiene un cero simple con el factor restante $(-n)(-n+1)\cdots(-1)=(-1)^nn!$. Luego $(z+n)\Gamma(z)\to(-1)^n/n!$.
 
 ∎
 
@@ -6670,7 +6670,7 @@ El resultado que sostiene el capítulo ya está en el cap. 8 para caminos compac
 
 **Teorema 13.1** (integrales con un parámetro sobre un intervalo infinito). Sea $\Omega\subset\mathbb C$ abierto, $-\infty\le a<b\le\infty$ y $\varphi:(a,b)\times\Omega\to\mathbb C$ continua, con $\varphi(t,\cdot)$ holomorfa en $\Omega$ para cada $t$. Si para cada compacto $K\subset\Omega$ hay una $g_K$ integrable en $(a,b)$ con $\lvert\varphi(t,z)\rvert\le g_K(t)$ para $z\in K$, entonces $F(z)=\int_a^b\varphi(t,z)\,dt$ es holomorfa en $\Omega$ y $F^{(k)}(z)=\int_a^b\partial_z^k\varphi(t,z)\,dt$.
 
-**Demostración · [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro).** Sea $a<a_n<b_n<b$ con $a_n\to a$ y $b_n\to b$. Por el teorema del cap. 8, cada $F_n(z)=\int_{a_n}^{b_n}\varphi\,dt$ es holomorfa y $F_n^{(k)}=\int_{a_n}^{b_n}\partial_z^k\varphi\,dt$. Para $z$ en un compacto $K$, $\lvert F(z)-F_n(z)\rvert\le\int_{(a,b)\setminus[a_n,b_n]}g_K\to0$, uniformemente en $K$. Por Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)), $F$ es holomorfa y $F_n^{(k)}\to F^{(k)}$ uniformemente sobre compactos. Falta identificar el límite de las derivadas. Sea $r>0$ con $K_r=\{w:d(w,K)\le r\}\subset\Omega$ compacto. La desigualdad de Cauchy da $\lvert\partial_z^k\varphi(t,z)\rvert\le k!\,g_{K_r}(t)/r^k$ para $z\in K$, una cota integrable; por **convergencia dominada** (*dominated convergence*: si las funciones están acotadas por una integrable, el límite pasa dentro de la integral), $\int_{a_n}^{b_n}\partial_z^k\varphi\,dt\to\int_a^b\partial_z^k\varphi\,dt$. $\blacksquare$
+**Demostración · [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro).** Sea $a<a_n<b_n<b$ con $a_n\to a$ y $b_n\to b$. Por el teorema del cap. 8, cada $F_n(z)=\int_{a_n}^{b_n}\varphi\,dt$ es holomorfa y $F_n^{(k)}=\int_{a_n}^{b_n}\partial_z^k\varphi\,dt$. Para $z$ en un compacto $K$, $\lvert F(z)-F_n(z)\rvert\le\int_{(a,b)\setminus[a_n,b_n]}g_K\to0$, uniformemente en $K$. Por Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-formula-integral-de-cauchy.html)), $F$ es holomorfa y $F_n^{(k)}\to F^{(k)}$ uniformemente sobre compactos. Falta identificar el límite de las derivadas. Sea $r>0$ con $K_r=\{w:d(w,K)\le r\}\subset\Omega$ compacto. La desigualdad de Cauchy da $\lvert\partial_z^k\varphi(t,z)\rvert\le k!\,g_{K_r}(t)/r^k$ para $z\in K$, una cota integrable; por **convergencia dominada** (*dominated convergence*: si las funciones están acotadas por una integrable, el límite pasa dentro de la integral), $\int_{a_n}^{b_n}\partial_z^k\varphi\,dt\to\int_a^b\partial_z^k\varphi\,dt$.
 
 ∎
 
@@ -6690,7 +6690,7 @@ $$
 
 Cada $J_n$ es una función entera de $x$, $J_{-n}=(-1)^nJ_n$ y, para $n\ge0$, $J_n(x)=\sum_{k\ge0}\dfrac{(-1)^k}{k!\,(n+k)!}\Bigl(\dfrac x2\Bigr)^{n+2k}$.
 
-**Demostración · [Teorema 13.3](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-generatriz).** El desarrollo de Laurent de $g_x$ en $\mathbb C\setminus\{0\}$ existe (cap. 9) con coeficientes $J_n(x)=\frac1{2\pi i}\oint_{\lvert t\rvert=1}g_x(t)\,t^{-n-1}dt$. Con $t=e^{i\tau}$ se tiene $\frac x2(t-1/t)=ix\operatorname{sen}\tau$ y $dt=ie^{i\tau}d\tau$, de donde $J_n(x)=\frac1{2\pi}\int_0^{2\pi}e^{i(x\operatorname{sen}\tau-n\tau)}d\tau$. El cambio $\tau\mapsto2\pi-\tau$ cambia el signo de $\operatorname{sen}(x\operatorname{sen}\tau-n\tau)$ y deja igual el coseno; la parte imaginaria se anula y la real es simétrica respecto de $\tau=\pi$, lo que da la integral sobre $[0,\pi]$. Es entera en $x$ por el [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro). Como $g_x(-1/t)=g_x(t)$, comparar coeficientes da $J_{-n}=(-1)^nJ_n$. Para la serie se multiplican los desarrollos absolutamente convergentes $e^{xt/2}=\sum_j\frac{(x/2)^jt^j}{j!}$ y $e^{-x/(2t)}=\sum_k\frac{(-x/2)^kt^{-k}}{k!}$: el coeficiente de $t^n$ con $n\ge0$ agrupa $j=n+k$ y vale $\sum_k\frac{(x/2)^{n+k}(-x/2)^k}{(n+k)!\,k!}$. $\blacksquare$
+**Demostración · [Teorema 13.3](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-generatriz).** El desarrollo de Laurent de $g_x$ en $\mathbb C\setminus\{0\}$ existe (cap. 9) con coeficientes $J_n(x)=\frac1{2\pi i}\oint_{\lvert t\rvert=1}g_x(t)\,t^{-n-1}dt$. Con $t=e^{i\tau}$ se tiene $\frac x2(t-1/t)=ix\operatorname{sen}\tau$ y $dt=ie^{i\tau}d\tau$, de donde $J_n(x)=\frac1{2\pi}\int_0^{2\pi}e^{i(x\operatorname{sen}\tau-n\tau)}d\tau$. El cambio $\tau\mapsto2\pi-\tau$ cambia el signo de $\operatorname{sen}(x\operatorname{sen}\tau-n\tau)$ y deja igual el coseno; la parte imaginaria se anula y la real es simétrica respecto de $\tau=\pi$, lo que da la integral sobre $[0,\pi]$. Es entera en $x$ por el [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro). Como $g_x(-1/t)=g_x(t)$, comparar coeficientes da $J_{-n}=(-1)^nJ_n$. Para la serie se multiplican los desarrollos absolutamente convergentes $e^{xt/2}=\sum_j\frac{(x/2)^jt^j}{j!}$ y $e^{-x/(2t)}=\sum_k\frac{(-x/2)^kt^{-k}}{k!}$: el coeficiente de $t^n$ con $n\ge0$ agrupa $j=n+k$ y vale $\sum_k\frac{(x/2)^{n+k}(-x/2)^k}{(n+k)!\,k!}$.
 
 ∎
 
@@ -6706,7 +6706,7 @@ $$
 
 **Demostración · [Teorema 13.4](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-hankel).** El integrando $e^tt^{-z}$ es holomorfo en $\mathbb C\setminus(-\infty,0]$, y sobre los dos bordes $t=se^{\pm i\pi}$ vale en módulo a lo más $e^{-s}s^{-\operatorname{Re}z}e^{\pi\lvert\operatorname{Im}z\rvert}$. Por eso el lazo se puede deformar sin cambiar la integral (Cauchy, cap. 6) y la integral es entera en $z$ por el [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro). Basta probar la igualdad para $\operatorname{Re}z<1$: después se extiende por el teorema de identidad (cap. 4).
 
-Se aprieta $H$ contra el corte: un círculo de radio $\varepsilon$ y los dos bordes. El círculo aporta a lo más $2\pi\varepsilon\cdot e^{\varepsilon}\varepsilon^{-\operatorname{Re}z}e^{\pi\lvert\operatorname{Im}z\rvert}\to0$ cuando $\varepsilon\to0$, porque $\operatorname{Re}z<1$. En el borde de abajo, $t=se^{-i\pi}$ con $s$ de $\infty$ a $0$ y $dt=-ds$, y $t^{-z}=s^{-z}e^{i\pi z}$: aporta $e^{i\pi z}\int_0^\infty e^{-s}s^{-z}ds=e^{i\pi z}\Gamma(1-z)$. En el de arriba, $t=se^{i\pi}$, $s$ de $0$ a $\infty$, $dt=-ds$: aporta $-e^{-i\pi z}\Gamma(1-z)$. La suma es $2i\operatorname{sen}(\pi z)\,\Gamma(1-z)=2\pi i/\Gamma(z)$ por la fórmula de reflexión $\Gamma(z)\Gamma(1-z)=\pi/\operatorname{sen}(\pi z)$, que se demuestra más abajo, en esta misma página (sección «La transformada de Euler y la función hipergeométrica»), con la beta y sin usar este lazo. $\blacksquare$
+Se aprieta $H$ contra el corte: un círculo de radio $\varepsilon$ y los dos bordes. El círculo aporta a lo más $2\pi\varepsilon\cdot e^{\varepsilon}\varepsilon^{-\operatorname{Re}z}e^{\pi\lvert\operatorname{Im}z\rvert}\to0$ cuando $\varepsilon\to0$, porque $\operatorname{Re}z<1$. En el borde de abajo, $t=se^{-i\pi}$ con $s$ de $\infty$ a $0$ y $dt=-ds$, y $t^{-z}=s^{-z}e^{i\pi z}$: aporta $e^{i\pi z}\int_0^\infty e^{-s}s^{-z}ds=e^{i\pi z}\Gamma(1-z)$. En el de arriba, $t=se^{i\pi}$, $s$ de $0$ a $\infty$, $dt=-ds$: aporta $-e^{-i\pi z}\Gamma(1-z)$. La suma es $2i\operatorname{sen}(\pi z)\,\Gamma(1-z)=2\pi i/\Gamma(z)$ por la fórmula de reflexión $\Gamma(z)\Gamma(1-z)=\pi/\operatorname{sen}(\pi z)$, que se demuestra más abajo, en esta misma página (sección «La transformada de Euler y la función hipergeométrica»), con la beta y sin usar este lazo.
 
 ∎
 
@@ -6720,7 +6720,7 @@ Dos cosas salen de paso. $\Gamma$ no tiene ceros (su inversa es entera), y el la
 
 **Teorema 13.6** (la función beta). Si $\operatorname{Re}a>0$ y $\operatorname{Re}b>0$, $B(a,b)=\int_0^1t^{a-1}(1-t)^{b-1}dt=\dfrac{\Gamma(a)\Gamma(b)}{\Gamma(a+b)}$.
 
-**Demostración · [Teorema 13.6](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-beta).** $\Gamma(a)\Gamma(b)=\int_0^\infty\!\!\int_0^\infty x^{a-1}y^{b-1}e^{-x-y}dx\,dy$ (el integrando es absolutamente integrable por el mismo cálculo con las partes reales). El cambio $x=ut$, $y=u(1-t)$, con $u\in(0,\infty)$, $t\in(0,1)$ y jacobiano $u$, lo convierte en $\int_0^\infty u^{a+b-1}e^{-u}du\int_0^1t^{a-1}(1-t)^{b-1}dt=\Gamma(a+b)B(a,b)$. $\blacksquare$
+**Demostración · [Teorema 13.6](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-beta).** $\Gamma(a)\Gamma(b)=\int_0^\infty\!\!\int_0^\infty x^{a-1}y^{b-1}e^{-x-y}dx\,dy$ (el integrando es absolutamente integrable por el mismo cálculo con las partes reales). El cambio $x=ut$, $y=u(1-t)$, con $u\in(0,\infty)$, $t\in(0,1)$ y jacobiano $u$, lo convierte en $\int_0^\infty u^{a+b-1}e^{-u}du\int_0^1t^{a-1}(1-t)^{b-1}dt=\Gamma(a+b)B(a,b)$.
 
 ∎
 
@@ -6736,7 +6736,7 @@ En particular $\Gamma$ no tiene ceros, y $\Gamma(\tfrac12)^2=\pi$.
 
 **Demostración · [Teorema 13.7](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-reflexion).** *Primero, $z=a\in(0,1)$.* Por la beta, con $b=1-a$ y $\Gamma(1)=1$, $\Gamma(a)\Gamma(1-a)=B(a,1-a)=\int_0^1t^{a-1}(1-t)^{-a}dt$. El cambio $t=x/(1+x)$, con $1-t=1/(1+x)$ y $dt=dx/(1+x)^2$, da $t^{a-1}(1-t)^{-a}dt=x^{a-1}(1+x)^{1-a}(1+x)^{a}\,\frac{dx}{(1+x)^2}=\frac{x^{a-1}}{1+x}dx$, con $x\in(0,\infty)$. Esa es la integral del ojo de cerradura del [cap. 10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cerradura), que vale $\pi/\operatorname{sen}(\pi a)$.
 
-*Después, todo $\mathbb C\setminus\mathbb Z$.* $\Gamma(z)$ es holomorfa fuera de $\{0,-1,-2,\dots\}$ y $\Gamma(1-z)$ fuera de $\{1,2,3,\dots\}$ (cap. 12), de modo que el producto es holomorfo en $\mathbb C\setminus\mathbb Z$, que es una región (el plano sin un conjunto discreto y cerrado). Lo mismo vale para $\pi/\operatorname{sen}(\pi z)$. Las dos coinciden en $(0,1)$, que tiene puntos de acumulación en la región, y por el teorema de identidad ([cap. 12](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad)) coinciden en todo $\mathbb C\setminus\mathbb Z$. Como el segundo miembro nunca se anula, $\Gamma$ no tiene ceros (en los enteros positivos vale $(n-1)!\ne0$). $\blacksquare$
+*Después, todo $\mathbb C\setminus\mathbb Z$.* $\Gamma(z)$ es holomorfa fuera de $\{0,-1,-2,\dots\}$ y $\Gamma(1-z)$ fuera de $\{1,2,3,\dots\}$ (cap. 12), de modo que el producto es holomorfo en $\mathbb C\setminus\mathbb Z$, que es una región (el plano sin un conjunto discreto y cerrado). Lo mismo vale para $\pi/\operatorname{sen}(\pi z)$. Las dos coinciden en $(0,1)$, que tiene puntos de acumulación en la región, y por el teorema de identidad ([cap. 12](https://aaramirez.github.io/mate-variable-compleja/12-continuacion-analitica.html#vc12-unicidad)) coinciden en todo $\mathbb C\setminus\mathbb Z$. Como el segundo miembro nunca se anula, $\Gamma$ no tiene ceros (en los enteros positivos vale $(n-1)!\ne0$).
 
 ∎
 
@@ -6756,7 +6756,7 @@ $$
 
 y el lado derecho (con la rama principal de la potencia) es una función holomorfa en $\mathbb C\setminus[1,\infty)$: es la continuación analítica de la serie a todo ese conjunto.
 
-**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-euler).** Para $\lvert z\rvert<1$ y $t\in[0,1]$, $(1-zt)^{-a}=\sum_n\frac{(a)_n}{n!}z^nt^n$ (serie binomial, uniformemente convergente en $t$). Se integra término a término y se usa la beta: $\int_0^1t^{b+n-1}(1-t)^{c-b-1}dt=B(b+n,c-b)=\frac{\Gamma(b+n)\Gamma(c-b)}{\Gamma(c+n)}=B(b,c-b)\frac{(b)_n}{(c)_n}$, lo que reproduce los coeficientes de [(13.4)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-serie2f1) y da la igualdad. Para la holomorfía fuera del disco: si $z\in\mathbb C\setminus[1,\infty)$ y $t\in[0,1]$, $1-zt\notin(-\infty,0]$ (de lo contrario $zt\ge1$ real y $z\ge1/t\ge1$), así que $(1-zt)^{-a}$ es holomorfa en $z$. Sobre un compacto $K\subset\mathbb C\setminus[1,\infty)$, $\lvert1-zt\rvert$ está acotado inferiormente por una constante positiva, de modo que $(1-zt)^{-a}$ está acotado y el integrando está dominado por una constante por $t^{\operatorname{Re}b-1}(1-t)^{\operatorname{Re}(c-b)-1}$, integrable. El [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro) da la holomorfía, y el teorema de identidad (cap. 4) que es la continuación de la serie. $\blacksquare$
+**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-euler).** Para $\lvert z\rvert<1$ y $t\in[0,1]$, $(1-zt)^{-a}=\sum_n\frac{(a)_n}{n!}z^nt^n$ (serie binomial, uniformemente convergente en $t$). Se integra término a término y se usa la beta: $\int_0^1t^{b+n-1}(1-t)^{c-b-1}dt=B(b+n,c-b)=\frac{\Gamma(b+n)\Gamma(c-b)}{\Gamma(c+n)}=B(b,c-b)\frac{(b)_n}{(c)_n}$, lo que reproduce los coeficientes de [(13.4)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-serie2f1) y da la igualdad. Para la holomorfía fuera del disco: si $z\in\mathbb C\setminus[1,\infty)$ y $t\in[0,1]$, $1-zt\notin(-\infty,0]$ (de lo contrario $zt\ge1$ real y $z\ge1/t\ge1$), así que $(1-zt)^{-a}$ es holomorfa en $z$. Sobre un compacto $K\subset\mathbb C\setminus[1,\infty)$, $\lvert1-zt\rvert$ está acotado inferiormente por una constante positiva, de modo que $(1-zt)^{-a}$ está acotado y el integrando está dominado por una constante por $t^{\operatorname{Re}b-1}(1-t)^{\operatorname{Re}(c-b)-1}$, integrable. El [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro) da la holomorfía, y el teorema de identidad (cap. 4) que es la continuación de la serie.
 
 ∎
 
@@ -6798,7 +6798,7 @@ Por último, la ecuación diferencial. Con el operador $\theta=z\,\frac d{dz}$, 
 
 **Proposición 13.13** (la ecuación hipergeométrica). $w={}_2F_1(a,b;c;z)$ cumple $z(1-z)\,w''+\bigl[c-(a+b+1)z\bigr]\,w'-ab\,w=0$ en $\lvert z\rvert<1$ (y, por continuación, en $\mathbb C\setminus[1,\infty)$).
 
-**Demostración · [Proposición 13.13](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-hiper).** $\theta z^n=nz^n$. Si $w=\sum c_nz^n$ con $c_{n+1}/c_n=\frac{(n+a)(n+b)}{(n+1)(n+c)}$, entonces $\theta(\theta+c-1)\,c_{n+1}z^{n+1}=(n+1)(n+c)\,c_{n+1}z^{n+1}=(n+a)(n+b)\,c_nz^{n+1}=z(\theta+a)(\theta+b)\,c_nz^n$; sumando en $n$ queda $\theta(\theta+c-1)w=z(\theta+a)(\theta+b)w$ (el término $n=0$ del lado izquierdo es $0$). Con $\theta=zD$: $\theta(\theta+c-1)=z^2D^2+czD$ y $z(\theta+a)(\theta+b)=z^3D^2+(a+b+1)z^2D+abz$; al igualar y dividir entre $z$ sale la ecuación. $\blacksquare$
+**Demostración · [Proposición 13.13](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-hiper).** $\theta z^n=nz^n$. Si $w=\sum c_nz^n$ con $c_{n+1}/c_n=\frac{(n+a)(n+b)}{(n+1)(n+c)}$, entonces $\theta(\theta+c-1)\,c_{n+1}z^{n+1}=(n+1)(n+c)\,c_{n+1}z^{n+1}=(n+a)(n+b)\,c_nz^{n+1}=z(\theta+a)(\theta+b)\,c_nz^n$; sumando en $n$ queda $\theta(\theta+c-1)w=z(\theta+a)(\theta+b)w$ (el término $n=0$ del lado izquierdo es $0$). Con $\theta=zD$: $\theta(\theta+c-1)=z^2D^2+czD$ y $z(\theta+a)(\theta+b)=z^3D^2+(a+b+1)z^2D+abz$; al igualar y dividir entre $z$ sale la ecuación.
 
 ∎
 
@@ -6822,7 +6822,7 @@ $$
 M(a,c,z)=\frac{\Gamma(c)}{\Gamma(a)\Gamma(c-a)}\int_0^1e^{zt}\,t^{a-1}(1-t)^{c-a-1}\,dt\qquad(z\in\mathbb C).\tag{13.6}
 $$
 
-**Demostración · [Teorema 13.15](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-kummer-int).** Se desarrolla $e^{zt}=\sum z^nt^n/n!$ (uniformemente en $t\in[0,1]$) y se integra término a término con la beta, como en el [Teorema 13.8](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-euler): $\int_0^1t^{a+n-1}(1-t)^{c-a-1}dt=B(a,c-a)\frac{(a)_n}{(c)_n}$. $\blacksquare$
+**Demostración · [Teorema 13.15](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-kummer-int).** Se desarrolla $e^{zt}=\sum z^nt^n/n!$ (uniformemente en $t\in[0,1]$) y se integra término a término con la beta, como en el [Teorema 13.8](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-euler): $\int_0^1t^{a+n-1}(1-t)^{c-a-1}dt=B(a,c-a)\frac{(a)_n}{(c)_n}$.
 
 ∎
 
@@ -6830,7 +6830,7 @@ Con $a=c$ queda $e^z$; con $a=1$, $c=2$, $M(1,2,z)=\sum z^n/(n+1)!=(e^z-1)/z$. Y
 
 **Proposición 13.16** (la confluencia). Si $\operatorname{Re}c>\operatorname{Re}a>0$, $\displaystyle\lim_{b\to+\infty}{}_2F_1\!\left(a,b;c;\frac zb\right)=M(a,c,z)$ para todo $z\in\mathbb C$.
 
-**Demostración · [Proposición 13.16](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-confluencia).** La serie es simétrica en $a$ y $b$, así que la integral de Euler también vale con ellos intercambiados: ${}_2F_1(a,b;c;w)=\frac{\Gamma(c)}{\Gamma(a)\Gamma(c-a)}\int_0^1t^{a-1}(1-t)^{c-a-1}(1-wt)^{-b}dt$. Con $w=z/b$ el factor $(1-zt/b)^{-b}$ tiende a $e^{zt}$ cuando $b\to\infty$ (porque $\ln(1-x)=-x+O(x^2)$) y, para $b\ge2\lvert z\rvert$, $\lvert(1-w t)^{-b}\rvert\le e^{2\lvert z\rvert t}\le e^{2\lvert z\rvert}$ (se usa $\ln(1-x)\ge-2x$ para $0\le x\le\frac12$). Convergencia dominada y [(13.6)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-kummer). $\blacksquare$
+**Demostración · [Proposición 13.16](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-confluencia).** La serie es simétrica en $a$ y $b$, así que la integral de Euler también vale con ellos intercambiados: ${}_2F_1(a,b;c;w)=\frac{\Gamma(c)}{\Gamma(a)\Gamma(c-a)}\int_0^1t^{a-1}(1-t)^{c-a-1}(1-wt)^{-b}dt$. Con $w=z/b$ el factor $(1-zt/b)^{-b}$ tiende a $e^{zt}$ cuando $b\to\infty$ (porque $\ln(1-x)=-x+O(x^2)$) y, para $b\ge2\lvert z\rvert$, $\lvert(1-w t)^{-b}\rvert\le e^{2\lvert z\rvert t}\le e^{2\lvert z\rvert}$ (se usa $\ln(1-x)\ge-2x$ para $0\le x\le\frac12$). Convergencia dominada y [(13.6)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-kummer).
 
 ∎
 
@@ -6838,7 +6838,7 @@ Se ve numéricamente con $a=1$, $c=2$, $z=1$: ${}_2F_1(1,b;2;\tfrac1b)=1{,}75686
 
 **Proposición 13.17** (la ecuación de Kummer). $M(a,c,z)$ resuelve $z\,w''+(c-z)\,w'-a\,w=0$.
 
-**Demostración · [Proposición 13.17](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-kummer).** La función $w_b(z)={}_2F_1(a,b;c;z/b)$ cumple, por la [Proposición 13.13](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-hiper) con $z/b$ en el lugar de $z$ y derivando respecto de $z$: $z\bigl(1-\tfrac zb\bigr)w''+\bigl[c-(a+1)\tfrac zb-z\bigr]w'-a\,w=0$. Los coeficientes y las derivadas de $w_b$ convergen uniformemente sobre compactos a los de $M$ (Weierstrass, cap. 7) y los términos con $1/b$ desaparecen. $\blacksquare$
+**Demostración · [Proposición 13.17](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-kummer).** La función $w_b(z)={}_2F_1(a,b;c;z/b)$ cumple, por la [Proposición 13.13](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-ecuacion-hiper) con $z/b$ en el lugar de $z$ y derivando respecto de $z$: $z\bigl(1-\tfrac zb\bigr)w''+\bigl[c-(a+1)\tfrac zb-z\bigr]w'-a\,w=0$. Los coeficientes y las derivadas de $w_b$ convergen uniformemente sobre compactos a los de $M$ (Weierstrass, cap. 7) y los términos con $1/b$ desaparecen.
 
 ∎
 
@@ -6876,7 +6876,7 @@ $$
 \Bigl\lvert\int_{A_R}F\,e^{st}ds\Bigr\rvert\le M(R)\,e^{ct}R\int_{\pi/2}^{3\pi/2}e^{Rt\cos\theta}d\theta=2M(R)\,e^{ct}R\int_0^{\pi/2}e^{-Rt\operatorname{sen}\varphi}d\varphi\le\frac{\pi\,M(R)\,e^{ct}}{t},
 $$
 
-donde se usó $\operatorname{sen}\varphi\ge2\varphi/\pi$ en $[0,\pi/2]$ (es el lema de Jordan del cap. 10, para el arco de la izquierda). Como $M(R)\to0$, el arco desaparece cuando $R\to\infty$ y queda [(13.8)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-inversion). $\blacksquare$
+donde se usó $\operatorname{sen}\varphi\ge2\varphi/\pi$ en $[0,\pi/2]$ (es el lema de Jordan del cap. 10, para el arco de la izquierda). Como $M(R)\to0$, el arco desaparece cuando $R\to\infty$ y queda [(13.8)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-inversion).
 
 ∎
 
@@ -6906,7 +6906,7 @@ Un resultado que se obtiene con el mismo método y reaparece abajo: cuando $F$ t
 
 **Proposición 13.21** (la inversa de s^(−z)). Para $\operatorname{Re}z>0$, $\mathcal L\!\left[\dfrac{t^{z-1}}{\Gamma(z)}\right](s)=s^{-z}$ si $\operatorname{Re}s>0$, y, con $H$ el lazo del [Teorema 13.4](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-hankel) centrado en el origen, $\dfrac1{2\pi i}\int_He^{st}s^{-z}\,ds=\dfrac{t^{z-1}}{\Gamma(z)}$ para $t>0$.
 
-**Demostración · [Proposición 13.21](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-potencia).** Lo primero es la definición de $\Gamma$ con el cambio $u=st$ en $\int_0^\infty t^{z-1}e^{-st}dt=\Gamma(z)s^{-z}$ (para $s>0$, y por identidad para $\operatorname{Re}s>0$). Lo segundo: con $u=st$ (un escalamiento positivo que deja igual la forma y la orientación de $H$), $ds=du/t$ y $s^{-z}=t^{z}u^{-z}$, la integral queda $t^{z-1}\cdot\frac1{2\pi i}\int_He^uu^{-z}du=t^{z-1}/\Gamma(z)$ por [(13.2)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-hankel). $\blacksquare$
+**Demostración · [Proposición 13.21](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-potencia).** Lo primero es la definición de $\Gamma$ con el cambio $u=st$ en $\int_0^\infty t^{z-1}e^{-st}dt=\Gamma(z)s^{-z}$ (para $s>0$, y por identidad para $\operatorname{Re}s>0$). Lo segundo: con $u=st$ (un escalamiento positivo que deja igual la forma y la orientación de $H$), $ds=du/t$ y $s^{-z}=t^{z}u^{-z}$, la integral queda $t^{z-1}\cdot\frac1{2\pi i}\int_He^uu^{-z}du=t^{z-1}/\Gamma(z)$ por [(13.2)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-hankel).
 
 ∎
 
@@ -6960,7 +6960,7 @@ $$
 
 La segunda integral es la primera con $t=e^w$: el camino viene de $+\infty$ por la recta $\operatorname{Im}w=-\pi$, sube por un segmento vertical y vuelve a $+\infty$ por la recta $\operatorname{Im}w=+\pi$.
 
-**Demostración · [Teorema 13.24](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-schlafli).** Se desarrolla $e^{-x/(2t)}=\sum_k\frac{(-x/2)^k}{k!}t^{-k}$: sobre $H$ (con la parte circular de radio $1$) $\lvert t^{-k}\rvert\le1$ y $e^{\frac x2t}$ decae como $e^{-\frac x2s}$ en los bordes, así que la serie está dominada por $e^{x/2}$ y puede integrarse término a término. Cada término es $\frac{(-x/2)^k}{k!}\frac1{2\pi i}\int_He^{\frac x2t}t^{-\nu-k-1}dt$ y, con $s=\frac x2t$ (escalamiento positivo, $H$ queda igual), $\frac1{2\pi i}\int_He^{\frac x2t}t^{-\nu-k-1}dt=\bigl(\frac x2\bigr)^{\nu+k}\frac1{2\pi i}\int_He^ss^{-(\nu+k+1)}ds=\frac{(x/2)^{\nu+k}}{\Gamma(\nu+k+1)}$ por [(13.2)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-hankel). La suma es [(13.9)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-serie-bessel). Para la segunda igualdad, $t=e^w$, $dt=e^wdw$, $t^{-\nu-1}=e^{-(\nu+1)w}$ y $\frac x2(t-1/t)=x\operatorname{senh}w$; el borde de abajo del lazo ($\arg t=-\pi$) es la recta $\operatorname{Im}w=-\pi$, el círculo es el segmento vertical y el borde de arriba, $\operatorname{Im}w=+\pi$. $\blacksquare$
+**Demostración · [Teorema 13.24](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-schlafli).** Se desarrolla $e^{-x/(2t)}=\sum_k\frac{(-x/2)^k}{k!}t^{-k}$: sobre $H$ (con la parte circular de radio $1$) $\lvert t^{-k}\rvert\le1$ y $e^{\frac x2t}$ decae como $e^{-\frac x2s}$ en los bordes, así que la serie está dominada por $e^{x/2}$ y puede integrarse término a término. Cada término es $\frac{(-x/2)^k}{k!}\frac1{2\pi i}\int_He^{\frac x2t}t^{-\nu-k-1}dt$ y, con $s=\frac x2t$ (escalamiento positivo, $H$ queda igual), $\frac1{2\pi i}\int_He^{\frac x2t}t^{-\nu-k-1}dt=\bigl(\frac x2\bigr)^{\nu+k}\frac1{2\pi i}\int_He^ss^{-(\nu+k+1)}ds=\frac{(x/2)^{\nu+k}}{\Gamma(\nu+k+1)}$ por [(13.2)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-hankel). La suma es [(13.9)](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#eq:vc13-serie-bessel). Para la segunda igualdad, $t=e^w$, $dt=e^wdw$, $t^{-\nu-1}=e^{-(\nu+1)w}$ y $\frac x2(t-1/t)=x\operatorname{senh}w$; el borde de abajo del lazo ($\arg t=-\pi$) es la recta $\operatorname{Im}w=-\pi$, el círculo es el segmento vertical y el borde de arriba, $\operatorname{Im}w=+\pi$.
 
 ∎
 
@@ -6984,7 +6984,7 @@ $$
 \bigl(x^2\partial_x^2+x\partial_x+x^2-\nu^2\bigr)\Phi=t^{-\nu-1}E\Bigl[\tfrac{x^2}4\bigl(t+\tfrac1t\bigr)^2+\tfrac x2\bigl(t-\tfrac1t\bigr)-\nu^2\Bigr]
 $$
 
-(se usa $\frac{x^2}4(t-\frac1t)^2+x^2=\frac{x^2}4(t+\frac1t)^2$). Por otro lado, con $a=\frac x2(t+\frac1t)$, $\ \frac d{dt}\bigl[E\,t^{-\nu}(a+\nu)\bigr]=t^{-\nu-1}E\,(a-\nu)(a+\nu)+t^{-\nu}E\,\frac x2(1-t^{-2})$, que es el mismo corchete, pues $(a-\nu)(a+\nu)=a^2-\nu^2$ y $t^{-\nu}\frac x2(1-t^{-2})=t^{-\nu-1}\frac x2(t-\frac1t)$. Entonces $x^2J_\nu''+xJ_\nu'+(x^2-\nu^2)J_\nu=\frac1{2\pi i}\int_H\frac d{dt}\bigl[E\,t^{-\nu}(a+\nu)\bigr]dt$, que vale la diferencia de los extremos del lazo, ambos en $-\infty$, donde $\lvert E\rvert=e^{-\frac x2(s-1/s)}\to0$. (Derivar bajo la integral es el [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro).) $\blacksquare$
+(se usa $\frac{x^2}4(t-\frac1t)^2+x^2=\frac{x^2}4(t+\frac1t)^2$). Por otro lado, con $a=\frac x2(t+\frac1t)$, $\ \frac d{dt}\bigl[E\,t^{-\nu}(a+\nu)\bigr]=t^{-\nu-1}E\,(a-\nu)(a+\nu)+t^{-\nu}E\,\frac x2(1-t^{-2})$, que es el mismo corchete, pues $(a-\nu)(a+\nu)=a^2-\nu^2$ y $t^{-\nu}\frac x2(1-t^{-2})=t^{-\nu-1}\frac x2(t-\frac1t)$. Entonces $x^2J_\nu''+xJ_\nu'+(x^2-\nu^2)J_\nu=\frac1{2\pi i}\int_H\frac d{dt}\bigl[E\,t^{-\nu}(a+\nu)\bigr]dt$, que vale la diferencia de los extremos del lazo, ambos en $-\infty$, donde $\lvert E\rvert=e^{-\frac x2(s-1/s)}\to0$. (Derivar bajo la integral es el [Teorema 13.1](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-parametro).)
 
 ∎
 
@@ -7129,7 +7129,7 @@ $$
 A=\tfrac1\pi\!\int_0^\pi\!\cos(\nu\theta-x\operatorname{sen}\theta)d\theta,\ B=\tfrac1\pi\!\int_0^\pi\!\operatorname{sen}(x\operatorname{sen}\theta-\nu\theta)d\theta,\ P=\!\int_0^\infty\!e^{\nu t-x\operatorname{senh}t}dt,\ Q=\!\int_0^\infty\!e^{-\nu t-x\operatorname{senh}t}dt
 $$
 
-queda $I_1=A+iB-\frac i\pi\bigl(P+e^{-i\nu\pi}Q\bigr)$, y $I_2=\overline{I_1}$ (con $x,\nu$ reales). Por otro lado, el camino de $\infty-\pi i$ a $-\infty$ seguido de $-\infty$ a $\infty+\pi i$ se deforma al de $J_\nu$ del [Teorema 13.24](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-schlafli) (los tramos sobre el eje real se cancelan y el resto son los tramos verticales y los brazos; por Cauchy el valor no cambia), luego $J_\nu=\frac12(I_1+I_2)=A-\frac{\operatorname{sen}\nu\pi}\pi Q$. Esto es la fórmula con cola de la práctica. La fórmula análoga de Neumann, $Y_\nu(x)=B-\frac1\pi\bigl(P+\cos\nu\pi\,Q\bigr)$ (DLMF §10.9), da $J_\nu+iY_\nu=I_1$, es decir $I_1=H^{(1)}_\nu$; y $I_2=\overline{I_1}=H^{(2)}_\nu$. $\blacksquare$
+queda $I_1=A+iB-\frac i\pi\bigl(P+e^{-i\nu\pi}Q\bigr)$, y $I_2=\overline{I_1}$ (con $x,\nu$ reales). Por otro lado, el camino de $\infty-\pi i$ a $-\infty$ seguido de $-\infty$ a $\infty+\pi i$ se deforma al de $J_\nu$ del [Teorema 13.24](https://aaramirez.github.io/mate-variable-compleja/13-representaciones-integrales.html#vc13-schlafli) (los tramos sobre el eje real se cancelan y el resto son los tramos verticales y los brazos; por Cauchy el valor no cambia), luego $J_\nu=\frac12(I_1+I_2)=A-\frac{\operatorname{sen}\nu\pi}\pi Q$. Esto es la fórmula con cola de la práctica. La fórmula análoga de Neumann, $Y_\nu(x)=B-\frac1\pi\bigl(P+\cos\nu\pi\,Q\bigr)$ (DLMF §10.9), da $J_\nu+iY_\nu=I_1$, es decir $I_1=H^{(1)}_\nu$; y $I_2=\overline{I_1}=H^{(2)}_\nu$.
 
 ∎
 
@@ -7289,7 +7289,7 @@ La diferencia con una serie convergente es qué se hace crecer. En una serie de 
 
 **Proposición 14.2** (unicidad). Si $f\sim\sum a_nx^{-n}$ y $f\sim\sum b_nx^{-n}$, entonces $a_n=b_n$ para todo $n$. Los desarrollos asintóticos se suman y se multiplican como series formales, y se integran término a término.
 
-**Demostración · [Proposición 14.2](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-unicidad).** Sea $m$ el primer índice con $a_m\ne b_m$ y $d_m$ su diferencia. Por [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def), $x^m(f-S_m^a)\to0$ y $x^m(f-S_m^b)\to0$; al restar, $x^m(S_m^b-S_m^a)\to0$. Pero los términos de orden menor que $m$ coinciden, y entonces esa diferencia vale $-d_m$, constante y no nula: contradicción. Las demás afirmaciones son cuentas con $o(x^{-N})$ (ejercicio 3). $\blacksquare$
+**Demostración · [Proposición 14.2](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-unicidad).** Sea $m$ el primer índice con $a_m\ne b_m$ y $d_m$ su diferencia. Por [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def), $x^m(f-S_m^a)\to0$ y $x^m(f-S_m^b)\to0$; al restar, $x^m(S_m^b-S_m^a)\to0$. Pero los términos de orden menor que $m$ coinciden, y entonces esa diferencia vale $-d_m$, constante y no nula: contradicción. Las demás afirmaciones son cuentas con $o(x^{-N})$ (ejercicio 3).
 
 ∎
 
@@ -7323,7 +7323,7 @@ $$
 0<(-1)^{N+1}R_N<x^{-N-1}\int_0^\infty e^{-s}s^{N+1}ds=(N+1)!/x^{N+1}.
 $$
 
-Entonces $x^N\lvert R_N\rvert<(N+1)!/x\to0$: se cumple [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def). La divergencia es el criterio del cociente (*ratio test*): $\lvert a_{n+1}/a_n\rvert=(n+1)/x\to\infty$. $\blacksquare$
+Entonces $x^N\lvert R_N\rvert<(N+1)!/x\to0$: se cumple [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def). La divergencia es el criterio del cociente (*ratio test*): $\lvert a_{n+1}/a_n\rvert=(n+1)/x\to\infty$.
 
 ∎
 
@@ -7349,7 +7349,7 @@ $$
 \lvert R_{N-1}(x)\rvert+\lvert R_N(x)\rvert=t_N=N!/x^N.
 $$
 
-**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-dos-restos).** Como $g=S_{N-1}+R_{N-1}=S_N+R_N$ y $S_N-S_{N-1}=(-1)^Nt_N$, se tiene $R_{N-1}-R_N=(-1)^Nt_N$. Por la proposición del resto, $(-1)^NR_{N-1}>0$ y $(-1)^{N+1}R_N>0$: tienen signos opuestos, y la resta de dos números de signos opuestos suma sus módulos. $\blacksquare$
+**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-dos-restos).** Como $g=S_{N-1}+R_{N-1}=S_N+R_N$ y $S_N-S_{N-1}=(-1)^Nt_N$, se tiene $R_{N-1}-R_N=(-1)^Nt_N$. Por la proposición del resto, $(-1)^NR_{N-1}>0$ y $(-1)^{N+1}R_N>0$: tienen signos opuestos, y la resta de dos números de signos opuestos suma sus módulos.
 
 ∎
 
@@ -7416,7 +7416,7 @@ $$
 \big\lvert\int_{-\delta}^{\delta}g\,e^{\lambda h}-g(0)J_\delta\big\rvert\le\varepsilon\lvert g(0)\rvert\sqrt{2\pi/(\lambda(A-\varepsilon))}.
 $$
 
-Se divide todo por $g(0)\sqrt{2\pi/(\lambda A)}$: las colas y la parte lejana del máximo tienden a $0$, y el cociente queda entre $\sqrt{A/(A+\varepsilon)}-\varepsilon'$ y $\sqrt{A/(A-\varepsilon)}(1+\varepsilon)$ para $\lambda$ grande, con $\varepsilon'\to0$. Como $\varepsilon$ es arbitrario, el cociente tiende a $1$. $\blacksquare$
+Se divide todo por $g(0)\sqrt{2\pi/(\lambda A)}$: las colas y la parte lejana del máximo tienden a $0$, y el cociente queda entre $\sqrt{A/(A+\varepsilon)}-\varepsilon'$ y $\sqrt{A/(A-\varepsilon)}(1+\varepsilon)$ para $\lambda$ grande, con $\varepsilon'\to0$. Como $\varepsilon$ es arbitrario, el cociente tiende a $1$.
 
 ∎
 
@@ -7468,7 +7468,7 @@ $$
 \nabla v=(-u_y,u_x)=(\operatorname{Im}f',\operatorname{Re}f').
 $$
 
-Así $\nabla u\cdot\nabla v=0$: $\nabla u$ es tangente a las curvas de nivel de $v$, y $\lvert\nabla u\rvert=\lvert f'\rvert\ne0$. Si se avanza sobre la curva con velocidad unitaria en la dirección de $\nabla u$ (o de $-\nabla u$), $u$ crece (o decrece) con velocidad $\lvert f'\rvert$, el máximo que permite la desigualdad de Cauchy-Schwarz entre todas las direcciones. $\blacksquare$
+Así $\nabla u\cdot\nabla v=0$: $\nabla u$ es tangente a las curvas de nivel de $v$, y $\lvert\nabla u\rvert=\lvert f'\rvert\ne0$. Si se avanza sobre la curva con velocidad unitaria en la dirección de $\nabla u$ (o de $-\nabla u$), $u$ crece (o decrece) con velocidad $\lvert f'\rvert$, el máximo que permite la desigualdad de Cauchy-Schwarz entre todas las direcciones.
 
 ∎
 
@@ -7504,7 +7504,7 @@ $$
 \varepsilon\lvert g(z_0)\rvert\sqrt{\tfrac{\pi}{\lambda(a-\varepsilon)}}\quad\text{y}\quad\lvert g(z_0)\rvert\,\lambda\varepsilon\,\tfrac{\sqrt\pi}{2\,(\lambda(a-\varepsilon))^{3/2}},
 $$
 
-ambas $O(\varepsilon\lambda^{-1/2})$. El resto de $C$ aporta $O(e^{-\lambda\eta})$ como en el teorema de Laplace, y la cola de $\int_{\mathbb R}e^{-\lambda\kappa s^2}ds=\sqrt{\pi/(\lambda\kappa)}$ (raíz principal, $\operatorname{Re}\kappa>0$) también. Queda $g(z_0)\,e^{i\alpha}\sqrt{\pi/(\lambda\kappa)}\,(1+O(\varepsilon))$. Ahora $\arg\kappa\equiv2(\alpha-\varphi)\pmod{2\pi}$ porque $\arg f''=\pi-2\varphi$, y como $\lvert\alpha-\varphi\rvert<\pi/4$ la raíz principal es $\sqrt\kappa=\sqrt{\lvert f''\rvert/2}\,e^{i(\alpha-\varphi)}$: $e^{i\alpha}\sqrt{\pi/\kappa}=e^{i\varphi}\sqrt{2\pi/\lvert f''\rvert}$. Con $\varepsilon\to0$ sale [(14.6)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-silla). $\blacksquare$
+ambas $O(\varepsilon\lambda^{-1/2})$. El resto de $C$ aporta $O(e^{-\lambda\eta})$ como en el teorema de Laplace, y la cola de $\int_{\mathbb R}e^{-\lambda\kappa s^2}ds=\sqrt{\pi/(\lambda\kappa)}$ (raíz principal, $\operatorname{Re}\kappa>0$) también. Queda $g(z_0)\,e^{i\alpha}\sqrt{\pi/(\lambda\kappa)}\,(1+O(\varepsilon))$. Ahora $\arg\kappa\equiv2(\alpha-\varphi)\pmod{2\pi}$ porque $\arg f''=\pi-2\varphi$, y como $\lvert\alpha-\varphi\rvert<\pi/4$ la raíz principal es $\sqrt\kappa=\sqrt{\lvert f''\rvert/2}\,e^{i(\alpha-\varphi)}$: $e^{i\alpha}\sqrt{\pi/\kappa}=e^{i\varphi}\sqrt{2\pi/\lvert f''\rvert}$. Con $\varepsilon\to0$ sale [(14.6)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-silla).
 
 ∎
 
@@ -7554,7 +7554,7 @@ $$
 \big\lvert\int_{-\delta}^{\delta}(G_e-G(0))e^{-\lambda u^2}\big\rvert\le\frac M2\cdot\frac{\sqrt\pi}{2\lambda^{3/2}}=\frac M{4\lambda}\sqrt{\frac\pi\lambda}.
 $$
 
-Falta la cola, $G(0)\big(\int_{\mathbb R}-\int_{-\delta}^{\delta}\big)e^{-\lambda u^2}du$, de módulo $\le\lvert G(0)\rvert\,e^{-\lambda\delta^2}/(\lambda\delta)$ porque $\int_\delta^\infty e^{-\lambda u^2}du\le e^{-\lambda\delta^2}/(2\lambda\delta)$. $\blacksquare$
+Falta la cola, $G(0)\big(\int_{\mathbb R}-\int_{-\delta}^{\delta}\big)e^{-\lambda u^2}du$, de módulo $\le\lvert G(0)\rvert\,e^{-\lambda\delta^2}/(\lambda\delta)$ porque $\int_\delta^\infty e^{-\lambda u^2}du\le e^{-\lambda\delta^2}/(2\lambda\delta)$.
 
 ∎
 
@@ -7606,7 +7606,7 @@ $$
 \Gamma(z)\sim z^ze^{-z}e^{-i\theta/2}\sqrt{2\pi/\lambda}=z^ze^{-z}\sqrt{2\pi/z},
 $$
 
-pues $\sqrt z=\sqrt\lambda\,e^{i\theta/2}$. $\blacksquare$
+pues $\sqrt z=\sqrt\lambda\,e^{i\theta/2}$.
 
 ∎
 
@@ -7745,7 +7745,7 @@ $$
 \int e^{x\operatorname{senh}w-\nu w}dw\sim e^{-i\nu\pi/2}\,e^{ix}\,e^{i\pi/4}\sqrt{\frac{2\pi}x}.
 $$
 
-Al multiplicar por $1/(\pi i)=e^{-i\pi/2}/\pi$ queda $\frac1\pi\sqrt{2\pi/x}\,e^{i(x-\nu\pi/2+\pi/4-\pi/2)}=\sqrt{2/(\pi x)}\,e^{i\omega}$. Para $x$ y $\nu$ reales, $J_\nu$ e $Y_\nu$ son reales y $H^{(1)}_\nu=J_\nu+iY_\nu$: son su parte real y su parte imaginaria. Como $f$ y $g$ son enteras, la estimación del resto de la sección 5 da un error relativo $O(1/x)$ en $H^{(1)}_\nu$, o sea absoluto $O(x^{-3/2})$ en cada parte. $\blacksquare$
+Al multiplicar por $1/(\pi i)=e^{-i\pi/2}/\pi$ queda $\frac1\pi\sqrt{2\pi/x}\,e^{i(x-\nu\pi/2+\pi/4-\pi/2)}=\sqrt{2/(\pi x)}\,e^{i\omega}$. Para $x$ y $\nu$ reales, $J_\nu$ e $Y_\nu$ son reales y $H^{(1)}_\nu=J_\nu+iY_\nu$: son su parte real y su parte imaginaria. Como $f$ y $g$ son enteras, la estimación del resto de la sección 5 da un error relativo $O(1/x)$ en $H^{(1)}_\nu$, o sea absoluto $O(x^{-3/2})$ en cada parte.
 
 ∎
 

@@ -35,7 +35,7 @@ $$
 \oint_\gamma\frac{dz}{z(z-2)}=\pi i\,(n_2-n_0) .\tag{8.1}
 $$
 
-**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-hilo).** Por las fracciones simples, la integral es $\frac12\oint_\gamma\frac{dz}{z-2}-\frac12\oint_\gamma\frac{dz}{z}$, y por la definición del índice, $\oint_\gamma\frac{dz}{z-a}=2\pi i\,n(\gamma,a)$. Queda $\frac12\,2\pi i\,n_2-\frac12\,2\pi i\,n_0$. $\blacksquare$
+**Demostración · [Proposición 8.2](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-hilo).** Por las fracciones simples, la integral es $\frac12\oint_\gamma\frac{dz}{z-2}-\frac12\oint_\gamma\frac{dz}{z}$, y por la definición del índice, $\oint_\gamma\frac{dz}{z-a}=2\pi i\,n(\gamma,a)$. Queda $\frac12\,2\pi i\,n_2-\frac12\,2\pi i\,n_0$.
 
 ∎
 
@@ -67,7 +67,7 @@ El ejemplo que más se usa es el de cortar un rectángulo. Si $R=[a,b]\times[c,d
 
 **Lema 8.4** (los lados comunes se cancelan). Con ese corte, $\partial R_1+\partial R_2=\partial R$ como cadenas.
 
-**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-rectangulos).** El lado de abajo de $R$ es la suma de los de abajo de $R_1$ y $R_2$ (propiedad de partir un camino), y lo mismo el de arriba; el lado izquierdo de $R$ es el de $R_1$ y el derecho el de $R_2$. Queda el lado $x=t$: en $\partial R_1$ se recorre hacia arriba, y en $\partial R_2$, hacia abajo. Como $\int_{\gamma^-}f\,dz=-\int_\gamma f\,dz$, las dos integrales se cancelan para toda $f$ continua. $\blacksquare$
+**Demostración · [Lema 8.4](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-rectangulos).** El lado de abajo de $R$ es la suma de los de abajo de $R_1$ y $R_2$ (propiedad de partir un camino), y lo mismo el de arriba; el lado izquierdo de $R$ es el de $R_1$ y el derecho el de $R_2$. Queda el lado $x=t$: en $\partial R_1$ se recorre hacia arriba, y en $\partial R_2$, hacia abajo. Como $\int_{\gamma^-}f\,dz=-\int_\gamma f\,dz$, las dos integrales se cancelan para toda $f$ continua.
 
 ∎
 
@@ -101,7 +101,7 @@ El caso que el cap. 6 ya cubría es el de un disco.
 
 **Proposición 8.6** (en un disco todo ciclo es homólogo a cero). Si $\Omega=D(c,r)$ y $\Gamma$ es un ciclo en $\Omega$, entonces $\Gamma\sim0$.
 
-**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-disco).** Sea $a\notin\Omega$. El conjunto $\mathbb C\setminus D(c,r)$ es conexo, no acotado y no toca a $\Gamma^*\subset\Omega$, así que está contenido en una sola componente conexa de $\mathbb C\setminus\Gamma^*$, y esa es la no acotada. Por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) el índice de cada camino cerrado es constante en esa componente y vale $0$ ahí; sumando sobre los caminos de $\Gamma$, $n(\Gamma,a)=0$. $\blacksquare$
+**Demostración · [Proposición 8.6](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-disco).** Sea $a\notin\Omega$. El conjunto $\mathbb C\setminus D(c,r)$ es conexo, no acotado y no toca a $\Gamma^*\subset\Omega$, así que está contenido en una sola componente conexa de $\mathbb C\setminus\Gamma^*$, y esa es la no acotada. Por el [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html) el índice de cada camino cerrado es constante en esa componente y vale $0$ ahí; sumando sobre los caminos de $\Gamma$, $n(\Gamma,a)=0$.
 
 ∎
 
@@ -141,7 +141,7 @@ $$
 \oint_{\partial T}F(z)\,dz=\int_\gamma\Bigl(\oint_{\partial T}\varphi(z,w)\,dz\Bigr)dw=0 ,
 $$
 
-porque para cada $w$ la función $\varphi(\cdot,w)$ es holomorfa en el disco y el teorema de Cauchy en un disco ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)) da $0$ en el paréntesis. Por el teorema de Morera del cap. 6, $F$ es holomorfa en $D(z_0,\rho)$. $\blacksquare$
+porque para cada $w$ la función $\varphi(\cdot,w)$ es holomorfa en el disco y el teorema de Cauchy en un disco ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)) da $0$ en el paréntesis. Por el teorema de Morera del cap. 6, $F$ es holomorfa en $D(z_0,\rho)$.
 
 ∎
 
@@ -155,7 +155,7 @@ $$
 
 es holomorfa en $\mathbb C\setminus\gamma^*$, y $F^{(k)}(z)=k!\int_\gamma\frac{g(w)}{(w-z)^{k+1}}\,dw$ para todo $k\ge0$.
 
-**Demostración · [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo).** $\varphi(z,w)=g(w)/(w-z)$ es continua en $(\mathbb C\setminus\gamma^*)\times\gamma^*$ y holomorfa en $z$, y el teorema da la holomorfía. Para las derivadas, sea $z\notin\gamma^*$, $\delta=\operatorname{dist}(z,\gamma^*)$ y $\lvert h\rvert<\delta/2$. Con $x=w-z$ se verifica $x^{-k}-(x-h)^{-k}=-h\,k\int_0^1(x-sh)^{-k-1}ds$, de modo que $\frac{(x-h)^{-k}-x^{-k}}{h}\to kx^{-k-1}$ cuando $h\to0$, uniformemente en $w\in\gamma^*$ (allí $\lvert x\rvert\ge\delta$ y $\lvert x-sh\rvert\ge\delta/2$). Como $g$ está acotada en $\gamma^*$, se puede pasar al límite bajo la integral en $\frac{G_k(z+h)-G_k(z)}{h}$ con $G_k(z)=\int_\gamma g(w)(w-z)^{-k}dw$ y queda $G_k'=k\,G_{k+1}$. Por inducción, $F=G_1$ y $F^{(k)}=k!\,G_{k+1}$. $\blacksquare$
+**Demostración · [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo).** $\varphi(z,w)=g(w)/(w-z)$ es continua en $(\mathbb C\setminus\gamma^*)\times\gamma^*$ y holomorfa en $z$, y el teorema da la holomorfía. Para las derivadas, sea $z\notin\gamma^*$, $\delta=\operatorname{dist}(z,\gamma^*)$ y $\lvert h\rvert<\delta/2$. Con $x=w-z$ se verifica $x^{-k}-(x-h)^{-k}=-h\,k\int_0^1(x-sh)^{-k-1}ds$, de modo que $\frac{(x-h)^{-k}-x^{-k}}{h}\to kx^{-k-1}$ cuando $h\to0$, uniformemente en $w\in\gamma^*$ (allí $\lvert x\rvert\ge\delta$ y $\lvert x-sh\rvert\ge\delta/2$). Como $g$ está acotada en $\gamma^*$, se puede pasar al límite bajo la integral en $\frac{G_k(z+h)-G_k(z)}{h}$ con $G_k(z)=\int_\gamma g(w)(w-z)^{-k}dw$ y queda $G_k'=k\,G_{k+1}$. Por inducción, $F=G_1$ y $F^{(k)}=k!\,G_{k+1}$.
 
 ∎
 
@@ -187,7 +187,7 @@ $$
 g(z,w)=\int_0^1f'\bigl(w+t(z-w)\bigr)\,dt .\tag{8.6}
 $$
 
-La derivada $f'$ es continua (es holomorfa, por el cap. 7), y una integral sobre $[0,1]$ de una función continua en $(t,z,w)$ es continua en $(z,w)$. $\blacksquare$
+La derivada $f'$ es continua (es holomorfa, por el cap. 7), y una integral sobre $[0,1]$ de una función continua en $(t,z,w)$ es continua en $(z,w)$.
 
 ∎
 
@@ -211,7 +211,7 @@ $$
 0=n(\Gamma,a)F(a)=\frac1{2\pi i}\int_\Gamma\frac{(w-a)f(w)}{w-a}\,dw=\frac1{2\pi i}\int_\Gamma f(w)\,dw .
 $$
 
-*(b).* En el abierto $\Omega\setminus\Gamma^*$, $n(\Gamma,\cdot)$ es localmente constante ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que la derivada $k$-ésima del lado izquierdo de [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula) es $n(\Gamma,a)f^{(k)}(a)$. El lado derecho es una integral de tipo Cauchy con $g=f/(2\pi i)$ sobre $\Gamma$, cuya derivada $k$-ésima, por el [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo), es $\frac{k!}{2\pi i}\int_\Gamma f(w)(w-a)^{-k-1}dw$. $\blacksquare$
+*(b).* En el abierto $\Omega\setminus\Gamma^*$, $n(\Gamma,\cdot)$ es localmente constante ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que la derivada $k$-ésima del lado izquierdo de [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula) es $n(\Gamma,a)f^{(k)}(a)$. El lado derecho es una integral de tipo Cauchy con $g=f/(2\pi i)$ sobre $\Gamma$, cuya derivada $k$-ésima, por el [Corolario 8.8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-cauchy-tipo), es $\frac{k!}{2\pi i}\int_\Gamma f(w)(w-a)^{-k-1}dw$.
 
 ∎
 
@@ -219,7 +219,7 @@ De (a) sale lo que le da el nombre al capítulo: lo único que importa es la cla
 
 **Corolario 8.13** (invariancia por homología). Si $\Gamma_0$ y $\Gamma_1$ son ciclos homólogos en $\Omega$ y $f$ es holomorfa en $\Omega$, entonces $\int_{\Gamma_0}f\,dz=\int_{\Gamma_1}f\,dz$.
 
-**Demostración · [Corolario 8.13](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-invariancia).** $\Gamma_0-\Gamma_1\sim0$, y por el [Teorema 8.12](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-homologico) (a) y la linealidad, $\int_{\Gamma_0}f-\int_{\Gamma_1}f=\int_{\Gamma_0-\Gamma_1}f=0$. $\blacksquare$
+**Demostración · [Corolario 8.13](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-invariancia).** $\Gamma_0-\Gamma_1\sim0$, y por el [Teorema 8.12](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-homologico) (a) y la linealidad, $\int_{\Gamma_0}f-\int_{\Gamma_1}f=\int_{\Gamma_0-\Gamma_1}f=0$.
 
 ∎
 
@@ -388,7 +388,7 @@ $$
 0=h(a)=\frac1{2\pi i}\int_\Gamma\frac{f(w)}{w-a}\,dw-f(a)\,n(\Gamma,a) ,
 $$
 
-que es la fórmula [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula). $\blacksquare$
+que es la fórmula [(8.7)](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#eq:vc08-formula).
 
 ∎
 
@@ -414,7 +414,7 @@ Es la definición que usan las demostraciones; las otras (todo camino cerrado es
 
 **Lema 8.16** (complemento sin partes acotadas). Si toda componente conexa de $\mathbb C\setminus\Omega$ es no acotada, $\Omega$ es simplemente conexa.
 
-**Demostración · [Lema 8.16](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-complemento).** Sea $a\notin\Omega$ y $K$ su componente conexa en $\mathbb C\setminus\Omega$, no acotada. Si $\gamma$ es un ciclo en $\Omega$, $K$ es conexo, no toca a $\gamma^*\subset\Omega$ y no es acotado: está en la componente no acotada de $\mathbb C\setminus\gamma^*$, donde el índice vale $0$. $\blacksquare$
+**Demostración · [Lema 8.16](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html#vc08-complemento).** Sea $a\notin\Omega$ y $K$ su componente conexa en $\mathbb C\setminus\Omega$, no acotada. Si $\gamma$ es un ciclo en $\Omega$, $K$ es conexo, no toca a $\gamma^*\subset\Omega$ y no es acotado: está en la componente no acotada de $\mathbb C\setminus\gamma^*$, donde el índice vale $0$.
 
 ∎
 
@@ -438,7 +438,7 @@ $$
 
 cuyo módulo, por la estimación ML, es a lo más $\sup_{w\in[z,z+h]}\lvert f(w)-f(z)\rvert\to0$ por la continuidad de $f$. Entonces $F'=f$.
 
-(c) $f'/f$ es holomorfa en $\Omega$ (el denominador no se anula), y por (b) tiene una primitiva $G$. Entonces $\bigl(fe^{-G}\bigr)'=f'e^{-G}-fG'e^{-G}=0$, de modo que $fe^{-G}$ es constante en la región, igual a $c\ne0$. Si $c=e^{c_0}$, $g=G+c_0$ cumple $e^g=f$. Para las raíces, $h=e^{g/n}$ da $h^n=e^g=f$. $\blacksquare$
+(c) $f'/f$ es holomorfa en $\Omega$ (el denominador no se anula), y por (b) tiene una primitiva $G$. Entonces $\bigl(fe^{-G}\bigr)'=f'e^{-G}-fG'e^{-G}=0$, de modo que $fe^{-G}$ es constante en la región, igual a $c\ne0$. Si $c=e^{c_0}$, $g=G+c_0$ cumple $e^g=f$. Para las raíces, $h=e^{g/n}$ da $h^n=e^g=f$.
 
 ∎
 

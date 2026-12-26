@@ -37,7 +37,7 @@ La diferencia con una serie convergente es qué se hace crecer. En una serie de 
 
 **Proposición 14.2** (unicidad). Si $f\sim\sum a_nx^{-n}$ y $f\sim\sum b_nx^{-n}$, entonces $a_n=b_n$ para todo $n$. Los desarrollos asintóticos se suman y se multiplican como series formales, y se integran término a término.
 
-**Demostración · [Proposición 14.2](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-unicidad).** Sea $m$ el primer índice con $a_m\ne b_m$ y $d_m$ su diferencia. Por [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def), $x^m(f-S_m^a)\to0$ y $x^m(f-S_m^b)\to0$; al restar, $x^m(S_m^b-S_m^a)\to0$. Pero los términos de orden menor que $m$ coinciden, y entonces esa diferencia vale $-d_m$, constante y no nula: contradicción. Las demás afirmaciones son cuentas con $o(x^{-N})$ (ejercicio 3). $\blacksquare$
+**Demostración · [Proposición 14.2](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-unicidad).** Sea $m$ el primer índice con $a_m\ne b_m$ y $d_m$ su diferencia. Por [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def), $x^m(f-S_m^a)\to0$ y $x^m(f-S_m^b)\to0$; al restar, $x^m(S_m^b-S_m^a)\to0$. Pero los términos de orden menor que $m$ coinciden, y entonces esa diferencia vale $-d_m$, constante y no nula: contradicción. Las demás afirmaciones son cuentas con $o(x^{-N})$ (ejercicio 3).
 
 ∎
 
@@ -71,7 +71,7 @@ $$
 0<(-1)^{N+1}R_N<x^{-N-1}\int_0^\infty e^{-s}s^{N+1}ds=(N+1)!/x^{N+1}.
 $$
 
-Entonces $x^N\lvert R_N\rvert<(N+1)!/x\to0$: se cumple [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def). La divergencia es el criterio del cociente (*ratio test*): $\lvert a_{n+1}/a_n\rvert=(n+1)/x\to\infty$. $\blacksquare$
+Entonces $x^N\lvert R_N\rvert<(N+1)!/x\to0$: se cumple [(14.1)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-def). La divergencia es el criterio del cociente (*ratio test*): $\lvert a_{n+1}/a_n\rvert=(n+1)/x\to\infty$.
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 \lvert R_{N-1}(x)\rvert+\lvert R_N(x)\rvert=t_N=N!/x^N.
 $$
 
-**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-dos-restos).** Como $g=S_{N-1}+R_{N-1}=S_N+R_N$ y $S_N-S_{N-1}=(-1)^Nt_N$, se tiene $R_{N-1}-R_N=(-1)^Nt_N$. Por la proposición del resto, $(-1)^NR_{N-1}>0$ y $(-1)^{N+1}R_N>0$: tienen signos opuestos, y la resta de dos números de signos opuestos suma sus módulos. $\blacksquare$
+**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#vc14-dos-restos).** Como $g=S_{N-1}+R_{N-1}=S_N+R_N$ y $S_N-S_{N-1}=(-1)^Nt_N$, se tiene $R_{N-1}-R_N=(-1)^Nt_N$. Por la proposición del resto, $(-1)^NR_{N-1}>0$ y $(-1)^{N+1}R_N>0$: tienen signos opuestos, y la resta de dos números de signos opuestos suma sus módulos.
 
 ∎
 
@@ -164,7 +164,7 @@ $$
 \big\lvert\int_{-\delta}^{\delta}g\,e^{\lambda h}-g(0)J_\delta\big\rvert\le\varepsilon\lvert g(0)\rvert\sqrt{2\pi/(\lambda(A-\varepsilon))}.
 $$
 
-Se divide todo por $g(0)\sqrt{2\pi/(\lambda A)}$: las colas y la parte lejana del máximo tienden a $0$, y el cociente queda entre $\sqrt{A/(A+\varepsilon)}-\varepsilon'$ y $\sqrt{A/(A-\varepsilon)}(1+\varepsilon)$ para $\lambda$ grande, con $\varepsilon'\to0$. Como $\varepsilon$ es arbitrario, el cociente tiende a $1$. $\blacksquare$
+Se divide todo por $g(0)\sqrt{2\pi/(\lambda A)}$: las colas y la parte lejana del máximo tienden a $0$, y el cociente queda entre $\sqrt{A/(A+\varepsilon)}-\varepsilon'$ y $\sqrt{A/(A-\varepsilon)}(1+\varepsilon)$ para $\lambda$ grande, con $\varepsilon'\to0$. Como $\varepsilon$ es arbitrario, el cociente tiende a $1$.
 
 ∎
 
@@ -216,7 +216,7 @@ $$
 \nabla v=(-u_y,u_x)=(\operatorname{Im}f',\operatorname{Re}f').
 $$
 
-Así $\nabla u\cdot\nabla v=0$: $\nabla u$ es tangente a las curvas de nivel de $v$, y $\lvert\nabla u\rvert=\lvert f'\rvert\ne0$. Si se avanza sobre la curva con velocidad unitaria en la dirección de $\nabla u$ (o de $-\nabla u$), $u$ crece (o decrece) con velocidad $\lvert f'\rvert$, el máximo que permite la desigualdad de Cauchy-Schwarz entre todas las direcciones. $\blacksquare$
+Así $\nabla u\cdot\nabla v=0$: $\nabla u$ es tangente a las curvas de nivel de $v$, y $\lvert\nabla u\rvert=\lvert f'\rvert\ne0$. Si se avanza sobre la curva con velocidad unitaria en la dirección de $\nabla u$ (o de $-\nabla u$), $u$ crece (o decrece) con velocidad $\lvert f'\rvert$, el máximo que permite la desigualdad de Cauchy-Schwarz entre todas las direcciones.
 
 ∎
 
@@ -252,7 +252,7 @@ $$
 \varepsilon\lvert g(z_0)\rvert\sqrt{\tfrac{\pi}{\lambda(a-\varepsilon)}}\quad\text{y}\quad\lvert g(z_0)\rvert\,\lambda\varepsilon\,\tfrac{\sqrt\pi}{2\,(\lambda(a-\varepsilon))^{3/2}},
 $$
 
-ambas $O(\varepsilon\lambda^{-1/2})$. El resto de $C$ aporta $O(e^{-\lambda\eta})$ como en el teorema de Laplace, y la cola de $\int_{\mathbb R}e^{-\lambda\kappa s^2}ds=\sqrt{\pi/(\lambda\kappa)}$ (raíz principal, $\operatorname{Re}\kappa>0$) también. Queda $g(z_0)\,e^{i\alpha}\sqrt{\pi/(\lambda\kappa)}\,(1+O(\varepsilon))$. Ahora $\arg\kappa\equiv2(\alpha-\varphi)\pmod{2\pi}$ porque $\arg f''=\pi-2\varphi$, y como $\lvert\alpha-\varphi\rvert<\pi/4$ la raíz principal es $\sqrt\kappa=\sqrt{\lvert f''\rvert/2}\,e^{i(\alpha-\varphi)}$: $e^{i\alpha}\sqrt{\pi/\kappa}=e^{i\varphi}\sqrt{2\pi/\lvert f''\rvert}$. Con $\varepsilon\to0$ sale [(14.6)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-silla). $\blacksquare$
+ambas $O(\varepsilon\lambda^{-1/2})$. El resto de $C$ aporta $O(e^{-\lambda\eta})$ como en el teorema de Laplace, y la cola de $\int_{\mathbb R}e^{-\lambda\kappa s^2}ds=\sqrt{\pi/(\lambda\kappa)}$ (raíz principal, $\operatorname{Re}\kappa>0$) también. Queda $g(z_0)\,e^{i\alpha}\sqrt{\pi/(\lambda\kappa)}\,(1+O(\varepsilon))$. Ahora $\arg\kappa\equiv2(\alpha-\varphi)\pmod{2\pi}$ porque $\arg f''=\pi-2\varphi$, y como $\lvert\alpha-\varphi\rvert<\pi/4$ la raíz principal es $\sqrt\kappa=\sqrt{\lvert f''\rvert/2}\,e^{i(\alpha-\varphi)}$: $e^{i\alpha}\sqrt{\pi/\kappa}=e^{i\varphi}\sqrt{2\pi/\lvert f''\rvert}$. Con $\varepsilon\to0$ sale [(14.6)](https://aaramirez.github.io/mate-variable-compleja/14-series-asintoticas.html#eq:vc14-silla).
 
 ∎
 
@@ -302,7 +302,7 @@ $$
 \big\lvert\int_{-\delta}^{\delta}(G_e-G(0))e^{-\lambda u^2}\big\rvert\le\frac M2\cdot\frac{\sqrt\pi}{2\lambda^{3/2}}=\frac M{4\lambda}\sqrt{\frac\pi\lambda}.
 $$
 
-Falta la cola, $G(0)\big(\int_{\mathbb R}-\int_{-\delta}^{\delta}\big)e^{-\lambda u^2}du$, de módulo $\le\lvert G(0)\rvert\,e^{-\lambda\delta^2}/(\lambda\delta)$ porque $\int_\delta^\infty e^{-\lambda u^2}du\le e^{-\lambda\delta^2}/(2\lambda\delta)$. $\blacksquare$
+Falta la cola, $G(0)\big(\int_{\mathbb R}-\int_{-\delta}^{\delta}\big)e^{-\lambda u^2}du$, de módulo $\le\lvert G(0)\rvert\,e^{-\lambda\delta^2}/(\lambda\delta)$ porque $\int_\delta^\infty e^{-\lambda u^2}du\le e^{-\lambda\delta^2}/(2\lambda\delta)$.
 
 ∎
 
@@ -354,7 +354,7 @@ $$
 \Gamma(z)\sim z^ze^{-z}e^{-i\theta/2}\sqrt{2\pi/\lambda}=z^ze^{-z}\sqrt{2\pi/z},
 $$
 
-pues $\sqrt z=\sqrt\lambda\,e^{i\theta/2}$. $\blacksquare$
+pues $\sqrt z=\sqrt\lambda\,e^{i\theta/2}$.
 
 ∎
 
@@ -493,7 +493,7 @@ $$
 \int e^{x\operatorname{senh}w-\nu w}dw\sim e^{-i\nu\pi/2}\,e^{ix}\,e^{i\pi/4}\sqrt{\frac{2\pi}x}.
 $$
 
-Al multiplicar por $1/(\pi i)=e^{-i\pi/2}/\pi$ queda $\frac1\pi\sqrt{2\pi/x}\,e^{i(x-\nu\pi/2+\pi/4-\pi/2)}=\sqrt{2/(\pi x)}\,e^{i\omega}$. Para $x$ y $\nu$ reales, $J_\nu$ e $Y_\nu$ son reales y $H^{(1)}_\nu=J_\nu+iY_\nu$: son su parte real y su parte imaginaria. Como $f$ y $g$ son enteras, la estimación del resto de la sección 5 da un error relativo $O(1/x)$ en $H^{(1)}_\nu$, o sea absoluto $O(x^{-3/2})$ en cada parte. $\blacksquare$
+Al multiplicar por $1/(\pi i)=e^{-i\pi/2}/\pi$ queda $\frac1\pi\sqrt{2\pi/x}\,e^{i(x-\nu\pi/2+\pi/4-\pi/2)}=\sqrt{2/(\pi x)}\,e^{i\omega}$. Para $x$ y $\nu$ reales, $J_\nu$ e $Y_\nu$ son reales y $H^{(1)}_\nu=J_\nu+iY_\nu$: son su parte real y su parte imaginaria. Como $f$ y $g$ son enteras, la estimación del resto de la sección 5 da un error relativo $O(1/x)$ en $H^{(1)}_\nu$, o sea absoluto $O(x^{-3/2})$ en cada parte.
 
 ∎
 

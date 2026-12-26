@@ -33,7 +33,7 @@ $$
 \frac{f'(z_0)\,\gamma_2'(0)}{f'(z_0)\,\gamma_1'(0)}=\frac{\gamma_2'(0)}{\gamma_1'(0)},\tag{3.1}
 $$
 
-y el factor $f'(z_0)$ se cancela: el argumento del cociente, que es el ángulo orientado, no cambia. $\blacksquare$
+y el factor $f'(z_0)$ se cancela: el argumento del cociente, que es el ángulo orientado, no cambia.
 
 ∎
 
@@ -49,7 +49,7 @@ $$
 \frac{\alpha v-\beta\bar v}{\alpha v+\beta\bar v}=\frac{1-q}{1+q}>0,\qquad q=\frac{\beta\bar v}{\alpha v}=\frac\beta\alpha\,e^{-2i\theta}\quad(v=\lvert v\rvert e^{i\theta}),\tag{3.2}
 $$
 
-para todo $\theta$ (nótese que $\alpha\ne0$: si no, $L(v)=\beta\bar v$ invertiría la orientación y el ángulo se invertiría). Ahora $(1-q)/(1+q)$ real exige que $q$ sea real, y $q=(\beta/\alpha)e^{-2i\theta}$ recorre un círculo de radio $\lvert\beta/\alpha\rvert$ al variar $\theta$: solo es siempre real si $\beta=0$. Entonces $L(v)=\alpha v$ es la multiplicación por un complejo, $\partial_{\bar z}f(z_0)=0$ (Cauchy-Riemann en forma de Wirtinger) y $f'(z_0)=\alpha\ne0$. $\blacksquare$
+para todo $\theta$ (nótese que $\alpha\ne0$: si no, $L(v)=\beta\bar v$ invertiría la orientación y el ángulo se invertiría). Ahora $(1-q)/(1+q)$ real exige que $q$ sea real, y $q=(\beta/\alpha)e^{-2i\theta}$ recorre un círculo de radio $\lvert\beta/\alpha\rvert$ al variar $\theta$: solo es siempre real si $\beta=0$. Entonces $L(v)=\alpha v$ es la multiplicación por un complejo, $\partial_{\bar z}f(z_0)=0$ (Cauchy-Riemann en forma de Wirtinger) y $f'(z_0)=\alpha\ne0$.
 
 ∎
 
@@ -87,7 +87,7 @@ $$
 (N\circ M)(z)=\frac{a'\frac{az+b}{cz+d}+b'}{c'\frac{az+b}{cz+d}+d'}=\frac{(a'a+b'c)\,z+(a'b+b'd)}{(c'a+d'c)\,z+(c'b+d'd)},\tag{3.4}
 $$
 
-que es el producto de matrices $\begin{pmatrix}a'&b'\\c'&d'\end{pmatrix}\begin{pmatrix}a&b\\c&d\end{pmatrix}$ y tiene determinante $(a'd'-b'c')(ad-bc)\ne0$ (el determinante del producto es el producto de los determinantes); los casos $z=\infty$ y $z=-d/c$ se comprueban con los mismos cálculos, tomando límites. La identidad tiene matriz $I$. La inversa de $M$ se obtiene despejando $w=\frac{az+b}{cz+d}$: $z=\frac{dw-b}{-cw+a}$, de matriz $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$, con determinante $ad-bc\ne0$. Finalmente, si $\lambda\ne0$, la matriz $\lambda\begin{pmatrix}a&b\\c&d\end{pmatrix}$ da la misma función. Recíprocamente, si dos matrices $A$ y $A'$ dan la misma $M$, entonces $A'^{-1}A$ (cuya homografía es $M^{-1}\circ M$ por la regla del producto) es la identidad: si $\frac{\alpha z+\beta}{\gamma z+\delta}=z$ para todo $z$, entonces $\gamma z^2+(\delta-\alpha)z-\beta=0$ para infinitos $z$, luego $\gamma=\beta=0$ y $\alpha=\delta$, es decir, $A'^{-1}A=\lambda I$ y $A=\lambda A'$. $\blacksquare$
+que es el producto de matrices $\begin{pmatrix}a'&b'\\c'&d'\end{pmatrix}\begin{pmatrix}a&b\\c&d\end{pmatrix}$ y tiene determinante $(a'd'-b'c')(ad-bc)\ne0$ (el determinante del producto es el producto de los determinantes); los casos $z=\infty$ y $z=-d/c$ se comprueban con los mismos cálculos, tomando límites. La identidad tiene matriz $I$. La inversa de $M$ se obtiene despejando $w=\frac{az+b}{cz+d}$: $z=\frac{dw-b}{-cw+a}$, de matriz $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$, con determinante $ad-bc\ne0$. Finalmente, si $\lambda\ne0$, la matriz $\lambda\begin{pmatrix}a&b\\c&d\end{pmatrix}$ da la misma función. Recíprocamente, si dos matrices $A$ y $A'$ dan la misma $M$, entonces $A'^{-1}A$ (cuya homografía es $M^{-1}\circ M$ por la regla del producto) es la identidad: si $\frac{\alpha z+\beta}{\gamma z+\delta}=z$ para todo $z$, entonces $\gamma z^2+(\delta-\alpha)z-\beta=0$ para infinitos $z$, luego $\gamma=\beta=0$ y $\alpha=\delta$, es decir, $A'^{-1}A=\lambda I$ y $A=\lambda A'$.
 
 ∎
 
@@ -101,7 +101,7 @@ $$
 
 es decir, una traslación, una **inversión** (*inversion*) $z\mapsto1/z$, un giro con cambio de escala y otra traslación.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-descomposicion).** El caso $c=0$ es inmediato ($d\ne0$ porque $ad\ne0$). Si $c\ne0$, se divide: $az+b=\frac ac(cz+d)+\big(b-\frac{ad}c\big)$, luego $M(z)=\frac ac+\frac{b-ad/c}{cz+d}=\frac ac-\frac{ad-bc}{c}\cdot\frac1{cz+d}$, y se saca $c$ del denominador. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-descomposicion).** El caso $c=0$ es inmediato ($d\ne0$ porque $ad\ne0$). Si $c\ne0$, se divide: $az+b=\frac ac(cz+d)+\big(b-\frac{ad}c\big)$, luego $M(z)=\frac ac+\frac{b-ad/c}{cz+d}=\frac ac-\frac{ad-bc}{c}\cdot\frac1{cz+d}$, y se saca $c$ del denominador.
 
 ∎
 
@@ -123,7 +123,7 @@ Cada homografía tiene cuatro números libres (tres, por el escalar), y por eso 
 
 **Lema 3.9** (tres puntos fijos). Si una homografía $M$ fija tres puntos distintos de $\hat{\mathbb C}$, entonces $M(z)=z$ para todo $z$.
 
-**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos).** Primero, si ninguno de los tres puntos fijos es $\infty$, la ecuación $M(z)=z$ equivale a $cz^2+(d-a)z-b=0$, un polinomio de grado $\le2$ con tres raíces distintas, así que todos sus coeficientes son nulos: $c=0$, $a=d$, $b=0$ y $M(z)=z$. Si uno de los tres puntos es $\infty$, $M(\infty)=\infty$ obliga a $c=0$; entonces $M(z)=\frac ad z+\frac bd$ y los otros dos puntos fijos dan $(a-d)z=-b$ con dos soluciones, es decir, $a=d$ y $b=0$. $\blacksquare$
+**Demostración · [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos).** Primero, si ninguno de los tres puntos fijos es $\infty$, la ecuación $M(z)=z$ equivale a $cz^2+(d-a)z-b=0$, un polinomio de grado $\le2$ con tres raíces distintas, así que todos sus coeficientes son nulos: $c=0$, $a=d$, $b=0$ y $M(z)=z$. Si uno de los tres puntos es $\infty$, $M(\infty)=\infty$ obliga a $c=0$; entonces $M(z)=\frac ad z+\frac bd$ y los otros dos puntos fijos dan $(a-d)z=-b$ con dos soluciones, es decir, $a=d$ y $b=0$.
 
 ∎
 
@@ -141,7 +141,7 @@ Para tres puntos distintos $p,q,r$, la función $N(z)=(z,q;p,r)=\dfrac{(z-p)(q-r
 
 **Teorema 3.11** (existencia y unicidad por tres puntos). Dados tres puntos distintos $z_1,z_2,z_3$ y otros tres distintos $w_1,w_2,w_3$ de $\hat{\mathbb C}$, existe una única homografía $M$ con $M(z_k)=w_k$ para $k=1,2,3$.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos).** *Existencia.* Sea $N_z$ la homografía que lleva $z_1,z_2,z_3$ a $0,1,\infty$ y $N_w$ la que lleva $w_1,w_2,w_3$ a $0,1,\infty$ (las del párrafo anterior). Entonces $M=N_w^{-1}\circ N_z$ es una homografía por el [Teorema 3.6](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-grupo) y $M(z_k)=N_w^{-1}(N_z(z_k))=w_k$. *Unicidad.* Si $M$ y $M'$ cumplen lo mismo, $M^{-1}\circ M'$ es una homografía que fija $z_1,z_2,z_3$, y por el [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos) es la identidad: $M'=M$. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos).** *Existencia.* Sea $N_z$ la homografía que lleva $z_1,z_2,z_3$ a $0,1,\infty$ y $N_w$ la que lleva $w_1,w_2,w_3$ a $0,1,\infty$ (las del párrafo anterior). Entonces $M=N_w^{-1}\circ N_z$ es una homografía por el [Teorema 3.6](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-grupo) y $M(z_k)=N_w^{-1}(N_z(z_k))=w_k$. *Unicidad.* Si $M$ y $M'$ cumplen lo mismo, $M^{-1}\circ M'$ es una homografía que fija $z_1,z_2,z_3$, y por el [Lema 3.9](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-fijos) es la identidad: $M'=M$.
 
 ∎
 
@@ -157,7 +157,7 @@ Falta la propiedad que da su nombre a la sección.
 
 La idea: la razón cruzada es el valor, en $z_1$, de la homografía que manda $z_3,z_4,z_2$ a $0,\infty,1$; componer con $M$ no cambia el resultado porque esa homografía está determinada por tres puntos.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-invariancia).** Sea $N(z)=(z,z_2;z_3,z_4)$, la homografía con $N(z_3)=0$, $N(z_4)=\infty$, $N(z_2)=1$, de modo que $(z_1,z_2;z_3,z_4)=N(z_1)$. La función $N\circ M^{-1}$ es una homografía que lleva $Mz_3,Mz_4,Mz_2$ a $0,\infty,1$. Pero la homografía $N'(w)=(w,Mz_2;Mz_3,Mz_4)$ también los lleva ahí, y por la unicidad del [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos) $N\circ M^{-1}=N'$. Evaluando en $Mz_1$: $N(z_1)=N'(Mz_1)=(Mz_1,Mz_2;Mz_3,Mz_4)$. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-invariancia).** Sea $N(z)=(z,z_2;z_3,z_4)$, la homografía con $N(z_3)=0$, $N(z_4)=\infty$, $N(z_2)=1$, de modo que $(z_1,z_2;z_3,z_4)=N(z_1)$. La función $N\circ M^{-1}$ es una homografía que lleva $Mz_3,Mz_4,Mz_2$ a $0,\infty,1$. Pero la homografía $N'(w)=(w,Mz_2;Mz_3,Mz_4)$ también los lleva ahí, y por la unicidad del [Teorema 3.11](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-tres-puntos) $N\circ M^{-1}=N'$. Evaluando en $Mz_1$: $N(z_1)=N'(Mz_1)=(Mz_1,Mz_2;Mz_3,Mz_4)$.
 
 ∎
 
@@ -201,7 +201,7 @@ $$
 A+2\operatorname{Re}(\bar\beta\,\bar w)+B\lvert w\rvert^2=0 \iff B\lvert w\rvert^2+2\operatorname{Re}(\beta\,w)+A=0 ,\tag{3.8}
 $$
 
-porque $\operatorname{Re}(\bar\beta\bar w)=\operatorname{Re}(\beta w)$. Es la ecuación [(3.7)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-circ) con los coeficientes $(A,\beta,B)$ cambiados por $(B,\bar\beta,A)$, que cumple la misma condición $\lvert\beta\rvert^2>AB$. Así la imagen de un círculo generalizado es un círculo generalizado, y el punto $0$ (que es el que se manda a $\infty$) entra en la cuenta tomando $z=0$ en el lugar de la ecuación original: una recta o círculo pasa por $0$ si y solo si $B=0$, y su imagen es una recta ($A'=B=0$). $\blacksquare$
+porque $\operatorname{Re}(\bar\beta\bar w)=\operatorname{Re}(\beta w)$. Es la ecuación [(3.7)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-circ) con los coeficientes $(A,\beta,B)$ cambiados por $(B,\bar\beta,A)$, que cumple la misma condición $\lvert\beta\rvert^2>AB$. Así la imagen de un círculo generalizado es un círculo generalizado, y el punto $0$ (que es el que se manda a $\infty$) entra en la cuenta tomando $z=0$ en el lugar de la ecuación original: una recta o círculo pasa por $0$ si y solo si $B=0$, y su imagen es una recta ($A'=B=0$).
 
 ∎
 
@@ -211,7 +211,7 @@ La cuenta da más: un círculo por el polo se vuelve recta, una recta que no pas
 
 **Corolario 3.16** (razón cruzada real ⇔ cuatro puntos en un círculo generalizado). Sean $z_1,z_2,z_3,z_4$ cuatro puntos distintos de $\hat{\mathbb C}$. La razón cruzada $(z_1,z_2;z_3,z_4)$ es real si y solo si los cuatro puntos están en un mismo círculo generalizado.
 
-**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-concic).** Sea $N(z)=(z,z_2;z_3,z_4)$, que lleva $z_3,z_4,z_2$ a $0,\infty,1$. Por el [Teorema 3.15](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-circulos), $N$ manda el círculo generalizado $\Gamma$ que pasa por $z_2,z_3,z_4$ (existe y es único: tres puntos determinan un círculo generalizado) a un círculo generalizado que contiene $0,1,\infty$, es decir, a $\mathbb R\cup\{\infty\}$. Entonces $z_1\in\Gamma$ si y solo si $N(z_1)=(z_1,z_2;z_3,z_4)$ es real, porque $N$ es biyectiva y $N(\Gamma)=\mathbb R\cup\{\infty\}$. $\blacksquare$
+**Demostración · [Corolario 3.16](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-concic).** Sea $N(z)=(z,z_2;z_3,z_4)$, que lleva $z_3,z_4,z_2$ a $0,\infty,1$. Por el [Teorema 3.15](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-circulos), $N$ manda el círculo generalizado $\Gamma$ que pasa por $z_2,z_3,z_4$ (existe y es único: tres puntos determinan un círculo generalizado) a un círculo generalizado que contiene $0,1,\infty$, es decir, a $\mathbb R\cup\{\infty\}$. Entonces $z_1\in\Gamma$ si y solo si $N(z_1)=(z_1,z_2;z_3,z_4)$ es real, porque $N$ es biyectiva y $N(\Gamma)=\mathbb R\cup\{\infty\}$.
 
 ∎
 
@@ -255,7 +255,7 @@ La proyección estereográfica del [cap. 1](https://aaramirez.github.io/mate-var
 
 **Proposición 3.17** (la proyección estereográfica conserva los ángulos). La aplicación $\pi:\mathbb C\to S^2$ del [cap. 1](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica) conserva el ángulo (no orientado) entre dos curvas $C^1$ que se cortan en un punto.
 
-**Demostración · [Proposición 3.17](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-pi-conforme).** Sea $\gamma$ una curva con $\gamma(0)=z$ y $\gamma'(0)=v\ne0$. Por la fórmula cordal [(1.6)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-cordal), $\lVert\pi(\gamma(t))-\pi(z)\rVert=d(\gamma(t),z)$, y dividiendo entre $\lvert t\rvert$ con $t\to0$ la curva $\pi\circ\gamma$ tiene velocidad de módulo $\lambda\lvert v\rvert$, con $\lambda=2/(1+\lvert z\rvert^2)$ que no depende de la dirección de $v$: el diferencial $d\pi_z$, lineal, multiplica por $\lambda$ la longitud de **todo** vector. Por la identidad de polarización, $\langle d\pi_zu,d\pi_zv\rangle=\tfrac14\big(\lVert d\pi_z(u+v)\rVert^2-\lVert d\pi_z(u-v)\rVert^2\big)=\lambda^2\langle u,v\rangle$, y el coseno del ángulo entre las tangentes no cambia. $\blacksquare$
+**Demostración · [Proposición 3.17](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-pi-conforme).** Sea $\gamma$ una curva con $\gamma(0)=z$ y $\gamma'(0)=v\ne0$. Por la fórmula cordal [(1.6)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-cordal), $\lVert\pi(\gamma(t))-\pi(z)\rVert=d(\gamma(t),z)$, y dividiendo entre $\lvert t\rvert$ con $t\to0$ la curva $\pi\circ\gamma$ tiene velocidad de módulo $\lambda\lvert v\rvert$, con $\lambda=2/(1+\lvert z\rvert^2)$ que no depende de la dirección de $v$: el diferencial $d\pi_z$, lineal, multiplica por $\lambda$ la longitud de **todo** vector. Por la identidad de polarización, $\langle d\pi_zu,d\pi_zv\rangle=\tfrac14\big(\lVert d\pi_z(u+v)\rVert^2-\lVert d\pi_z(u-v)\rVert^2\big)=\lambda^2\langle u,v\rangle$, y el coseno del ángulo entre las tangentes no cambia.
 
 ∎
 
@@ -277,7 +277,7 @@ $$
 \lvert az+b\rvert^2+\lvert\bar bz-\bar a\rvert^2=(\lvert a\rvert^2+\lvert b\rvert^2)(\lvert z\rvert^2+1)=\lvert z\rvert^2+1,\tag{3.10}
 $$
 
-pues los dobles productos $2\operatorname{Re}(az\bar b)$ y $-2\operatorname{Re}(\bar bz\,a)$ se cancelan. Como $\lvert\bar bz-\bar a\rvert=\lvert cz+d\rvert$, de [(3.10)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-norma) sale $1+\lvert\rho z\rvert^2=\dfrac{\lvert z\rvert^2+1}{\lvert cz+d\rvert^2}$. Sustituyendo en la distancia cordal, los factores $\lvert cz+d\rvert\lvert cw+d\rvert$ se cancelan y queda $d(\rho z,\rho w)=d(z,w)$. Los casos con $\infty$ son límites. $\blacksquare$
+pues los dobles productos $2\operatorname{Re}(az\bar b)$ y $-2\operatorname{Re}(\bar bz\,a)$ se cancelan. Como $\lvert\bar bz-\bar a\rvert=\lvert cz+d\rvert$, de [(3.10)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-norma) sale $1+\lvert\rho z\rvert^2=\dfrac{\lvert z\rvert^2+1}{\lvert cz+d\rvert^2}$. Sustituyendo en la distancia cordal, los factores $\lvert cz+d\rvert\lvert cw+d\rvert$ se cancelan y queda $d(\rho z,\rho w)=d(z,w)$. Los casos con $\infty$ son límites.
 
 ∎
 
@@ -287,7 +287,7 @@ Estas homografías son **todas** las rotaciones de la esfera (es el hecho $\math
 
 **Demostración · [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco).** $\varphi_a$ es una homografía (su determinante es $1-\lvert a\rvert^2\ne0$) y tiene su polo en $1/\bar a$, fuera de $\overline{\mathbb D}$. Para $\lvert z\rvert=1$, $\lvert1-\bar az\rvert=\lvert z\rvert\,\lvert\bar z-\bar a\rvert=\lvert z-a\rvert$, de modo que $\lvert\varphi_a(z)\rvert=1$: la circunferencia va a la circunferencia, y como $\varphi_a$ es biyectiva en $\hat{\mathbb C}$, va **sobre** ella. Entonces manda $\hat{\mathbb C}\setminus\partial\mathbb D$ (que tiene dos componentes: $\mathbb D$ y el exterior) a sí mismo componente a componente, y como $\varphi_a(a)=0\in\mathbb D$, manda $\mathbb D$ en $\mathbb D$. La inversa se comprueba por composición: $\varphi_{-a}\circ\varphi_a=\mathrm{id}$.
 
-Recíprocamente, sea $M(\mathbb D)=\mathbb D$ y $a=M^{-1}(0)\in\mathbb D$. La homografía $M_1=M\circ\varphi_{-a}$ cumple $M_1(\mathbb D)=\mathbb D$ y $M_1(0)=M(a)=0$, así que $M_1(z)=\dfrac{\alpha z}{\gamma z+\delta}$. Como $M_1$ manda la circunferencia unidad a sí misma, $\lvert\alpha\rvert=\lvert\gamma z+\delta\rvert$ para todo $\lvert z\rvert=1$, y $\lvert\gamma z+\delta\rvert^2=\lvert\gamma\rvert^2+\lvert\delta\rvert^2+2\operatorname{Re}(\gamma\bar\delta z)$ es constante en la circunferencia solo si $\gamma\bar\delta=0$. Si $\delta=0$, $M_1$ sería constante ($\alpha/\gamma$), lo cual no es una homografía; luego $\gamma=0$ y $M_1(z)=(\alpha/\delta)z$ con $\lvert\alpha/\delta\rvert=1$, es decir, $M_1(z)=e^{i\theta}z$. Así $M=M_1\circ\varphi_a=e^{i\theta}\varphi_a$. $\blacksquare$
+Recíprocamente, sea $M(\mathbb D)=\mathbb D$ y $a=M^{-1}(0)\in\mathbb D$. La homografía $M_1=M\circ\varphi_{-a}$ cumple $M_1(\mathbb D)=\mathbb D$ y $M_1(0)=M(a)=0$, así que $M_1(z)=\dfrac{\alpha z}{\gamma z+\delta}$. Como $M_1$ manda la circunferencia unidad a sí misma, $\lvert\alpha\rvert=\lvert\gamma z+\delta\rvert$ para todo $\lvert z\rvert=1$, y $\lvert\gamma z+\delta\rvert^2=\lvert\gamma\rvert^2+\lvert\delta\rvert^2+2\operatorname{Re}(\gamma\bar\delta z)$ es constante en la circunferencia solo si $\gamma\bar\delta=0$. Si $\delta=0$, $M_1$ sería constante ($\alpha/\gamma$), lo cual no es una homografía; luego $\gamma=0$ y $M_1(z)=(\alpha/\delta)z$ con $\lvert\alpha/\delta\rvert=1$, es decir, $M_1(z)=e^{i\theta}z$. Así $M=M_1\circ\varphi_a=e^{i\theta}\varphi_a$.
 
 ∎
 
@@ -323,7 +323,7 @@ $$
 \frac{\lvert\varphi_a'(z)\rvert}{1-\lvert\varphi_a(z)\rvert^2}=\frac{(1-\lvert a\rvert^2)/\lvert1-\bar az\rvert^2}{(1-\lvert a\rvert^2)(1-\lvert z\rvert^2)/\lvert1-\bar az\rvert^2}=\frac1{1-\lvert z\rvert^2},
 $$
 
-y como $\lvert(\varphi_a\circ\gamma)'\rvert=\lvert\varphi_a'(\gamma)\rvert\lvert\gamma'\rvert$, el integrando de [(3.11)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-long) para $\varphi_a\circ\gamma$ es el de $\gamma$. $\blacksquare$
+y como $\lvert(\varphi_a\circ\gamma)'\rvert=\lvert\varphi_a'(\gamma)\rvert\lvert\gamma'\rvert$, el integrando de [(3.11)](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#eq:vc03-long) para $\varphi_a\circ\gamma$ es el de $\gamma$.
 
 ∎
 
@@ -333,7 +333,7 @@ $$
 d(z,w)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}=2\operatorname{artanh}\left\lvert\frac{z-w}{1-\bar wz}\right\rvert .\tag{3.13}
 $$
 
-**Demostración · [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia).** Sea $\gamma$ un camino de $0$ a $r$, y $\rho(t)=\lvert\gamma(t)\rvert$. Como $\lvert\gamma'\rvert\ge\lvert\rho'\rvert$ (la derivada del módulo no puede ser mayor que la del vector), $L_h(\gamma)\ge\int\frac{2\lvert\rho'\rvert}{1-\rho^2}dt\ge\int_0^r\frac{2\,d\rho}{1-\rho^2}=\ln\frac{1+r}{1-r}$, con igualdad si y solo si $\gamma$ es radial y monótono: el segmento. Para el caso general, $\varphi_w$ es una isometría (teorema anterior) que lleva $w$ a $0$ y $z$ a $\varphi_w(z)$, así que $d(z,w)=d(\varphi_w(z),0)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}$; la segunda igualdad es $\operatorname{artanh}x=\frac12\ln\frac{1+x}{1-x}$. $\blacksquare$
+**Demostración · [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia).** Sea $\gamma$ un camino de $0$ a $r$, y $\rho(t)=\lvert\gamma(t)\rvert$. Como $\lvert\gamma'\rvert\ge\lvert\rho'\rvert$ (la derivada del módulo no puede ser mayor que la del vector), $L_h(\gamma)\ge\int\frac{2\lvert\rho'\rvert}{1-\rho^2}dt\ge\int_0^r\frac{2\,d\rho}{1-\rho^2}=\ln\frac{1+r}{1-r}$, con igualdad si y solo si $\gamma$ es radial y monótono: el segmento. Para el caso general, $\varphi_w$ es una isometría (teorema anterior) que lleva $w$ a $0$ y $z$ a $\varphi_w(z)$, así que $d(z,w)=d(\varphi_w(z),0)=\ln\frac{1+\lvert\varphi_w(z)\rvert}{1-\lvert\varphi_w(z)\rvert}$; la segunda igualdad es $\operatorname{artanh}x=\frac12\ln\frac{1+x}{1-x}$.
 
 ∎
 
@@ -341,7 +341,7 @@ Valores: $d(0,0{,}5)=1{,}098612$, $d(0,0{,}9)=2{,}944439$ y $d(0,0{,}99)=5{,}293
 
 **Corolario 3.24** (las rectas del disco). Las rectas hiperbólicas del disco son los diámetros y los arcos de circunferencia ortogonales al borde $\partial\mathbb D$.
 
-**Demostración · [Corolario 3.24](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-geodesicas).** Por el [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia), los diámetros que pasan por $0$ son geodésicas (la ruta radial es la más corta). Dos puntos cualesquiera $z,w$ se llevan por una isometría $\varphi_w$ a $0$ y a $\varphi_w(z)$, y de ahí por un giro al eje real positivo. La geodésica que une $z$ con $w$ es entonces la imagen del segmento $[0,r]$ por la inversa de esa isometría, que es una homografía. Como el diámetro es ortogonal a $\partial\mathbb D$ y las homografías son conformes (conservan ángulos, y mandan $\partial\mathbb D$ en $\partial\mathbb D$ por el [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco)), su imagen es un círculo generalizado ortogonal a $\partial\mathbb D$: un arco de circunferencia perpendicular al borde, o un diámetro. $\blacksquare$
+**Demostración · [Corolario 3.24](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-geodesicas).** Por el [Proposición 3.23](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-distancia), los diámetros que pasan por $0$ son geodésicas (la ruta radial es la más corta). Dos puntos cualesquiera $z,w$ se llevan por una isometría $\varphi_w$ a $0$ y a $\varphi_w(z)$, y de ahí por un giro al eje real positivo. La geodésica que une $z$ con $w$ es entonces la imagen del segmento $[0,r]$ por la inversa de esa isometría, que es una homografía. Como el diámetro es ortogonal a $\partial\mathbb D$ y las homografías son conformes (conservan ángulos, y mandan $\partial\mathbb D$ en $\partial\mathbb D$ por el [Proposición 3.19](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-disco)), su imagen es un círculo generalizado ortogonal a $\partial\mathbb D$: un arco de circunferencia perpendicular al borde, o un diámetro.
 
 ∎
 
@@ -363,7 +363,7 @@ Una región sin cargas entre conductores tiene un **potencial** (*potential*) $V
 
 **Proposición 3.25** (las transformaciones conformes conservan lo armónico). Si $f:\Omega\to\Omega'$ es holomorfa y $V$ es armónica de clase $C^2$ en $\Omega'$, entonces $V\circ f$ es armónica en $\Omega$ y $\Delta(V\circ f)=\lvert f'\rvert^2\,(\Delta V)\circ f$.
 
-**Demostración · [Proposición 3.25](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-armonica).** Con las derivadas de Wirtinger, $\Delta=4\partial_z\partial_{\bar z}$ y $\partial_{\bar z}(V\circ f)=(\partial_{\bar w}V)\circ f\cdot\overline{f'}$, porque $f$ es holomorfa ($\partial_{\bar z}f=0$) y $\partial_{\bar z}\bar f=\overline{f'}$. Se deriva respecto de $z$: $\overline{f'}$ es antiholomorfa, así que $\partial_z\overline{f'}=0$, y queda $\partial_z\partial_{\bar z}(V\circ f)=(\partial_w\partial_{\bar w}V)\circ f\cdot f'\overline{f'}=\lvert f'\rvert^2(\partial_w\partial_{\bar w}V)\circ f$. Se multiplica por $4$. $\blacksquare$
+**Demostración · [Proposición 3.25](https://aaramirez.github.io/mate-variable-compleja/03-moebius-y-conformes.html#vc03-armonica).** Con las derivadas de Wirtinger, $\Delta=4\partial_z\partial_{\bar z}$ y $\partial_{\bar z}(V\circ f)=(\partial_{\bar w}V)\circ f\cdot\overline{f'}$, porque $f$ es holomorfa ($\partial_{\bar z}f=0$) y $\partial_{\bar z}\bar f=\overline{f'}$. Se deriva respecto de $z$: $\overline{f'}$ es antiholomorfa, así que $\partial_z\overline{f'}=0$, y queda $\partial_z\partial_{\bar z}(V\circ f)=(\partial_w\partial_{\bar w}V)\circ f\cdot f'\overline{f'}=\lvert f'\rvert^2(\partial_w\partial_{\bar w}V)\circ f$. Se multiplica por $4$.
 
 ∎
 

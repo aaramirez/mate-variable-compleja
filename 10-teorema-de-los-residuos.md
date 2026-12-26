@@ -35,7 +35,7 @@ $$
 \operatorname{Res}(f,a)=\frac1{2\pi i}\oint_{C_\rho}f(z)\,dz .\tag{10.1}
 $$
 
-**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-res-integral).** La serie de Laurent converge uniformemente sobre el compacto $C_\rho$ (cap. 9), así que se integra término a término. Con $z=a+\rho e^{it}$, $\oint_{C_\rho}(z-a)^n\,dz=i\rho^{n+1}\int_0^{2\pi}e^{i(n+1)t}dt$, que vale $0$ si $n\ne-1$ (la integral de $e^{imt}$, $m\ne0$, sobre un periodo es nula) y $2\pi i$ si $n=-1$. Solo sobrevive $c_{-1}$. $\blacksquare$
+**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-res-integral).** La serie de Laurent converge uniformemente sobre el compacto $C_\rho$ (cap. 9), así que se integra término a término. Con $z=a+\rho e^{it}$, $\oint_{C_\rho}(z-a)^n\,dz=i\rho^{n+1}\int_0^{2\pi}e^{i(n+1)t}dt$, que vale $0$ si $n\ne-1$ (la integral de $e^{imt}$, $m\ne0$, sobre un periodo es nula) y $2\pi i$ si $n=-1$. Solo sobrevive $c_{-1}$.
 
 ∎
 
@@ -47,7 +47,7 @@ Esto ya calcula un residuo sin desarrollar nada, y es la prueba de la que depend
 2. Si $m=1$, $\operatorname{Res}(f,a)=\lim_{z\to a}(z-a)f(z)$.
 3. Si $f=p/q$ con $p,q$ holomorfas en $a$, $p(a)\ne0$, $q(a)=0$ y $q'(a)\ne0$, entonces $a$ es un polo simple y $\operatorname{Res}(f,a)=p(a)/q'(a)$.
 
-**Demostración · [Teorema 10.3](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-formulas).** (1) Como $g$ es holomorfa en un disco alrededor de $a$, es igual a su serie de Taylor (cap. 7): $f(z)=\dfrac{g(z)}{(z-a)^m}=\sum_{k\ge0}\dfrac{g^{(k)}(a)}{k!}(z-a)^{k-m}$. El exponente es $-1$ cuando $k=m-1$, y ese coeficiente es $g^{(m-1)}(a)/(m-1)!$. (2) es (1) con $m=1$. (3) Como $q(a)=0$ y $q'(a)\ne0$, $q(z)=(z-a)h(z)$ con $h$ holomorfa y $h(a)=q'(a)$, así que $(z-a)f(z)=p(z)/h(z)\to p(a)/q'(a)$. $\blacksquare$
+**Demostración · [Teorema 10.3](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-formulas).** (1) Como $g$ es holomorfa en un disco alrededor de $a$, es igual a su serie de Taylor (cap. 7): $f(z)=\dfrac{g(z)}{(z-a)^m}=\sum_{k\ge0}\dfrac{g^{(k)}(a)}{k!}(z-a)^{k-m}$. El exponente es $-1$ cuando $k=m-1$, y ese coeficiente es $g^{(m-1)}(a)/(m-1)!$. (2) es (1) con $m=1$. (3) Como $q(a)=0$ y $q'(a)\ne0$, $q(z)=(z-a)h(z)$ con $h$ holomorfa y $h(a)=q'(a)$, así que $(z-a)f(z)=p(z)/h(z)\to p(a)/q'(a)$.
 
 ∎
 
@@ -83,7 +83,7 @@ En todos los contornos de este capítulo (circunferencias, semicírculos, rectá
 
 **Demostración · [Teorema 10.5](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-teorema).** Para cada $k$, sea $P_k(z)=\sum_{n\ge1}c^{(k)}_{-n}(z-a_k)^{-n}$ la parte principal de $f$ en $a_k$ (cap. 9). Esa serie converge para todo $z\ne a_k$: es la parte de Laurent que converge «hacia afuera» en el anillo $0<\lvert z-a_k\rvert<\infty$, así que $P_k$ es holomorfa en $\mathbb C\setminus\{a_k\}$. Cerca de $a_k$, $f-P_k$ es la serie de potencias $\sum_{n\ge0}c_n(z-a_k)^n$ (la parte no negativa de Laurent), holomorfa en el disco, y los $P_j$ con $j\ne k$ son holomorfas en $a_k$. Entonces $g=f-\sum_jP_j$ está acotada cerca de cada $a_k$ y, por el teorema de Riemann sobre singularidades evitables (cap. 9), se extiende a una función holomorfa en todo $\Omega$.
 
-Por el teorema de Cauchy homológico del [cap. 8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html), $\oint_\gamma g\,dz=0$. Además $\oint_\gamma(z-a)^{-n}dz=0$ si $n\ge2$ (tiene primitiva $(z-a)^{1-n}/(1-n)$ en $\mathbb C\setminus\{a\}$) y $\oint_\gamma(z-a)^{-1}dz=2\pi i\,n(\gamma,a)$. Integrando término a término la serie de $P_k$ (converge uniformemente sobre el compacto $\gamma$), $\oint_\gamma P_k\,dz=2\pi i\,n(\gamma,a_k)\,c^{(k)}_{-1}$. Al sumar, $\oint_\gamma f\,dz=\oint_\gamma g\,dz+\sum_k\oint_\gamma P_k\,dz=2\pi i\sum_kn(\gamma,a_k)\operatorname{Res}(f,a_k)$. $\blacksquare$
+Por el teorema de Cauchy homológico del [cap. 8](https://aaramirez.github.io/mate-variable-compleja/08-cauchy-homologico.html), $\oint_\gamma g\,dz=0$. Además $\oint_\gamma(z-a)^{-n}dz=0$ si $n\ge2$ (tiene primitiva $(z-a)^{1-n}/(1-n)$ en $\mathbb C\setminus\{a\}$) y $\oint_\gamma(z-a)^{-1}dz=2\pi i\,n(\gamma,a)$. Integrando término a término la serie de $P_k$ (converge uniformemente sobre el compacto $\gamma$), $\oint_\gamma P_k\,dz=2\pi i\,n(\gamma,a_k)\,c^{(k)}_{-1}$. Al sumar, $\oint_\gamma f\,dz=\oint_\gamma g\,dz+\sum_k\oint_\gamma P_k\,dz=2\pi i\sum_kn(\gamma,a_k)\operatorname{Res}(f,a_k)$.
 
 ∎
 
@@ -157,7 +157,7 @@ $$
 
 **Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-racional).** Sea $f=P/Q$ y $q=\operatorname{gr}Q$, $p=\operatorname{gr}P\le q-2$. Para $\lvert z\rvert=R$ grande, $\lvert P(z)\rvert\le AR^p$ y, como $Q(z)=c\,z^q(1+O(1/z))$, $\lvert Q(z)\rvert\ge\tfrac12\lvert c\rvert R^q$; entonces $\lvert f(z)\rvert\le K/R^2$ con $K$ constante. En particular $\lvert f(x)\rvert\le K/x^2$ para $\lvert x\rvert$ grande y la integral converge absolutamente.
 
-Sea $C_R$ el arco $Re^{it}$, $0\le t\le\pi$, y $\gamma_R$ el segmento $[-R,R]$ seguido de $C_R$: es antihorario y para $R$ mayor que el módulo de todos los polos encierra exactamente los polos del semiplano superior ($n=1$ en ellos). Por el teorema de los residuos, $\int_{-R}^Rf\,dx+\int_{C_R}f\,dz=2\pi i\sum\operatorname{Res}$. La estimación ML (cap. 6) da $\bigl\lvert\int_{C_R}f\,dz\bigr\rvert\le\pi R\cdot K/R^2=\pi K/R\to0$. Al hacer $R\to\infty$ queda [(10.4)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-racional). $\blacksquare$
+Sea $C_R$ el arco $Re^{it}$, $0\le t\le\pi$, y $\gamma_R$ el segmento $[-R,R]$ seguido de $C_R$: es antihorario y para $R$ mayor que el módulo de todos los polos encierra exactamente los polos del semiplano superior ($n=1$ en ellos). Por el teorema de los residuos, $\int_{-R}^Rf\,dx+\int_{C_R}f\,dz=2\pi i\sum\operatorname{Res}$. La estimación ML (cap. 6) da $\bigl\lvert\int_{C_R}f\,dz\bigr\rvert\le\pi R\cdot K/R^2=\pi K/R\to0$. Al hacer $R\to\infty$ queda [(10.4)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-racional).
 
 ∎
 
@@ -294,7 +294,7 @@ $$
 \int_0^{\pi/2}e^{-aR\operatorname{sen}t}\,dt\le\int_0^{\pi/2}e^{-2aRt/\pi}dt=\frac{\pi}{2aR}\bigl(1-e^{-aR}\bigr)\le\frac\pi{2aR},
 $$
 
-y el producto da $\le2M(R)R\cdot\frac\pi{2aR}=\frac\pi aM(R)$. $\blacksquare$
+y el producto da $\le2M(R)R\cdot\frac\pi{2aR}=\frac\pi aM(R)$.
 
 ∎
 
@@ -310,7 +310,7 @@ $$
 
 Si $f$ es real en el eje real, $\int f\cos(ax)\,dx$ y $\int f\operatorname{sen}(ax)\,dx$ son la parte real y la imaginaria de este número.
 
-**Demostración · [Teorema 10.10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-fourier).** Es la demostración del teorema racional con el lema de Jordan en lugar de la estimación ML: $M(R)\le K/R\to0$, así que el arco desaparece. La integral converge (condicionalmente si $\operatorname{gr}Q=\operatorname{gr}P+1$) como límite de las integrales sobre $[-R,R]$ por [(10.5)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-jordan). $\blacksquare$
+**Demostración · [Teorema 10.10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-fourier).** Es la demostración del teorema racional con el lema de Jordan en lugar de la estimación ML: $M(R)\le K/R\to0$, así que el arco desaparece. La integral converge (condicionalmente si $\operatorname{gr}Q=\operatorname{gr}P+1$) como límite de las integrales sobre $[-R,R]$ por [(10.5)](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#eq:vc10-jordan).
 
 ∎
 
@@ -328,7 +328,7 @@ Hay integrales donde un polo cae justo sobre el eje, y otras donde el integrando
 
 **Lema 10.11** (el semicírculo pequeño). Sea $f$ con un polo simple en $a$, y $c_\varepsilon$ el arco de la circunferencia $\lvert z-a\rvert=\varepsilon$ de ángulo $\alpha$ recorrido en sentido antihorario. Entonces $\displaystyle\lim_{\varepsilon\to0}\int_{c_\varepsilon}f(z)\,dz=i\alpha\operatorname{Res}(f,a)$.
 
-**Demostración · [Lema 10.11](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-muesca).** Cerca de $a$, $f(z)=\dfrac{c}{z-a}+h(z)$ con $c=\operatorname{Res}(f,a)$ y $h$ holomorfa, luego acotada por una constante $K$ en un disco alrededor de $a$. Con $z=a+\varepsilon e^{it}$, $\int_{c_\varepsilon}\frac{c\,dz}{z-a}=c\int_{t_0}^{t_0+\alpha}i\,dt=i\alpha c$, y por la estimación ML $\bigl\lvert\int_{c_\varepsilon}h\,dz\bigr\rvert\le K\cdot\alpha\varepsilon\to0$. $\blacksquare$
+**Demostración · [Lema 10.11](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-muesca).** Cerca de $a$, $f(z)=\dfrac{c}{z-a}+h(z)$ con $c=\operatorname{Res}(f,a)$ y $h$ holomorfa, luego acotada por una constante $K$ en un disco alrededor de $a$. Con $z=a+\varepsilon e^{it}$, $\int_{c_\varepsilon}\frac{c\,dz}{z-a}=c\int_{t_0}^{t_0+\alpha}i\,dt=i\alpha c$, y por la estimación ML $\bigl\lvert\int_{c_\varepsilon}h\,dz\bigr\rvert\le K\cdot\alpha\varepsilon\to0$.
 
 ∎
 
@@ -336,7 +336,7 @@ Un semicírculo recorrido en sentido horario ($\alpha=-\pi$) aporta $-i\pi\opera
 
 **Teorema 10.12** (integral de Dirichlet). $\displaystyle\int_0^\infty\frac{\operatorname{sen}x}{x}\,dx=\frac\pi2$.
 
-**Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-dirichlet).** La función $f(z)=e^{iz}/z$ tiene un polo simple en $0$ con residuo $1$. Sea $\gamma$ el contorno formado por el segmento $[-R,-\varepsilon]$, el semicírculo pequeño $c_\varepsilon$ de $-\varepsilon$ a $\varepsilon$ (horario, por arriba del polo), el segmento $[\varepsilon,R]$ y el arco grande $C_R$ (antihorario). Como $f$ es holomorfa dentro de $\gamma$, $\oint_\gamma f\,dz=0$. Los segmentos suman $\int_\varepsilon^R\frac{e^{ix}-e^{-ix}}{x}dx=2i\int_\varepsilon^R\frac{\operatorname{sen}x}{x}dx$ (en $[-R,-\varepsilon]$ se cambia $x\to-x$). Por el lema anterior, $\int_{c_\varepsilon}f\,dz\to-i\pi$. Por el lema de Jordan con $f(z)=1/z$ y $M(R)=1/R$, $\int_{C_R}\to0$. Entonces $0=2i\int_0^\infty\frac{\operatorname{sen}x}{x}dx-i\pi$, de donde la integral vale $\pi/2$. $\blacksquare$
+**Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-dirichlet).** La función $f(z)=e^{iz}/z$ tiene un polo simple en $0$ con residuo $1$. Sea $\gamma$ el contorno formado por el segmento $[-R,-\varepsilon]$, el semicírculo pequeño $c_\varepsilon$ de $-\varepsilon$ a $\varepsilon$ (horario, por arriba del polo), el segmento $[\varepsilon,R]$ y el arco grande $C_R$ (antihorario). Como $f$ es holomorfa dentro de $\gamma$, $\oint_\gamma f\,dz=0$. Los segmentos suman $\int_\varepsilon^R\frac{e^{ix}-e^{-ix}}{x}dx=2i\int_\varepsilon^R\frac{\operatorname{sen}x}{x}dx$ (en $[-R,-\varepsilon]$ se cambia $x\to-x$). Por el lema anterior, $\int_{c_\varepsilon}f\,dz\to-i\pi$. Por el lema de Jordan con $f(z)=1/z$ y $M(R)=1/R$, $\int_{C_R}\to0$. Entonces $0=2i\int_0^\infty\frac{\operatorname{sen}x}{x}dx-i\pi$, de donde la integral vale $\pi/2$.
 
 ∎
 
@@ -352,7 +352,7 @@ $$
 \int_0^\infty\frac{x^{a-1}}{1+x}\,dx=\frac{\pi}{\operatorname{sen}(\pi a)} .\tag{10.7}
 $$
 
-**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cerradura).** En $\mathbb C\setminus[0,\infty)$ sea $z^{a-1}=\exp\bigl((a-1)(\ln\lvert z\rvert+i\arg z)\bigr)$ con $\arg z\in(0,2\pi)$; $f(z)=z^{a-1}/(1+z)$ es holomorfa allí salvo en el polo simple $z=-1=e^{i\pi}$, con residuo $e^{i\pi(a-1)}=-e^{i\pi a}$. El contorno es: el borde de arriba del corte de $\varepsilon$ a $R$, donde $z=x$ y $f=x^{a-1}/(1+x)$; el círculo $\lvert z\rvert=R$ antihorario; el borde de abajo de $R$ a $\varepsilon$, donde $z=xe^{2\pi i}$ y $z^{a-1}=x^{a-1}e^{2\pi ia}$; y el círculo $\lvert z\rvert=\varepsilon$ en sentido horario. (Se aplica el teorema con el corte desplazado una distancia $\delta$ y se hace $\delta\to0$; $f$ tiene límites continuos por los dos lados.) Como $\lvert z^{a-1}\rvert=\lvert z\rvert^{a-1}$, en el círculo grande, $\lvert f\rvert\le R^{a-1}/(R-1)$ y la integral es a lo más $2\pi R^{a}/(R-1)\to0$ (pues $a<1$); en el pequeño, $\lvert f\rvert\le\varepsilon^{a-1}/(1-\varepsilon)$ y la integral es a lo más $2\pi\varepsilon^{a}/(1-\varepsilon)\to0$ (pues $a>0$). Quedan los bordes: $I-e^{2\pi ia}I=2\pi i\,(-e^{i\pi a})$, con $I=\int_0^\infty\frac{x^{a-1}}{1+x}dx$. Entonces $I=\dfrac{-2\pi i\,e^{i\pi a}}{1-e^{2\pi ia}}=\dfrac{-2\pi i}{e^{-i\pi a}-e^{i\pi a}}=\dfrac{-2\pi i}{-2i\operatorname{sen}\pi a}=\dfrac\pi{\operatorname{sen}\pi a}$. $\blacksquare$
+**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cerradura).** En $\mathbb C\setminus[0,\infty)$ sea $z^{a-1}=\exp\bigl((a-1)(\ln\lvert z\rvert+i\arg z)\bigr)$ con $\arg z\in(0,2\pi)$; $f(z)=z^{a-1}/(1+z)$ es holomorfa allí salvo en el polo simple $z=-1=e^{i\pi}$, con residuo $e^{i\pi(a-1)}=-e^{i\pi a}$. El contorno es: el borde de arriba del corte de $\varepsilon$ a $R$, donde $z=x$ y $f=x^{a-1}/(1+x)$; el círculo $\lvert z\rvert=R$ antihorario; el borde de abajo de $R$ a $\varepsilon$, donde $z=xe^{2\pi i}$ y $z^{a-1}=x^{a-1}e^{2\pi ia}$; y el círculo $\lvert z\rvert=\varepsilon$ en sentido horario. (Se aplica el teorema con el corte desplazado una distancia $\delta$ y se hace $\delta\to0$; $f$ tiene límites continuos por los dos lados.) Como $\lvert z^{a-1}\rvert=\lvert z\rvert^{a-1}$, en el círculo grande, $\lvert f\rvert\le R^{a-1}/(R-1)$ y la integral es a lo más $2\pi R^{a}/(R-1)\to0$ (pues $a<1$); en el pequeño, $\lvert f\rvert\le\varepsilon^{a-1}/(1-\varepsilon)$ y la integral es a lo más $2\pi\varepsilon^{a}/(1-\varepsilon)\to0$ (pues $a>0$). Quedan los bordes: $I-e^{2\pi ia}I=2\pi i\,(-e^{i\pi a})$, con $I=\int_0^\infty\frac{x^{a-1}}{1+x}dx$. Entonces $I=\dfrac{-2\pi i\,e^{i\pi a}}{1-e^{2\pi ia}}=\dfrac{-2\pi i}{e^{-i\pi a}-e^{i\pi a}}=\dfrac{-2\pi i}{-2i\operatorname{sen}\pi a}=\dfrac\pi{\operatorname{sen}\pi a}$.
 
 ∎
 
@@ -368,7 +368,7 @@ Los residuos también suman series: si una función tiene residuos $f(n)$ en los
 
 **Lema 10.14** (π cot(πz) en los cuadrados). La función $\pi\cot(\pi z)=\pi\cos(\pi z)/\operatorname{sen}(\pi z)$ tiene polos simples en los enteros, con residuo $1$ en cada uno. Sea $C_N$ el borde del cuadrado de vértices $(\pm(N+\tfrac12))(1\pm i)$. Entonces $\lvert\pi\cot(\pi z)\rvert\le\pi\coth(\pi/2)<4$ sobre $C_N$, para todo $N\ge0$.
 
-**Demostración · [Lema 10.14](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cot).** Los ceros de $\operatorname{sen}(\pi z)$ son los enteros, simples, con derivada $\pi\cos(\pi n)\ne0$, y el numerador $\pi\cos(\pi n)$ da residuo $\pi\cos(\pi n)/(\pi\cos(\pi n))=1$ (fórmula $p/q'$). En los lados verticales, $z=\pm(N+\tfrac12)+iy$, $\cot(\pi z)=-\tan(i\pi y)=-i\tanh(\pi y)$, de módulo $\le1$. En los horizontales, $z=x\pm i(N+\tfrac12)$, $\lvert\cot(x+iy)\rvert^2=\frac{\cos^2x+\operatorname{senh}^2y}{\operatorname{sen}^2x+\operatorname{senh}^2y}\le\frac{1+\operatorname{senh}^2y}{\operatorname{senh}^2y}=\coth^2y$, y $\coth y\le\coth(\pi/2)=1{,}0903$ para $\lvert y\rvert\ge\pi/2$ (aquí $\lvert y\rvert=\pi(N+\tfrac12)\ge\pi/2$). $\blacksquare$
+**Demostración · [Lema 10.14](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html#vc10-cot).** Los ceros de $\operatorname{sen}(\pi z)$ son los enteros, simples, con derivada $\pi\cos(\pi n)\ne0$, y el numerador $\pi\cos(\pi n)$ da residuo $\pi\cos(\pi n)/(\pi\cos(\pi n))=1$ (fórmula $p/q'$). En los lados verticales, $z=\pm(N+\tfrac12)+iy$, $\cot(\pi z)=-\tan(i\pi y)=-i\tanh(\pi y)$, de módulo $\le1$. En los horizontales, $z=x\pm i(N+\tfrac12)$, $\lvert\cot(x+iy)\rvert^2=\frac{\cos^2x+\operatorname{senh}^2y}{\operatorname{sen}^2x+\operatorname{senh}^2y}\le\frac{1+\operatorname{senh}^2y}{\operatorname{senh}^2y}=\coth^2y$, y $\coth y\le\coth(\pi/2)=1{,}0903$ para $\lvert y\rvert\ge\pi/2$ (aquí $\lvert y\rvert=\pi(N+\tfrac12)\ge\pi/2$).
 
 ∎
 
@@ -380,7 +380,7 @@ $$
 \frac1{2\pi i}\oint_{C_N}g\,dz=-\frac{\pi^2}3+2\sum_{n=1}^N\frac1{n^2}.\tag{10.8}
 $$
 
-En $C_N$, $\lvert z\rvert\ge N+\tfrac12$ y la longitud del cuadrado es $8(N+\tfrac12)$, así que por el lema y la estimación ML $\bigl\lvert\oint_{C_N}g\,dz\bigr\rvert\le4\cdot\frac{8(N+1/2)}{(N+1/2)^2}=\frac{32}{N+1/2}\to0$. Por tanto $2\sum_{n\ge1}1/n^2=\pi^2/3$. $\blacksquare$
+En $C_N$, $\lvert z\rvert\ge N+\tfrac12$ y la longitud del cuadrado es $8(N+\tfrac12)$, así que por el lema y la estimación ML $\bigl\lvert\oint_{C_N}g\,dz\bigr\rvert\le4\cdot\frac{8(N+1/2)}{(N+1/2)^2}=\frac{32}{N+1/2}\to0$. Por tanto $2\sum_{n\ge1}1/n^2=\pi^2/3$.
 
 ∎
 

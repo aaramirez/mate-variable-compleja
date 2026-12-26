@@ -33,7 +33,7 @@ $$
 
 y $h'/h$ es holomorfa en $a$. En particular, $f'/f$ tiene en $a$ un polo simple con residuo $m$ (el orden del cero, o menos el orden del polo).
 
-**Demostración · [Lema 11.1](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-logder).** Derivar el producto da $f'=m(z-a)^{m-1}h+(z-a)^mh'$. Se divide entre $f=(z-a)^mh$. Como $h(a)\ne0$, el cociente $h'/h$ es holomorfo cerca de $a$, así que el único término singular es $m/(z-a)$. $\blacksquare$
+**Demostración · [Lema 11.1](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-logder).** Derivar el producto da $f'=m(z-a)^{m-1}h+(z-a)^mh'$. Se divide entre $f=(z-a)^mh$. Como $h(a)\ne0$, el cociente $h'/h$ es holomorfo cerca de $a$, así que el único término singular es $m/(z-a)$.
 
 ∎
 
@@ -45,7 +45,7 @@ $$
 
 Si $\gamma$ es simple y antihoraria, esto es $N-P$: el número de ceros menos el número de polos dentro de $\gamma$, contados con multiplicidad.
 
-**Demostración · [Teorema 11.2](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-pa).** Los ceros y polos de $f$ forman un conjunto cerrado y discreto en $\Omega$. Los puntos con $n(\gamma,\cdot)\ne0$ están en una parte compacta de $\Omega$ (el índice es $0$ fuera de $\Omega$ y localmente constante, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que son un número finito $A$. Sea $\Omega'$ la región que queda al quitar a $\Omega$ los demás ceros y polos, que son un conjunto discreto y cerrado, y todos tienen índice $0$. Entonces $f'/f$ es holomorfa en $\Omega'\setminus A$ y $\gamma$ es homólogo a $0$ en $\Omega'$. Por el lema, en cada punto de $A$ el residuo de $f'/f$ es $m_j$ o $-p_k$. El teorema de los residuos del [cap. 10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html) da [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa). $\blacksquare$
+**Demostración · [Teorema 11.2](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-pa).** Los ceros y polos de $f$ forman un conjunto cerrado y discreto en $\Omega$. Los puntos con $n(\gamma,\cdot)\ne0$ están en una parte compacta de $\Omega$ (el índice es $0$ fuera de $\Omega$ y localmente constante, [cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), así que son un número finito $A$. Sea $\Omega'$ la región que queda al quitar a $\Omega$ los demás ceros y polos, que son un conjunto discreto y cerrado, y todos tienen índice $0$. Entonces $f'/f$ es holomorfa en $\Omega'\setminus A$ y $\gamma$ es homólogo a $0$ en $\Omega'$. Por el lema, en cada punto de $A$ el residuo de $f'/f$ es $m_j$ o $-p_k$. El teorema de los residuos del [cap. 10](https://aaramirez.github.io/mate-variable-compleja/10-teorema-de-los-residuos.html) da [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa).
 
 ∎
 
@@ -67,7 +67,7 @@ $$
 \oint_\gamma\frac{f'}{f}\,dz=\int_a^b\frac{w'(t)}{w(t)}\,dt=\oint_{f\circ\gamma}\frac{dw}{w}=2\pi i\,n(f\circ\gamma,0).
 $$
 
-El índice es entero ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), y vale $\frac1{2\pi}\Delta\arg f$ porque, escribiendo $\log w=\ln\lvert w\rvert+i\arg w$ a lo largo de la curva, $\ln\lvert w\rvert$ vuelve a su valor inicial y solo queda $i\,\Delta\arg f$. Con [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa) se llega a [(11.3)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-vueltas). $\blacksquare$
+El índice es entero ([cap. 6](https://aaramirez.github.io/mate-variable-compleja/06-integracion-compleja.html)), y vale $\frac1{2\pi}\Delta\arg f$ porque, escribiendo $\log w=\ln\lvert w\rvert+i\arg w$ a lo largo de la curva, $\ln\lvert w\rvert$ vuelve a su valor inicial y solo queda $i\,\Delta\arg f$. Con [(11.2)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-pa) se llega a [(11.3)](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#eq:vc11-vueltas).
 
 ∎
 
@@ -107,7 +107,7 @@ $$
 N(t)=\frac1{2\pi i}\oint_\gamma\frac{f'+tg'}{f+tg}\,dz\tag{11.5}
 $$
 
-es un entero: el número de ceros de $f+tg$ dentro de $\gamma$. La función $(t,z)\mapsto(f'+tg')/(f+tg)$ es continua en el compacto $[0,1]\times\gamma$ (el denominador es mayor o igual que $\mu$), luego uniformemente continua, y por eso $N(t)$ es continua en $t$. Una función continua de $[0,1]$ en los enteros es constante: $N(0)=N(1)$, es decir, $f$ y $f+g$ tienen los mismos ceros dentro. $\blacksquare$
+es un entero: el número de ceros de $f+tg$ dentro de $\gamma$. La función $(t,z)\mapsto(f'+tg')/(f+tg)$ es continua en el compacto $[0,1]\times\gamma$ (el denominador es mayor o igual que $\mu$), luego uniformemente continua, y por eso $N(t)$ es continua en $t$. Una función continua de $[0,1]$ en los enteros es constante: $N(0)=N(1)$, es decir, $f$ y $f+g$ tienen los mismos ceros dentro.
 
 ∎
 
@@ -137,7 +137,7 @@ $$
 
 entonces $p$ no tiene raíces sobre $\lvert z\rvert=\rho$ y tiene exactamente $k$ raíces (con multiplicidad) en $\lvert z\rvert<\rho$.
 
-**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-termino).** Sea $f(z)=a_kz^k$ y $g=p-f$. Sobre $\lvert z\rvert=\rho$, por la desigualdad triangular $\lvert g(z)\rvert\le\sum_{j\ne k}\lvert a_j\rvert\rho^j<\lvert a_k\rvert\rho^k=\lvert f(z)\rvert$. Por Rouché, $p$ tiene tantos ceros dentro como $a_kz^k$, que tiene uno de orden $k$ en el origen. Sobre la circunferencia, $\lvert p\rvert\ge\lvert f\rvert-\lvert g\rvert>0$. $\blacksquare$
+**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-termino).** Sea $f(z)=a_kz^k$ y $g=p-f$. Sobre $\lvert z\rvert=\rho$, por la desigualdad triangular $\lvert g(z)\rvert\le\sum_{j\ne k}\lvert a_j\rvert\rho^j<\lvert a_k\rvert\rho^k=\lvert f(z)\rvert$. Por Rouché, $p$ tiene tantos ceros dentro como $a_kz^k$, que tiene uno de orden $k$ en el origen. Sobre la circunferencia, $\lvert p\rvert\ge\lvert f\rvert-\lvert g\rvert>0$.
 
 ∎
 
@@ -246,7 +246,7 @@ $$
 \delta=\min_{\lvert z-z_0\rvert=r}\lvert f(z)-w_0\rvert>0 .\tag{11.7}
 $$
 
-Para $w$ con $\lvert w-w_0\rvert<\delta$, escribe $f(z)-w=(f(z)-w_0)+(w_0-w)$. Sobre $\lvert z-z_0\rvert=r$, la parte «perro» cumple $\lvert w_0-w\rvert<\delta\le\lvert f(z)-w_0\rvert$, que es la hipótesis de Rouché con dueño $f-w_0$ y perro la constante $w_0-w$. Entonces $f-w$ tiene en $D(z_0,r)$ tantos ceros como $f-w_0$, que tiene al menos uno (en $z_0$). Así existe $z\in D(z_0,r)$ con $f(z)=w$, es decir, $D(w_0,\delta)\subset f(D(z_0,r))\subset f(U)$. $\blacksquare$
+Para $w$ con $\lvert w-w_0\rvert<\delta$, escribe $f(z)-w=(f(z)-w_0)+(w_0-w)$. Sobre $\lvert z-z_0\rvert=r$, la parte «perro» cumple $\lvert w_0-w\rvert<\delta\le\lvert f(z)-w_0\rvert$, que es la hipótesis de Rouché con dueño $f-w_0$ y perro la constante $w_0-w$. Entonces $f-w$ tiene en $D(z_0,r)$ tantos ceros como $f-w_0$, que tiene al menos uno (en $z_0$). Así existe $z\in D(z_0,r)$ con $f(z)=w$, es decir, $D(w_0,\delta)\subset f(D(z_0,r))\subset f(U)$.
 
 ∎
 
@@ -254,7 +254,7 @@ La demostración dice más: cuenta cuántas veces se cubre el entorno de $w_0$.
 
 **Teorema 11.13** (forma local). Si $f(z)-f(z_0)$ tiene en $z_0$ un cero de orden $m\ge1$, existen $r,\delta>0$ tales que todo $w$ con $0<\lvert w-f(z_0)\rvert<\delta$ tiene exactamente $m$ preimágenes en $D(z_0,r)$, todas simples. En particular $f$ es inyectiva cerca de $z_0$ si y solo si $f'(z_0)\ne0$.
 
-**Demostración · [Teorema 11.13](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-local).** Como $f'$ no es idénticamente cero, sus ceros son aislados: elige $r$ de la demostración anterior con $f'\ne0$ en $0<\lvert z-z_0\rvert\le r$. Con el mismo $\delta$, para $0<\lvert w-w_0\rvert<\delta$ Rouché da que $f-w$ tiene en $D(z_0,r)$ exactamente $m$ ceros (los de $f-w_0$, que son $m$ en $z_0$ y ninguno más). Ninguno es $z_0$ (ahí $f=w_0\ne w$), así que están en la zona donde $f'\ne0$, y son simples. La última afirmación es el caso $m=1\iff f'(z_0)\ne0$. $\blacksquare$
+**Demostración · [Teorema 11.13](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-local).** Como $f'$ no es idénticamente cero, sus ceros son aislados: elige $r$ de la demostración anterior con $f'\ne0$ en $0<\lvert z-z_0\rvert\le r$. Con el mismo $\delta$, para $0<\lvert w-w_0\rvert<\delta$ Rouché da que $f-w$ tiene en $D(z_0,r)$ exactamente $m$ ceros (los de $f-w_0$, que son $m$ en $z_0$ y ninguno más). Ninguno es $z_0$ (ahí $f=w_0\ne w$), así que están en la zona donde $f'\ne0$, y son simples. La última afirmación es el caso $m=1\iff f'(z_0)\ne0$.
 
 ∎
 
@@ -271,14 +271,14 @@ La demostración dice más: cuenta cuántas veces se cubre el entorno de $w_0$.
 **Demostración · [Corolario 11.14](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-inversa).** Si $f'(z_0)=0$, el cero de $f-f(z_0)$ tiene orden $m\ge2$ y por la forma local hay $w$ con $m\ge2$ preimágenes: $f$ no sería inyectiva. Por el teorema, $f(\Omega)$ es abierto, y $f^{-1}$ es continua porque la preimagen de un abierto $V\subset\Omega$ por $f^{-1}$ es $f(V)$, abierto. Si $w=f(z)$ y $w_0=f(z_0)$, con $z=f^{-1}(w)\to z_0$ cuando $w\to w_0$,
 
 $$
-\frac{f^{-1}(w)-f^{-1}(w_0)}{w-w_0}=\frac{z-z_0}{f(z)-f(z_0)}\longrightarrow\frac1{f'(z_0)} .\ \blacksquare
+\frac{f^{-1}(w)-f^{-1}(w_0)}{w-w_0}=\frac{z-z_0}{f(z)-f(z_0)}\longrightarrow\frac1{f'(z_0)} .
 $$
 
 ∎
 
 **Corolario 11.15** (módulo máximo, otra vez). Si $f$ es holomorfa y no constante en una región, $\lvert f\rvert$ no tiene máximo local en ningún punto. Si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante en una región, $f$ es constante.
 
-**Demostración · [Corolario 11.15](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-max).** Si $\lvert f\rvert$ tuviera un máximo local en $z_0$, la imagen de un disco pequeño estaría contenida en el disco cerrado de radio $\lvert f(z_0)\rvert$, y $f(z_0)$ estaría en su borde, sin ningún entorno abierto dentro de la imagen: contradice la aplicación abierta. Y si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante, $f(\Omega)$ está en una recta o en una circunferencia, que no tienen puntos interiores: $f(\Omega)$ no sería abierto. $\blacksquare$
+**Demostración · [Corolario 11.15](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-max).** Si $\lvert f\rvert$ tuviera un máximo local en $z_0$, la imagen de un disco pequeño estaría contenida en el disco cerrado de radio $\lvert f(z_0)\rvert$, y $f(z_0)$ estaría en su borde, sin ningún entorno abierto dentro de la imagen: contradice la aplicación abierta. Y si $\operatorname{Re}f$ o $\lvert f\rvert$ es constante, $f(\Omega)$ está en una recta o en una circunferencia, que no tienen puntos interiores: $f(\Omega)$ no sería abierto.
 
 ∎
 
@@ -290,7 +290,7 @@ Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-form
 
 **Teorema 11.16** (teorema de Hurwitz). Sea $\Omega$ una región y $f_n$ holomorfas en $\Omega$ con $f_n\to f$ uniformemente sobre compactos, $f\not\equiv0$. Si $\overline D(z_0,r)\subset\Omega$ y $f$ no se anula sobre $\lvert z-z_0\rvert=r$, entonces existe $n_0$ tal que para $n\ge n_0$, $f_n$ y $f$ tienen el mismo número de ceros en $D(z_0,r)$, contados con multiplicidad.
 
-**Demostración · [Teorema 11.16](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz).** Sea $\mu=\min_{\lvert z-z_0\rvert=r}\lvert f\rvert>0$. Por la convergencia uniforme sobre la circunferencia (un compacto), existe $n_0$ con $\lvert f_n-f\rvert<\mu\le\lvert f\rvert$ sobre ella para $n\ge n_0$. Se aplica Rouché con dueño $f$ y perro $g=f_n-f$: $f+g=f_n$ tiene en $D(z_0,r)$ tantos ceros como $f$. $\blacksquare$
+**Demostración · [Teorema 11.16](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz).** Sea $\mu=\min_{\lvert z-z_0\rvert=r}\lvert f\rvert>0$. Por la convergencia uniforme sobre la circunferencia (un compacto), existe $n_0$ con $\lvert f_n-f\rvert<\mu\le\lvert f\rvert$ sobre ella para $n\ge n_0$. Se aplica Rouché con dueño $f$ y perro $g=f_n-f$: $f+g=f_n$ tiene en $D(z_0,r)$ tantos ceros como $f$.
 
 ∎
 
@@ -298,7 +298,7 @@ Weierstrass ([cap. 7](https://aaramirez.github.io/mate-variable-compleja/07-form
 
 **Corolario 11.17** (límites sin ceros y límites inyectivos). Sea $f_n\to f$ uniformemente sobre compactos en una región $\Omega$. (a) Si ninguna $f_n$ se anula en $\Omega$, entonces $f\equiv0$ o $f$ no se anula nunca. (b) Si todas las $f_n$ son inyectivas, entonces $f$ es constante o inyectiva.
 
-**Demostración · [Corolario 11.17](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz-cor).** (a) Si $f\not\equiv0$ y $f(z_0)=0$, los ceros de $f$ son aislados: hay una circunferencia alrededor de $z_0$ donde $f\ne0$. Por Hurwitz, $f_n$ tiene al menos un cero en su interior para $n$ grande: contradicción. (b) Supón $f$ no constante y $f(z_1)=f(z_2)=w$ con $z_1\ne z_2$. Las funciones $f_n-w$ convergen a $f-w\not\equiv0$, que tiene ceros en $z_1$ y $z_2$. Toma dos discos disjuntos alrededor de $z_1$ y $z_2$ con $f\ne w$ sobre sus bordes. Por Hurwitz, para $n$ grande $f_n-w$ se anula en cada disco: hay $a\ne b$ con $f_n(a)=f_n(b)=w$, y $f_n$ no sería inyectiva. $\blacksquare$
+**Demostración · [Corolario 11.17](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-hurwitz-cor).** (a) Si $f\not\equiv0$ y $f(z_0)=0$, los ceros de $f$ son aislados: hay una circunferencia alrededor de $z_0$ donde $f\ne0$. Por Hurwitz, $f_n$ tiene al menos un cero en su interior para $n$ grande: contradicción. (b) Supón $f$ no constante y $f(z_1)=f(z_2)=w$ con $z_1\ne z_2$. Las funciones $f_n-w$ convergen a $f-w\not\equiv0$, que tiene ceros en $z_1$ y $z_2$. Toma dos discos disjuntos alrededor de $z_1$ y $z_2$ con $f\ne w$ sobre sus bordes. Por Hurwitz, para $n$ grande $f_n-w$ se anula en cada disco: hay $a\ne b$ con $f_n(a)=f_n(b)=w$, y $f_n$ no sería inyectiva.
 
 ∎
 
@@ -320,7 +320,7 @@ polos con $\operatorname{Re}s>0$, y es estable si y solo si $Z=0$.
 
 **Demostración · [Teorema 11.18](https://aaramirez.github.io/mate-variable-compleja/11-argumento-y-rouche.html#vc11-nyquist).** Sea $L=1+G$, cuyos ceros son los polos del lazo cerrado y cuyos polos son los de $G$. Ambos conjuntos son finitos en $\operatorname{Re}s\ge0$, y ninguno está sobre el eje imaginario. Toma $R$ tan grande que $D_R$ (el segmento de $-iR$ a $iR$ y la semicircunferencia de radio $R$ en $\operatorname{Re}s\ge0$ que cierra desde $iR$ hasta $-iR$) deje adentro todos los ceros y polos de $L$ con $\operatorname{Re}s>0$. Este contorno se recorre en sentido **horario**: el semiplano derecho queda a la derecha al subir por el eje. Por el principio del argumento aplicado al camino antihorario $-D_R$, $\frac1{2\pi i}\oint_{-D_R}L'/L\,dz=Z-P$, luego el índice de $L\circ D_R$ respecto del origen, que es $\frac1{2\pi i}\oint_{D_R}L'/L\,dz$, vale $-(Z-P)$: $L\circ D_R$ da $Z-P$ vueltas horarias alrededor de $0$.
 
-Como $G$ es estrictamente propia, existe $C$ con $\lvert G(z)\rvert\le C/\lvert z\rvert$ para $\lvert z\rvert$ grande. Sobre la semicircunferencia, $L=1+G$ queda entonces en $D(1,C/R)$, y el argumento de $L$ varía a lo sumo $2\arcsin(C/R)$, que tiende a $0$ cuando $R\to\infty$. Sea $V_R$ la variación del argumento de $L(i\omega)$ para $\omega\in[-R,R]$ y $A_R$ la del arco. Entonces $V_R+A_R=-2\pi(Z-P)$ y $A_R\to0$. Además $G(i\omega)\to0$ cuando $\lvert\omega\rvert\to\infty$, así que la curva $L(i\omega)$, $\omega\in\mathbb R$, se cierra en el punto $1$ en los dos extremos y $V_R$ tiende a la variación total $V_\infty$ de esa curva cerrada. Resulta $V_\infty=-2\pi(Z-P)$. Pero $V_\infty=-2\pi N$: son las vueltas horarias de $1+G(i\omega)$ alrededor de $0$, es decir, las de $G(i\omega)$ alrededor de $-1$. Luego $Z-P=N$. $\blacksquare$
+Como $G$ es estrictamente propia, existe $C$ con $\lvert G(z)\rvert\le C/\lvert z\rvert$ para $\lvert z\rvert$ grande. Sobre la semicircunferencia, $L=1+G$ queda entonces en $D(1,C/R)$, y el argumento de $L$ varía a lo sumo $2\arcsin(C/R)$, que tiende a $0$ cuando $R\to\infty$. Sea $V_R$ la variación del argumento de $L(i\omega)$ para $\omega\in[-R,R]$ y $A_R$ la del arco. Entonces $V_R+A_R=-2\pi(Z-P)$ y $A_R\to0$. Además $G(i\omega)\to0$ cuando $\lvert\omega\rvert\to\infty$, así que la curva $L(i\omega)$, $\omega\in\mathbb R$, se cierra en el punto $1$ en los dos extremos y $V_R$ tiende a la variación total $V_\infty$ de esa curva cerrada. Resulta $V_\infty=-2\pi(Z-P)$. Pero $V_\infty=-2\pi N$: son las vueltas horarias de $1+G(i\omega)$ alrededor de $0$, es decir, las de $G(i\omega)$ alrededor de $-1$. Luego $Z-P=N$.
 
 ∎
 

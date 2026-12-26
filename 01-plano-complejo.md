@@ -35,7 +35,7 @@ $$
 zw=rs\,\big[(\cos a\cos b-\operatorname{sen}a\operatorname{sen}b)+i(\operatorname{sen}a\cos b+\cos a\operatorname{sen}b)\big]=rs\,\big[\cos(a+b)+i\operatorname{sen}(a+b)\big]\tag{1.1}
 $$
 
-por las fórmulas del seno y el coseno de una suma. Las potencias salen por inducción. $\blacksquare$
+por las fórmulas del seno y el coseno de una suma. Las potencias salen por inducción.
 
 ∎
 
@@ -73,7 +73,7 @@ $$
 \lvert z+w\rvert^2\le\lvert z\rvert^2+2\lvert z\rvert\lvert w\rvert+\lvert w\rvert^2=(\lvert z\rvert+\lvert w\rvert)^2 ,
 $$
 
-y se saca raíz (ambos lados son $\ge0$). La igualdad ocurre exactamente cuando la de $\operatorname{Re}u\le\lvert u\rvert$ es igualdad. Para la inversa: $\lvert z\rvert=\lvert(z-w)+w\rvert\le\lvert z-w\rvert+\lvert w\rvert$ da $\lvert z\rvert-\lvert w\rvert\le\lvert z-w\rvert$, y intercambiando $z$ y $w$ queda la otra cota. $\blacksquare$
+y se saca raíz (ambos lados son $\ge0$). La igualdad ocurre exactamente cuando la de $\operatorname{Re}u\le\lvert u\rvert$ es igualdad. Para la inversa: $\lvert z\rvert=\lvert(z-w)+w\rvert\le\lvert z-w\rvert+\lvert w\rvert$ da $\lvert z\rvert-\lvert w\rvert\le\lvert z-w\rvert$, y intercambiando $z$ y $w$ queda la otra cota.
 
 ∎
 
@@ -105,7 +105,7 @@ $$
 0\le\sum_k\lvert a_k-\lambda b_k\rvert^2=A-2\operatorname{Re}\big(\bar\lambda S\big)+\lvert\lambda\rvert^2B=A-\frac{2\lvert S\rvert^2}{B}+\frac{\lvert S\rvert^2}{B}=A-\frac{\lvert S\rvert^2}{B},
 $$
 
-que es $\lvert S\rvert^2\le AB$. La igualdad vale si y solo si todos los $a_k-\lambda b_k$ son cero, es decir, $a=\lambda b$. Si $B=0$ y hay igualdad, $b=0$ es múltiplo de $a$. $\blacksquare$
+que es $\lvert S\rvert^2\le AB$. La igualdad vale si y solo si todos los $a_k-\lambda b_k$ son cero, es decir, $a=\lambda b$. Si $B=0$ y hay igualdad, $b=0$ es múltiplo de $a$.
 
 ∎
 
@@ -121,7 +121,7 @@ Las ideas de espacio métrico de [Topología](https://aaramirez.github.io/mate-t
 
 **Proposición 1.7** (el disco abierto es abierto). $D(a,r)$ es abierto, $\overline D(a,r)$ es cerrado, y la frontera de ambos es la circunferencia $\lvert z-a\rvert=r$.
 
-**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-disco-abierto).** Si $\lvert z_0-a\rvert<r$, sea $\rho=r-\lvert z_0-a\rvert>0$. Si $\lvert z-z_0\rvert<\rho$, la desigualdad triangular da $\lvert z-a\rvert\le\lvert z-z_0\rvert+\lvert z_0-a\rvert<\rho+\lvert z_0-a\rvert=r$: $D(z_0,\rho)\subset D(a,r)$. Para el cerrado, si $\lvert z_0-a\rvert>r$ el mismo argumento con $\rho=\lvert z_0-a\rvert-r$ y la triangular inversa da $D(z_0,\rho)\cap\overline D(a,r)=\emptyset$. En un punto con $\lvert z_0-a\rvert=r$, todo disco $D(z_0,\epsilon)$ contiene puntos dentro (acercándose hacia $a$) y fuera (alejándose). $\blacksquare$
+**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-disco-abierto).** Si $\lvert z_0-a\rvert<r$, sea $\rho=r-\lvert z_0-a\rvert>0$. Si $\lvert z-z_0\rvert<\rho$, la desigualdad triangular da $\lvert z-a\rvert\le\lvert z-z_0\rvert+\lvert z_0-a\rvert<\rho+\lvert z_0-a\rvert=r$: $D(z_0,\rho)\subset D(a,r)$. Para el cerrado, si $\lvert z_0-a\rvert>r$ el mismo argumento con $\rho=\lvert z_0-a\rvert-r$ y la triangular inversa da $D(z_0,\rho)\cap\overline D(a,r)=\emptyset$. En un punto con $\lvert z_0-a\rvert=r$, todo disco $D(z_0,\epsilon)$ contiene puntos dentro (acercándose hacia $a$) y fuera (alejándose).
 
 ∎
 
@@ -137,7 +137,7 @@ La definición es abstracta, pero en un abierto equivale a algo que se ve: poder
 
 **Demostración · [Teorema 1.9](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-conexo-poligonal).** (⇐) Supongamos $U=A\cup B$ con $A,B$ abiertos disjuntos no vacíos, y sean $p\in A$, $q\in B$ unidos por una poligonal en $U$, parametrizada por una $\gamma:[0,1]\to U$ continua con $\gamma(0)=p$ y $\gamma(1)=q$. Sea $t^*=\sup\{t:\gamma([0,t])\subset A\}$. Si $\gamma(t^*)\in A$, por ser $A$ abierto y $\gamma$ continua, $\gamma$ sigue en $A$ un poco más allá de $t^*$, lo que contradice el supremo, salvo que $t^*=1$, y entonces $q\in A$, absurdo. Si $\gamma(t^*)\in B$, por ser $B$ abierto, $\gamma(t)\in B$ para $t$ cerca de $t^*$; pero hay $t<t^*$ arbitrariamente cerca con $\gamma(t)\in A$ (si $t^*=0$, $\gamma(0)=p\in A$), y $A\cap B=\emptyset$: absurdo. Como $U=A\cup B$, no hay otra posibilidad.
 
-(⇒) Fijamos $a\in U$ y sea $A$ el conjunto de puntos de $U$ que se unen con $a$ por una poligonal en $U$. $A$ es abierto: si $p\in A$, un disco $D(p,r)\subset U$ se une a $p$ por segmentos, luego está en $A$. $U\setminus A$ también es abierto: si $p\in U\setminus A$ y $D(p,r)\subset U$ contuviera un punto de $A$, uniendo ese punto con $p$ por un segmento del disco $p$ estaría en $A$. Como $a\in A$, $A\ne\emptyset$, y por la conexidad $U\setminus A=\emptyset$: $A=U$. $\blacksquare$
+(⇒) Fijamos $a\in U$ y sea $A$ el conjunto de puntos de $U$ que se unen con $a$ por una poligonal en $U$. $A$ es abierto: si $p\in A$, un disco $D(p,r)\subset U$ se une a $p$ por segmentos, luego está en $A$. $U\setminus A$ también es abierto: si $p\in U\setminus A$ y $D(p,r)\subset U$ contuviera un punto de $A$, uniendo ese punto con $p$ por un segmento del disco $p$ estaría en $A$. Como $a\in A$, $A\ne\emptyset$, y por la conexidad $U\setminus A=\emptyset$: $A=U$.
 
 ∎
 
@@ -163,7 +163,7 @@ $$
 
 Si se define $\sigma(N)=\infty$, $\sigma$ es una biyección $S^2\to\hat{\mathbb C}$.
 
-**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica).** La recta por $N$ y $(x,y,0)$ es $t\mapsto(tx,ty,1-t)$. Está sobre la esfera si $t^2\lvert z\rvert^2+(1-t)^2=1$, es decir $t\big(t(\lvert z\rvert^2+1)-2\big)=0$. La solución $t=0$ es $N$ y la otra, $t=2/(\lvert z\rvert^2+1)$, da el punto $\pi(z)=(tx,ty,1-t)$ de [(1.4)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-inversa), cuya tercera coordenada es $1-\frac{2}{\lvert z\rvert^2+1}=\frac{\lvert z\rvert^2-1}{\lvert z\rvert^2+1}$. Así a cada $z$ le toca exactamente un punto $\ne N$. Recíprocamente, de $P=(X,Y,Z)=(tx,ty,1-t)$ se despeja $t=1-Z$ y $x+iy=(X+iY)/(1-Z)$, que es $\sigma$; como $Z<1$ en $S^2\setminus\{N\}$ la fórmula está bien definida. Ambas composiciones son la identidad por construcción. $\blacksquare$
+**Demostración · [Proposición 1.11](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-estereografica).** La recta por $N$ y $(x,y,0)$ es $t\mapsto(tx,ty,1-t)$. Está sobre la esfera si $t^2\lvert z\rvert^2+(1-t)^2=1$, es decir $t\big(t(\lvert z\rvert^2+1)-2\big)=0$. La solución $t=0$ es $N$ y la otra, $t=2/(\lvert z\rvert^2+1)$, da el punto $\pi(z)=(tx,ty,1-t)$ de [(1.4)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-inversa), cuya tercera coordenada es $1-\frac{2}{\lvert z\rvert^2+1}=\frac{\lvert z\rvert^2-1}{\lvert z\rvert^2+1}$. Así a cada $z$ le toca exactamente un punto $\ne N$. Recíprocamente, de $P=(X,Y,Z)=(tx,ty,1-t)$ se despeja $t=1-Z$ y $x+iy=(X+iY)/(1-Z)$, que es $\sigma$; como $Z<1$ en $S^2\setminus\{N\}$ la fórmula está bien definida. Ambas composiciones son la identidad por construcción.
 
 ∎
 
@@ -189,7 +189,7 @@ $$
 2ax+2by+c(\lvert z\rvert^2-1)=d(\lvert z\rvert^2+1)\iff(c-d)(x^2+y^2)+2ax+2by-(c+d)=0 .\tag{1.5}
 $$
 
-Si $c\ne d$, dividiendo por $c-d$ se completan cuadrados: es la circunferencia de centro $\big(-\tfrac a{c-d},-\tfrac b{c-d}\big)$ y radio al cuadrado $\dfrac{a^2+b^2+c^2-d^2}{(c-d)^2}>0$. Si $c=d$ (el plano pasa por $N=(0,0,1)$, porque $aX+bY+cZ=c$ se cumple en $N$) la ecuación es $ax+by=c$, con $(a,b)\ne0$ (si $a=b=0$ sería $c=d$ y $\lvert d\rvert<\lvert c\rvert$, absurdo): una recta. Al revés, una circunferencia o recta es $A(x^2+y^2)+Bx+Cy+D=0$ con $B^2+C^2>4AD$; tomando $a=B/2$, $b=C/2$, $c=(A-D)/2$, $d=-(A+D)/2$ se obtiene [(1.5)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-plano-circulo) y $a^2+b^2+c^2-d^2=(B^2+C^2-4AD)/4>0$, así que ese plano corta la esfera. $\blacksquare$
+Si $c\ne d$, dividiendo por $c-d$ se completan cuadrados: es la circunferencia de centro $\big(-\tfrac a{c-d},-\tfrac b{c-d}\big)$ y radio al cuadrado $\dfrac{a^2+b^2+c^2-d^2}{(c-d)^2}>0$. Si $c=d$ (el plano pasa por $N=(0,0,1)$, porque $aX+bY+cZ=c$ se cumple en $N$) la ecuación es $ax+by=c$, con $(a,b)\ne0$ (si $a=b=0$ sería $c=d$ y $\lvert d\rvert<\lvert c\rvert$, absurdo): una recta. Al revés, una circunferencia o recta es $A(x^2+y^2)+Bx+Cy+D=0$ con $B^2+C^2>4AD$; tomando $a=B/2$, $b=C/2$, $c=(A-D)/2$, $d=-(A+D)/2$ se obtiene [(1.5)](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#eq:vc01-plano-circulo) y $a^2+b^2+c^2-d^2=(B^2+C^2-4AD)/4>0$, así que ese plano corta la esfera.
 
 ∎
 
@@ -223,7 +223,7 @@ $$
 2-2\,\pi(z)\cdot\pi(w)=\frac{2(2\rho+2\tau)-8\operatorname{Re}(z\bar w)}{(\rho+1)(\tau+1)}=\frac{4\big(\lvert z\rvert^2+\lvert w\rvert^2-2\operatorname{Re}(z\bar w)\big)}{(\rho+1)(\tau+1)}=\frac{4\lvert z-w\rvert^2}{(\rho+1)(\tau+1)} .
 $$
 
-Sacando raíz sale la primera fórmula; $d(z,\infty)$ es el límite $w\to\infty$ (con $\lvert w\rvert\to\infty$ el cociente $2\lvert z-w\rvert/\sqrt{1+\lvert w\rvert^2}\to2$, y queda $2/\sqrt{1+\lvert z\rvert^2}$), o la cuenta directa $\lVert\pi(z)-N\rVert^2=2-2Z=4/(\lvert z\rvert^2+1)$. Es una métrica porque es la distancia de $\mathbb R^3$ restringida al subconjunto $S^2$ y $\pi$ es inyectiva; vale $\le2$ por ser el diámetro de la esfera. La equivalencia de convergencias es que $\pi$ es un homeomorfismo y la distancia euclidiana de $S^2$ define su topología. $\blacksquare$
+Sacando raíz sale la primera fórmula; $d(z,\infty)$ es el límite $w\to\infty$ (con $\lvert w\rvert\to\infty$ el cociente $2\lvert z-w\rvert/\sqrt{1+\lvert w\rvert^2}\to2$, y queda $2/\sqrt{1+\lvert z\rvert^2}$), o la cuenta directa $\lVert\pi(z)-N\rVert^2=2-2Z=4/(\lvert z\rvert^2+1)$. Es una métrica porque es la distancia de $\mathbb R^3$ restringida al subconjunto $S^2$ y $\pi$ es inyectiva; vale $\le2$ por ser el diámetro de la esfera. La equivalencia de convergencias es que $\pi$ es un homeomorfismo y la distancia euclidiana de $S^2$ define su topología.
 
 ∎
 
@@ -250,7 +250,7 @@ La inversión $z\mapsto1/z$, que aparece una y otra vez en el curso, es una **is
 
 **Proposición 1.15** (1/z es un giro de la esfera). Para $z\ne0,\infty$, $\pi(1/z)=(X,-Y,-Z)$ si $\pi(z)=(X,Y,Z)$: $z\mapsto1/z$ es el giro de media vuelta alrededor del eje que pasa por $\pm1$, y conserva la distancia cordal.
 
-**Demostración · [Proposición 1.15](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-inversion).** $1/z=\bar z/\lvert z\rvert^2$ tiene módulo al cuadrado $1/\lvert z\rvert^2$ y partes $x/\lvert z\rvert^2$, $-y/\lvert z\rvert^2$. Con $\rho=\lvert z\rvert^2$, $\pi(1/z)=\dfrac{(2x/\rho,\,-2y/\rho,\,1/\rho-1)}{1/\rho+1}=\dfrac{(2x,\,-2y,\,1-\rho)}{1+\rho}=(X,-Y,-Z)$. Un giro conserva distancias. Además lleva $0=\pi^{-1}(S)$ a $\infty=\pi^{-1}(N)$, de modo que $1/0=\infty$ y $1/\infty=0$ son consistentes con la convención de $\hat{\mathbb C}$. $\blacksquare$
+**Demostración · [Proposición 1.15](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-inversion).** $1/z=\bar z/\lvert z\rvert^2$ tiene módulo al cuadrado $1/\lvert z\rvert^2$ y partes $x/\lvert z\rvert^2$, $-y/\lvert z\rvert^2$. Con $\rho=\lvert z\rvert^2$, $\pi(1/z)=\dfrac{(2x/\rho,\,-2y/\rho,\,1/\rho-1)}{1/\rho+1}=\dfrac{(2x,\,-2y,\,1-\rho)}{1+\rho}=(X,-Y,-Z)$. Un giro conserva distancias. Además lleva $0=\pi^{-1}(S)$ a $\infty=\pi^{-1}(N)$, de modo que $1/0=\infty$ y $1/\infty=0$ son consistentes con la convención de $\hat{\mathbb C}$.
 
 ∎
 
@@ -278,7 +278,7 @@ La cuenta del laboratorio es un teorema, que además dice cómo leer cualquier c
 
 **Proposición 1.17** (cómo se lee un cero y un polo). Sea $f(z)=(z-a)^n g(z)$ con $n\in\mathbb Z\setminus\{0\}$, $g$ continua en un entorno de $a$ y $g(a)\ne0$. Al recorrer una vez en sentido antihorario una circunferencia $\lvert z-a\rvert=\epsilon$ suficientemente pequeña, el argumento de $f$ da exactamente $n$ vueltas completas: $n$ antihorarias si $n>0$ (un **cero de orden $n$**, *zero*) y $\lvert n\rvert$ horarias si $n<0$ (un **polo de orden $\lvert n\rvert$**, *pole*). Los colores recorren la rueda $\lvert n\rvert$ veces en ese sentido.
 
-**Demostración · [Proposición 1.17](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-lectura).** Sea $\delta=\lvert g(a)\rvert/2$. Por la continuidad de $g$ existe $\epsilon_0$ tal que $\lvert g(z)-g(a)\rvert<\delta$ si $\lvert z-a\rvert<\epsilon_0$. Para esos $z$, $g(z)$ está en el disco $D(g(a),\delta)$, que no contiene al $0$ y sobre el cual hay una determinación continua del argumento, que no varía al volver al punto de partida. Parametrizando $z=a+\epsilon e^{it}$, $t\in[0,2\pi]$, el argumento de $f$ es $nt+\arg g(z(t))$ módulo $2\pi$ (con $\arg g$ continuo, porque $g(z)/g(a)$ queda en $D(1,\tfrac12)$, donde el argumento principal es continuo): el primer sumando crece $2\pi n$ y el segundo vuelve al valor inicial, así que la variación total es $2\pi n$. Un argumento que crece da el sentido antihorario sobre la rueda (rojo, amarillo, verde); si decrece, el horario (rojo, magenta, azul). $\blacksquare$
+**Demostración · [Proposición 1.17](https://aaramirez.github.io/mate-variable-compleja/01-plano-complejo.html#vc01-lectura).** Sea $\delta=\lvert g(a)\rvert/2$. Por la continuidad de $g$ existe $\epsilon_0$ tal que $\lvert g(z)-g(a)\rvert<\delta$ si $\lvert z-a\rvert<\epsilon_0$. Para esos $z$, $g(z)$ está en el disco $D(g(a),\delta)$, que no contiene al $0$ y sobre el cual hay una determinación continua del argumento, que no varía al volver al punto de partida. Parametrizando $z=a+\epsilon e^{it}$, $t\in[0,2\pi]$, el argumento de $f$ es $nt+\arg g(z(t))$ módulo $2\pi$ (con $\arg g$ continuo, porque $g(z)/g(a)$ queda en $D(1,\tfrac12)$, donde el argumento principal es continuo): el primer sumando crece $2\pi n$ y el segundo vuelve al valor inicial, así que la variación total es $2\pi n$. Un argumento que crece da el sentido antihorario sobre la rueda (rojo, amarillo, verde); si decrece, el horario (rojo, magenta, azul).
 
 ∎
 
